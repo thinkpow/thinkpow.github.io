@@ -2,62 +2,71 @@
 
 ## 1. 유튜브 쇼츠/틱톡용 15초 스크립트
 
-**제목:** 💰LG 스탠바이미 비싸서 포기? 절반 가격 '삼탠바이미' 끝판왕 BEST! #스탠바이미 #가성비 #삼탠바이미
+```
+[영상 시작 0초]
+(배경음악: 경쾌하고 빠른 템포의 트렌디한 음악)
+(화면: 고민하는 표정의 인물, LG 스탠바이미 이미지 잠깐 노출)
 
-**등장인물:** 리뷰하는 사람 (활기차고 설득력 있는 톤)
+**내레이션 (빠르게, 활기찬 톤):**
+"LG 스탠바이미, 아직도 비싸다고 고민해요? 놉! 잠시만요! 🙅‍♀️"
+
+[영상 3초]
+(화면: '삼탠바이미' 제품 이미지 교차 노출, 핵심 기능 아이콘 강조)
+
+**내레이션:**
+"똑똑한 삼탠바이미가 나왔는데! 스마트 기능은 기본, 이동성은 물론, 가격까지 1/3?! 실화?"
+
+[영상 7초]
+(화면: 위드라이프 구글 32인치/43인치 삼탠바이미 제품 확대 노출, 사용 장면 전환)
+
+**내레이션:**
+"특히 위드라이프 구글 삼탠바이미! 32인치 30만원대, 43인치도 30만원대 후반! 넷플릭스 유튜브 다 돼! 거실 침실 어디든 쓱~"
+
+[영상 12초]
+(화면: 제품을 들고 미소 짓는 인물 또는 쇼핑 카트 이미지)
+
+**내레이션:**
+"비싼 돈 주고 스탠바이미 살 필요 없어요! 💸 댓글에 정보 남길게요! 고정!"
+
+[영상 15초]
+(화면: 제품 구매 링크 또는 더보기 정보 안내 텍스트)
+```
 
 ---
 
-**[0-3초] (강렬한 훅 - 시각적 임팩트)**
-*   **내레이션:** "LG 스탠바이미... 너무 비싸서 꿈도 못 꿨다고요? 잠시만요!"
-*   **화면:** LG 스탠바이미 비싼 가격표 클로즈업 후 🚫 표시가 빠르게 겹쳐지고, 곧이어 "반전!" 이라는 텍스트가 번쩍임.
+## 2. 인스타그램 카드뉴스 (4컷)
 
-**[3-8초] (문제 제시 & 해결책 등장)**
-*   **내레이션:** "절반 가격에 스탠바이미 감성 그대로! 이게 바로 '삼탠바이미' 매직!"
-*   **화면:** 활기찬 브이로그 느낌으로 '삼탠바이미'가 거실, 침실, 주방 등 다양한 공간으로 이동하며 사용되는 모습이 빠르게 전환됨. (예: 침대 옆에서 넷플릭스 시청, 주방에서 레시피 영상 시청)
-
-**[8-12초] (핵심 제품 & 기능 어필)**
-*   **내레이션:** "스마트 OTT, 전문 기사 방문설치 기본! 심지어 QLED 화질에 무선까지?! 미쳤다 진짜!"
-*   **화면:** 두 가지 메인 상품 (`무빙큐빅스 스마트 삼탠바이미 SET (GAT321HD11)`, `무빙큐빅스 FHD QLED 유 무선 삼탠바이미 화이트에디션`)이 짧게 노출되고, 주요 기능 아이콘 (넷플릭스 로고, QLED 마크, 배터리 아이콘, 방문설치 기사 이미지)이 팝업처럼 나타났다 사라짐.
-
-**[12-15초] (클로징 & 강력한 CTA)**
-*   **내레이션:** "내 지갑 지켜줄 삼탠바이미! 더 자세한 리뷰는 프로필 링크에서 확인하세요!"
-*   **화면:** 쇼츠 업로더 얼굴(또는 콘텐츠의 주인공)이 활짝 웃으며 엄지척을 하거나, 텍스트 오버레이로 "프로필 링크 클릭!👆"이 강조됨.
-
----
-
-## 2. 인스타그램 카드뉴스 4컷
-
-### **카드 1**
+### 컷 1: 훅 & 문제 제기
 
 *   **텍스트:**
-    💥"LG 스탠바이미, 갖고는 싶은데 가격이 넘사벽?"
-    "걱정마세요! 10년차 MD가 찾은 '스탠바이미 가성비' 끝판왕 BEST 5!"
-*   **미드저니 프롬프트 (Midjourney Prompt):** A close-up shot of a blurry, luxurious smart TV price tag, showing an extremely high numerical value, with a person's hand hesitantly hovering near a wallet. The background is a modern, minimalist living room. Emphasize a feeling of desire clashing with financial apprehension. Cinematic lighting, soft focus, depth of field, high contrast. --ar 1:1 --v 5.2 --style raw
+    LG 스탠바이미, 너무 비싸서 포기했어? 😥
+    포기하긴 일러! 이젠 똑똑하게 즐겨봐!
+*   **이미지 프롬프트 (Midjourney Style):**
+    `A young woman with a thoughtful, slightly sad expression, standing in a chic, minimalist living room. In the background, a high-end, sleek white portable smart TV is visible but slightly out of focus, symbolizing an unattainable luxury. Soft, warm natural light, cinematic, emotional, wide shot, neutral tones. --ar 1:1 --v 5.2`
 
-### **카드 2**
-
-*   **텍스트:**
-    🤩"LG 스탠바이미 감성 그대로! 가격은 반값! '삼탠바이미'가 떴다!"
-    "스마트 기능, 이동성, 화질까지 완벽한 가성비 대안!"
-*   **미드저니 프롬프트 (Midjourney Prompt):** A vibrant, dynamic shot of a sleek, modern movable smart TV (similar in style to StandbyMe) being used by a smiling, diverse group of people in various home settings (living room, bedroom, kitchen). The TV screen displays different lively OTT content. Bright, inviting, and cozy home aesthetic with warm, natural light. Emphasize versatility and happiness. --ar 1:1 --v 5.2 --style raw
-
-### **카드 3**
+### 컷 2: 솔루션 & 핵심 가치
 
 *   **텍스트:**
-    🌟**MD's PICK 1. 무빙큐빅스 스마트 삼탠바이미 SET**
-    "✅ 30만원대 동급 최저가!"
-    "✅ 스마트 OTT 기본 탑재!"
-    "✅ 전문 기사 방문설치까지!"
-    "👉 삼탠바이미 입문용 '베이직 가성비 끝판왕'!"
-*   **미드저니 프롬프트 (Midjourney Prompt):** Product photography of a "무빙큐빅스 스마트 삼탠바이미 SET (GAT321HD11)". A sleek, dark gray or black smart TV on a minimalist movable stand in a bright, clean, modern living room. The TV screen clearly displays a popular Netflix interface. Emphasize affordability, smart features, and convenience. Soft shadows, professional studio lighting, focus on product details. --ar 1:1 --v 5.2 --style raw
+    가성비 끝판왕 '삼탠바이미' 등장! 💰✨
+    스마트 기능+이동성까지 완벽하게!
+    내 손안의 작은 극장 & 작업실!
+*   **이미지 프롬프트 (Midjourney Style):**
+    `A bright and dynamic scene with a cheerful person effortlessly rolling a sleek, modern black portable smart TV on a mobile stand across a stylish living space. Overlay icons of popular streaming apps like Netflix, YouTube, Disney+ are subtly integrated onto the screen. Clean architecture, abundant natural light, energetic, vibrant colors. --ar 1:1 --v 5.2`
 
-### **카드 4**
+### 컷 3: 메인 상품 하이라이트
 
 *   **텍스트:**
-    ✨**MD's PICK 2. 무빙큐빅스 FHD QLED 유무선 삼탠바이미**
-    "✅ 선 없는 자유! 프리미엄 Air 배터리!"
-    "✅ 압도적인 QLED 화질!"
-    "✅ 세련된 화이트 디자인!"
-    "👉 공간 제약 없는 '프리미엄 가성비'의 끝판왕!"
-*   **미드저니 프롬프트 (Midjourney Prompt):** Product photography of a "무빙큐빅스 FHD QLED 유 무선 삼탠바이미 화이트에디션". A stylish white smart TV on a modern movable stand in a chic, contemporary bedroom or lounge area. The screen shows a vibrant, high-definition QLED display of a beautiful landscape or movie scene. A person is comfortably watching, with no visible wires. Emphasize premium features, wireless freedom, and elegant design. High-key lighting, elegant, cozy atmosphere. --ar 1:1 --v 5.2 --style raw
+    30만원대 초반부터? 🤯 놀라운 가성비!
+    위드라이프 구글 32/43인치 삼탠바이미!
+    넷플릭스? 유튜브? 다 OK! 1등급 에너지 효율은 덤!
+*   **이미지 프롬프트 (Midjourney Style):**
+    `A person happily watching a movie on a sleek 32-inch black smart TV mounted on a mobile stand, positioned next to a comfortable sofa in a modern, well-lit living room. The TV screen clearly displays a vibrant streaming service interface. Warm, inviting atmosphere, focused on ease of use and entertainment. cinematic, high detail, cozy. --ar 1:1 --v 5.2`
+
+### 컷 4: 추가 상품 & 구매 유도
+
+*   **텍스트:**
+    더 커진 화면, 더 다양한 선택지! 📺
+    한성 QLED, 이노스 스마트TV, 초가성비 프리토스까지!
+    비싼 돈 주고 살 필요 없어! 지금 바로 만나러 가기! 🏃‍♀️💨 (링크는 프로필 확인!)
+*   **이미지 프롬프트 (Midjourney Style):**
+    `A collage of diverse, happy people engaging with stylish portable smart TVs on mobile stands in various home settings: someone watching TV in bed, another in the kitchen while cooking, a couple enjoying a movie in the living room. Emphasize versatility, modern design, and joyful use. Bright, aspirational, dynamic composition, warm inviting colors. --ar 1:1 --v 5.2`
