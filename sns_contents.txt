@@ -1,83 +1,60 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-## 1. 유튜브 쇼츠/틱톡용 15초 스크립트 (대사 위주)
+## 1. 유튜브 쇼츠/틱톡용 15초 스크립트
 
-**영상 제목:** 💸LG 스탠바이미 비싸서 포기? 30만원대로 무선 스마트TV 겟! #삼탠바이미 #가성비
+**(0-3초) ⚡️ [강렬하고 리듬감 있는 비트의 배경음악 시작, 화면은 '스탠바이미' 로고가 보였다가 비싼 가격표에 가려지는 효과]**
+**나레이션 (빠르고 흥분된 톤):** 스탠바이미 갖고 싶어서 통장 잔고 보고 좌절했어? (크게 한숨 쉬는 효과음)
+**자막:** 💥 스탠바이미, 꿈만 꿀 거야?
 
----
+**(3-8초) ✨ [화면 전환: 깔끔하고 세련된 '삼탠바이미'가 다양한 공간(침실, 거실)에서 활용되는 영상 클립들]**
+**나레이션:** 이제 좌절 금지! 30만원대 '가성비 삼탠바이미'가 왔잖아!
+**자막:** 🚀 30만원대! 스탠바이미 감성 그대로!
 
-**[시간] [화면 설명] [대사]**
+**(8-11초) 💡 [화면 전환: '위드라이프 구글 스마트 삼탠바이미' 제품 이미지와 함께 넷플릭스, 유튜브, 디즈니+ 등 OTT 앱 로고들이 빠르게 지나가는 효과]**
+**나레이션:** 구글 TV로 넷플릭스, 유튜브 다 되는 위드라이프! 30만원 초반인데 에너지 1등급까지!
+**자막:** 🌟 위드라이프: 구글TV+에너지1등급 (30만원대 초반!)
 
-**0-3초 (훅! 시선 강탈 구간)**
-*   **[장면]** 침대에 누워 휴대폰으로 비싼 LG 스탠바이미 가격 검색하다가 한숨 쉬는 사람. 화면에 `LG 스탠바이미 (100만원대...)` 가격이 크게 보임.
-*   **[대사]** "아... 스탠바이미 너무 비싸서 포기했어? 🤯"
-*   **[장면]** 갑자기 화면 전환! 밝고 경쾌한 배경에 30만원대 삼탠바이미 등장. (도파민 터지는 효과음)
-*   **[대사]** "잠깐! 그거 30만원대로 살 수 있다고?! (속삭이듯) 심지어 스마트TV야!"
+**(11-14초) 🚚 [화면 전환: '무빙큐빅스 스마트 삼탠바이미' 제품 이미지와 함께 방문 설치 기사가 친절하게 설치해주는 모습 또는 '조립 걱정 끝'을 시각적으로 보여주는 효과]**
+**나레이션:** 조립 싫다고? 걱정 마! 방문 설치까지 해주는 무빙큐빅스도 있어!
+**자막:** 🛠️ 무빙큐빅스: 방문설치로 편리함 끝판왕! (30만원대 중반)
 
-**3-8초**
-*   **[장면]** 첫 번째 상품 '위드라이프 32인치 구글 스마트 삼탠바이미'가 등장. 한 사람이 거실 소파에서 편하게 영화 보는 모습.
-*   **[대사]** "첫 번째! 30만원대 '위드라이프'! 구글 스마트TV에 이동식 스탠드까지 한 방에! 넷플릭스, 유튜브 바로 쏴! 🎬"
-*   **[자막]** 위드라이프 32인치 (30만원대)
-
-**8-12초**
-*   **[장면]** 두 번째 상품 '무빙큐빅스 32인치 유무선 배터리 삼탠바이미' 등장. 선 없이 침대, 베란다, 주방 등 다양한 공간을 스르륵 이동하며 사용하는 모습. QLED의 선명한 화질 강조.
-*   **[대사]** "진정한 무선 자유를 원해? 이건 '무빙큐빅스'! 40만원대 QLED 화질에 배터리 내장! 선 없이 어디든 쓱~ 이동 가능! ✨"
-*   **[자막]** 무빙큐빅스 32인치 QLED (40만원대)
-
-**12-15초 (클로징 & CTA)**
-*   **[장면]** 두 제품이 나란히 비교되는 화면. 만족스러운 표정으로 제품을 바라보는 사람.
-*   **[대사]** "LG 스탠바이미 살 돈으로 이거 두 개 살 수 있다니까? 더 자세한 정보는 댓글이나 링크 확인! 지금 바로 너만의 삼탠바이미 겟! 👆"
-*   **[자막]** 👆프로필 링크 확인! #삼탠바이미 #가성비템
+**(14-15초) 🔥 [화면 전환: 두 제품이 나란히 있는 모습, 또는 "가성비 끝판왕" 강조 이미지]**
+**나레이션:** 프로필 링크에서 나에게 딱 맞는 삼탠바이미를 만나봐!
+**자막:** 🛒 지금 바로 프로필 링크 클릭!
 
 ---
 
 ## 2. 인스타그램 카드뉴스 4컷
 
----
-
-### **[첫 번째 컷]**
-
+### **카드 1/4**
 *   **들어갈 텍스트:**
-    **LG 스탠바이미, 너무 비싸서 포기했다면? 🚨**
-    **'삼탠바이미'가 답이다!**
-    (핵심은 가격!)
-    #스탠바이미 #삼탠바이미 #가성비TV
-
+    **스탠바이미 로망, 가격 보고 포기했니? 😭**
+    ✨ **30만원대 '가성비 삼탠바이미'로 로망 실현!**
 *   **배경 이미지 Midjourney 스타일 영문 프롬프트:**
-    `A person looking disappointed, holding a smartphone showing a high price tag for 'LG StandbyMe'. In the background, a dramatic light breaks through, hinting at a solution. Modern, sleek, slightly futuristic atmosphere, soft cinematic lighting. --ar 1:1 --v 5.2`
+    A minimalist, modern living room. On one side, a young person looks disappointed at an empty space, with a thought bubble above their head showing a luxurious, expensive smart TV. On the other side, the same person is now cheerful, pointing proudly at a sleek, affordable mobile smart TV (삼탠바이미) in the same stylish room. The scene is bright and hopeful, with a transition from disappointment to joy. Pastel and soft neutral color palette. –ar 1:1 –v 5.2
 
----
-
-### **[두 번째 컷]**
-
+### **카드 2/4**
 *   **들어갈 텍스트:**
-    **✨ 30만원대? 스마트TV + 이동식 스탠드 한번에!**
-    **✅ 위드라이프 32인치 구글 스마트 삼탠바이미**
-    (첫 삼탠바이미 입문자에게 최적!)
-
+    **🌟 진정한 스마트TV 가성비 끝판왕!**
+    **위드라이프 구글 32인치 스마트 삼탠바이미**
+    ✅ 구글 TV로 넷플릭스, 유튜브, 모든 OTT 무제한!
+    ✅ 30만원 초반대 + 에너지 효율 1등급!
 *   **배경 이미지 Midjourney 스타일 영문 프롬프트:**
-    `A cozy modern living room, a smiling young adult effortlessly using a sleek 32-inch portable smart TV on a rolling stand. The TV screen clearly displays various app icons like Netflix and YouTube. Prominent text overlay of "30만원대" (300,000 KRW range) is subtly integrated. Bright, inviting, warm indoor lighting. --ar 1:1 --v 5.2`
+    A vibrant, modern 32-inch Google Smart TV on a minimalist mobile stand (삼탠바이미), positioned in a cozy yet contemporary living space. The TV screen clearly displays various OTT app icons like Netflix, YouTube, Disney+, and a vibrant movie scene. A happy, relaxed person is comfortably lounging nearby, enjoying the content. Bright, warm, inviting lighting. Scandinavian-inspired interior design. –ar 1:1 –v 5.2
 
----
-
-### **[세 번째 컷]**
-
+### **카드 3/4**
 *   **들어갈 텍스트:**
-    **🔋 무선 이동성에 QLED 화질까지!**
-    **✅ 무빙큐빅스 32인치 유무선 배터리 삼탠바이미**
-    (진정한 스탠바이미 경험, 프리미엄 가성비!)
-
+    **🚚 번거로움 ZERO! 방문설치로 편리함까지!**
+    **무빙큐빅스 스마트 삼탠바이미 SET**
+    ✅ 조립 걱정 NO! 전문 기사님이 직접 방문 설치!
+    ✅ 30만원대 중반으로 편리함과 가성비를 동시에!
 *   **배경 이미지 Midjourney 스타일 영문 프롬프트:**
-    `A dynamic split-scene image. On one side, a person is watching vibrant QLED content on a 32-inch portable smart TV in a bedroom. On the other side, the same TV is effortlessly being moved to a sunlit balcony, emphasizing its wireless battery power. No visible wires. Clean, minimalist, sophisticated design. Bright, airy, high-contrast lighting to highlight QLED. --ar 1:1 --v 5.2`
+    A clean, modern apartment interior. A friendly and professional installation technician is carefully setting up a stylish mobile smart TV (삼탠바이미). In the background, a relieved customer is smiling, clearly enjoying the hassle-free service. The scene emphasizes convenience and ease of setup. Bright, well-lit, and organized environment. –ar 1:1 –v 5.2
 
----
-
-### **[네 번째 컷]**
-
+### **카드 4/4**
 *   **들어갈 텍스트:**
-    **당신의 라이프스타일에 딱 맞는 #삼탠바이미는?**
-    **👉 더 많은 비교는 프로필 링크에서 확인하세요!**
-    (43인치 대화면 / 10만원대 극강 가성비도 있어요!)
-
-*   **배경 이미지 Midjourney 스타일 영문 프rompt:**
-    `A vibrant, dynamic collage or montage showcasing diverse people happily interacting with different models of portable smart TVs in various home settings (kitchen, gym, study, outdoor patio). Emphasize variety and personalization. Modern, clean aesthetic with energetic lighting and a sense of choice and lifestyle upgrade. --ar 1:1 --v 5.2`
+    **더 이상 망설이지 마세요! 로망은 현실이 된다!**
+    **지금 바로 프로필 링크에서**
+    **나에게 딱 맞는 가성비 삼탠바이미를 찾아보세요! 👇**
+*   **배경 이미지 Midjourney 스타일 영문 프롬프트:**
+    A dynamic and appealing collage. Different scenes of people of various ages enjoying their mobile smart TVs (삼탠바이미) in diverse settings: someone watching a movie in bed, another following a recipe in the kitchen, a couple playing games in the living room. Emphasize a modern, flexible, and affordable lifestyle enabled by the smart TV. Bright, cheerful colors, energetic composition. –ar 1:1 –v 5.2
