@@ -1,42 +1,74 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-## 1. 유튜브 쇼츠/틱톡 15초 스크립트
+## 1. 유튜브 쇼츠/틱톡용 15초 스크립트 (대사 위주)
 
-**제목:** LG 스탠바이미 비싸서 포기했어? 댓츠 노노! 🙅‍♀️ 갓성비 '삼탠바이미' 1/3 가격에 겟!
+**[영상 컨셉]**
+빠른 전환, 유쾌하고 공감 가는 말투, '비싼 스탠바이미'와 '가성비 삼탠바이미'의 극명한 대비를 시각적으로 보여줌. 첫 3초 안에 시청자의 공감을 얻어 시선 고정!
 
-**(0-3초) 훅 - 빠르고 경쾌한 배경음악 시작, 자막 효과 강하게**
-(내레이션) "LG 스탠바이미 비싸서 포기했죠? 댓츠 노노! 🙅‍♀️ 이젠 1/3 가격으로 갓성비 '삼탠바이미' 겟하세요!"
-(화면: 고민하는 표정 -> 환하게 웃는 표정으로 전환, '삼탠바이미' 제품 클로즈업)
+---
 
-**(4-10초) 핵심 메시지 및 제품 소개 - 제품의 실제 활용 모습 빠르게 전환**
-(내레이션) "침실, 주방, 작업실 어디든 넷플릭스, 유튜브가 따라오는 이동식 스마트TV! 🤩"
-(내레이션) "'위드라이프 32인치/40인치 구글 삼탠바이미'가 단 30만원대에! 음성인식은 기본, 스마트 기능 다 됩니다!"
-(화면: 침대 옆, 주방 식탁 위, 책상 옆 등 다양한 공간에서 제품 활용하는 모습 빠르게 교차)
+**[스크립트]**
 
-**(11-15초) 장점 강조 및 CTA - 강력한 효과음과 함께, 최종 제품 및 구매 유도 문구 노출**
-(내레이션) "스탠바이미 로망, 지갑 걱정 없이 완벽히 이루세요! 💸 지금 바로 프로필 링크에서 내게 맞는 삼탠바이미 최저가 확인!"
-(화면: '위드라이프 32인치/40인치' 제품 나란히 비교, 가격 강조, '최저가 확인!' 자막 크게, 프로필 링크 유도)
+*   **0-3초 (훅)**
+    *   **나레이션:** "아.. 스탠바이미 너무 예쁜데.. 가격 실화냐고! 💸"
+    *   **화면:** (울상 짓는 표정, 스탠바이미 고가 이미지 잠깐 노출 후 좌절하는 제스처)
+*   **3-7초 (문제 제기 & 솔루션)**
+    *   **나레이션:** "걱정 마! 내가 찾았어! 일명 '삼탠바이미'!"
+    *   **화면:** (갑자기 밝아지는 표정, 엄지 척! '삼탠바이미' 키워드 큼직하게 노출)
+*   **7-11초 (제품 소개 1 - 프리토스)**
+    *   **나레이션:** "20만원대 프리토스 32인치! 침실 인테리어 끝! 화이트 디자인에 구글TV까지!"
+    *   **화면:** (프리토스 32인치 제품 이미지와 함께 침실에 놓인 활용 모습 빠르게 전환)
+*   **11-14초 (제품 소개 2 - 위드라이프)**
+    *   **나레이션:** "거실용은? 43인치 위드라이프! 30만원대에 대화면+1등급 효율! 영화관이 집으로!"
+    *   **화면:** (위드라이프 43인치 제품 이미지와 함께 거실에서 가족이 즐기는 모습 빠르게 전환)
+*   **14-15초 (클로징 & CTA)**
+    *   **나레이션:** "더 많은 삼탠바이미는 프로필 링크에서!"
+    *   **화면:** (다양한 삼탠바이미 제품들이 모여있는 콜라주, "프로필 링크 클릭!" 자막 강조)
 
 ---
 
 ## 2. 인스타그램 카드뉴스 4컷
 
-### 1컷
-*   **텍스트:** LG 스탠바이미 비싸서 포기했다면? 🙅‍♀️ 갓성비 '삼탠바이미'가 답!
-*   **이미지 프롬프트 (Midjourney 스타일):**
-    "A young, stylish woman sighs, looking longingly at a sleek, expensive LG StandbyMe TV in a luxurious setting. Next to her, a bright, modern-style portable smart TV (SamtanbyMe) is shown with a happy person easily moving it around a cozy, inviting apartment. Emphasize contrast between aspiration and affordability, with warm and inviting lighting. Realistic photo, --ar 1:1 --v 5.2"
+---
 
-### 2컷
-*   **텍스트:** 침실, 주방, 작업실 어디든! 🛋️✨ 이동식 스마트TV, 넷플릭스/유튜브 풀코스로 즐겨봐!
-*   **이미지 프롬프트 (Midjourney 스타일):**
-    "A split image or montage showing a modern portable smart TV (SamtanbyMe style) seamlessly integrated into various home settings: a person watching Netflix in a cozy bedroom, another person cooking and watching YouTube in a bright kitchen, and a third person working with the TV as a secondary monitor in a stylish home office. Emphasize mobility and versatile smart features. Clean, minimalist aesthetic, natural light, --ar 1:1 --v 5.2"
+### **첫 번째 컷 (Hook)**
 
-### 3컷
-*   **텍스트:** 30만원대 혜자템! 💰 위드라이프 32인치 구글 삼탠바이미. 1/3 가격으로 완벽 스마트 라이프!
-*   **이미지 프롬프트 (Midjourney 스타일):**
-    "A clear, close-up shot of the 'Withlife 32-inch Google SamtanbyMe' smart TV, displaying the Google TV interface with prominent Netflix and YouTube logos. A hand is holding a modern remote control, ready to interact. The background is a softly blurred, chic living space, suggesting affordability and high-tech. Bright, inviting, detailed, --ar 1:1 --v 5.2"
+*   **들어갈 텍스트:**
+    **스탠바이미 갖고싶은데... 💸 너무 비싸?**
+    **이젠 '삼탠바이미'로 똑똑하게 즐겨!**
+*   **배경 이미지 Midjourney 스타일 영문 프롬프트:**
+    `A stylish, minimalist living room with soft ambient lighting. In the foreground, a blurred, expensive-looking mobile smart TV. An overlay graphic showing a sad face emoji and a large stack of money with a red cross mark, indicating high cost. In the background, a glowing, futuristic "solution" lightbulb icon. Cinematic, high contrast, clean lines, modern aesthetic. --ar 1:1 --v 5.2`
 
-### 4컷
-*   **텍스트:** 대화면은 위드라이프 40인치! 🎬 영화/드라마 몰입감 UP! ⬆️ 지금 바로 인생템 겟하세요!
-*   **이미지 프롬프트 (Midjourney 스타일):**
-    "A stylish couple or small family happily engrossed in watching a high-definition movie on the 'Withlife 40-inch Google SamtanbyMe' smart TV in a comfortable, modern living room. The large screen creates an immersive, cinematic experience. Warm, ambient lighting, cozy atmosphere, with a subtle call-to-action overlay area. Realistic, --ar 1:1 --v 5.2"
+---
+
+### **두 번째 컷 (메인 추천 1 - 프리토스 32인치)**
+
+*   **들어갈 텍스트:**
+    **✨ 20만원대 감성! 프리토스 32인치 구글 삼탠바이미**
+    *   **화이트 디자인 + 구글TV = 침실/서재 인테리어 끝!**
+    *   **압도적인 가성비로 나만의 공간 완성!**
+*   **배경 이미지 Midjourney 스타일 영문 프롬프트:**
+    `A cozy, clean white bedroom interior bathed in soft morning light. A sleek, white 32-inch mobile smart TV (like a StandbyME alternative) is positioned near the bed, displaying a vibrant streaming service logo. A person is comfortably lounging on the bed, looking at the screen. Focus on minimalist design, comfort, and the harmonious integration of the device into the decor. --ar 1:1 --v 5.2`
+
+---
+
+### **세 번째 컷 (메인 추천 2 - 위드라이프 43인치)**
+
+*   **들어갈 텍스트:**
+    **📺 43인치 대화면 몰입감! 위드라이프 43인치 구글 삼탠바이미**
+    *   **30만원대에 거실 영화관! 1등급 에너지 효율까지!**
+    *   **온 가족이 함께 즐기는 압도적인 시청 경험!**
+*   **배경 이미지 Midjourney 스타일 영문 프롬프트:**
+    `A spacious, modern living room with warm, inviting lighting. A large 43-inch mobile smart TV (like a StandbyME alternative) is centrally placed, vividly displaying a scene from a blockbuster movie. A family or group of friends is comfortably seated on a large sofa, engrossed in the screen. Emphasize cinematic immersion, shared enjoyment, and a cozy yet expansive feel. --ar 1:1 --v 5.2`
+
+---
+
+### **네 번째 컷 (총정리 및 CTA)**
+
+*   **들어갈 텍스트:**
+    **내 취향은? 스탠바이미 가성비, 지금 바로 비교해봐!**
+    **👆 더 많은 삼탠바이미 & 구매 링크는 프로필에서!**
+*   **배경 이미지 Midjourney 스타일 영문 프롬프트:**
+    `A dynamic and vibrant collage showcasing various mobile smart TVs (StandbyME alternatives) in different sizes and settings. Icons representing "price tag," "Wi-Fi signal," "Netflix logo," "popcorn," "sofa," and an upward-pointing arrow (for link) are creatively integrated around the TVs. The overall mood is exciting, inspiring, and suggests smart shopping choices. --ar 1:1 --v 5.2`
+
+---
