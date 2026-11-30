@@ -1,74 +1,65 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-## 1. 유튜브 쇼츠/틱톡용 15초 스크립트 (대사 위주)
+## 📺 1. 유튜브 쇼츠/틱톡용 15초 스크립트
 
-**[영상 컨셉]**
-빠른 전환, 유쾌하고 공감 가는 말투, '비싼 스탠바이미'와 '가성비 삼탠바이미'의 극명한 대비를 시각적으로 보여줌. 첫 3초 안에 시청자의 공감을 얻어 시선 고정!
+**제목:** 스탠바이미 비싸서 포기? 댓츠 노노! 10년차 MD의 초특급 '삼탠바이미' 대공개!
 
----
+**[1초-3초] 훅 (Hook)**
+*   **화면:** LG 스탠바이미 광고 영상 (혹은 이미지)이 빠르게 지나가고, "헉! 이 가격 실화?!" 같은 자막과 함께 '비싼 가격'이 강조됨.
+*   **대사:** "스탠바이미... 침 흘리다 가격보고 포기했죠? **댓츠 노노! 지금 당장 이거 보세요!**"
 
-**[스크립트]**
+**[4초-7초] 위드라이프 삼탠바이미 소개**
+*   **화면:** 깔끔한 거실, 주방 등 다양한 공간에서 '위드라이프 구글 32인치 스마트 삼탠바이미'가 부드럽게 움직이며 OTT 시청하는 모습. 주요 기능 자막 ('구글 OS', '30만원대', '1등급')
+*   **대사:** "30만원대에 구글 OS, 넷플릭스, 유튜브 다 되는 스마트 TV가 이동식으로?! MD가 뽑은 **가성비 킹, 위드라이프 삼탠바이미!** 전기세도 1등급!"
 
-*   **0-3초 (훅)**
-    *   **나레이션:** "아.. 스탠바이미 너무 예쁜데.. 가격 실화냐고! 💸"
-    *   **화면:** (울상 짓는 표정, 스탠바이미 고가 이미지 잠깐 노출 후 좌절하는 제스처)
-*   **3-7초 (문제 제기 & 솔루션)**
-    *   **나레이션:** "걱정 마! 내가 찾았어! 일명 '삼탠바이미'!"
-    *   **화면:** (갑자기 밝아지는 표정, 엄지 척! '삼탠바이미' 키워드 큼직하게 노출)
-*   **7-11초 (제품 소개 1 - 프리토스)**
-    *   **나레이션:** "20만원대 프리토스 32인치! 침실 인테리어 끝! 화이트 디자인에 구글TV까지!"
-    *   **화면:** (프리토스 32인치 제품 이미지와 함께 침실에 놓인 활용 모습 빠르게 전환)
-*   **11-14초 (제품 소개 2 - 위드라이프)**
-    *   **나레이션:** "거실용은? 43인치 위드라이프! 30만원대에 대화면+1등급 효율! 영화관이 집으로!"
-    *   **화면:** (위드라이프 43인치 제품 이미지와 함께 거실에서 가족이 즐기는 모습 빠르게 전환)
-*   **14-15초 (클로징 & CTA)**
-    *   **나레이션:** "더 많은 삼탠바이미는 프로필 링크에서!"
-    *   **화면:** (다양한 삼탠바이미 제품들이 모여있는 콜라주, "프로필 링크 클릭!" 자막 강조)
+**[8초-11초] 무빙큐빅스 삼탠바이미 소개**
+*   **화면:** 고급스러운 침실, 베란다 등에서 '무빙큐빅스 QLED 유무선 프리미엄 삼탠바이미'가 무선으로 사용되는 모습. QLED 화질 강조. 자막 ('QLED 화질', '무선 배터리', '프리미엄')
+*   **대사:** "화질 포기 못해? QLED에 무선 배터리까지! 완벽한 이동성을 자랑하는 **무빙큐빅스 프리미엄 삼탠바이미!** 디자인도 예쁘다구!"
+
+**[12초-15초] 마무리 및 CTA**
+*   **화면:** 5가지 상품이 카드 형태로 빠르게 지나가고, "MD's Pick" 로고와 함께 "지금 바로 확인!" 문구 강조.
+*   **대사:** "MD가 직접 고른 '스탠바이미 가성비' 끝판왕들! **더 많은 추천템은 댓글 링크에서 확인하세요!** 후회 안 할 걸?"
 
 ---
 
-## 2. 인스타그램 카드뉴스 4컷
+## 📸 2. 인스타그램 카드뉴스 4컷
 
----
+### 1컷
+*   **텍스트:**
+    **LG 스탠바이미 탐났다면 주목! 👀**
+    비싼 가격에 눈물 흘렸던 당신을 위한
+    **10년차 MD's Pick!**
+    **'스탠바이미 가성비' 끝판왕 등장!**
+    #스탠바이미 #가성비 #삼탠바이미 #이동식TV
+*   **Midjourney 프롬프트 (영문):**
+    `A modern, minimalist living room with warm sunlight. In the center, a sleek mobile smart TV on a stand, looking luxurious but with a blurred background showing a price tag being crossed out. A hand points towards the screen. High contrast, cinematic lighting, --ar 1:1 --v 5.2`
 
-### **첫 번째 컷 (Hook)**
+### 2컷
+*   **텍스트:**
+    **[BEST 가성비 킹] 위드라이프 구글 32인치 스마트 삼탠바이미**
+    ✅ 30만원대 초반의 경이로운 가격!
+    ✅ 구글 안드로이드 OS 기본 탑재! (넷플릭스, 유튜브 바로!)
+    ✅ 1등급 에너지 효율로 전기세 걱정 끝!
+    **MD 한줄평: 스마트+가격, 두 마리 토끼 다 잡았다!**
+*   **Midjourney 프롬프트 (영문):**
+    `A cozy bedroom or a bright kitchen with a 32-inch smart TV on a white mobile stand. The TV screen clearly displays the Google Android TV interface with app icons like Netflix and YouTube. A person is comfortably watching. Clean, bright, realistic photo, --ar 1:1 --v 5.2`
 
-*   **들어갈 텍스트:**
-    **스탠바이미 갖고싶은데... 💸 너무 비싸?**
-    **이젠 '삼탠바이미'로 똑똑하게 즐겨!**
-*   **배경 이미지 Midjourney 스타일 영문 프롬프트:**
-    `A stylish, minimalist living room with soft ambient lighting. In the foreground, a blurred, expensive-looking mobile smart TV. An overlay graphic showing a sad face emoji and a large stack of money with a red cross mark, indicating high cost. In the background, a glowing, futuristic "solution" lightbulb icon. Cinematic, high contrast, clean lines, modern aesthetic. --ar 1:1 --v 5.2`
+### 3컷
+*   **텍스트:**
+    **[프리미엄 가성비] 무빙큐빅스 QLED 유무선 프리미엄 삼탠바이미**
+    ✅ QLED 패널로 압도적인 화질!
+    ✅ 유/무선 'Air 배터리'로 완벽한 이동성!
+    ✅ 세련된 화이트 에디션 디자인!
+    **MD 한줄평: 화질+이동성, 스탠바이미 감성 그대로!**
+*   **Midjourney 프롬프트 (영문):**
+    `A chic, minimalist home office or a modern living room. A sleek white mobile QLED TV on a stand, powered wirelessly, displaying vibrant, high-definition content. Focus on the screen's vivid colors and the product's premium design. Soft, diffused lighting, --ar 1:1 --v 5.2`
 
----
-
-### **두 번째 컷 (메인 추천 1 - 프리토스 32인치)**
-
-*   **들어갈 텍스트:**
-    **✨ 20만원대 감성! 프리토스 32인치 구글 삼탠바이미**
-    *   **화이트 디자인 + 구글TV = 침실/서재 인테리어 끝!**
-    *   **압도적인 가성비로 나만의 공간 완성!**
-*   **배경 이미지 Midjourney 스타일 영문 프롬프트:**
-    `A cozy, clean white bedroom interior bathed in soft morning light. A sleek, white 32-inch mobile smart TV (like a StandbyME alternative) is positioned near the bed, displaying a vibrant streaming service logo. A person is comfortably lounging on the bed, looking at the screen. Focus on minimalist design, comfort, and the harmonious integration of the device into the decor. --ar 1:1 --v 5.2`
-
----
-
-### **세 번째 컷 (메인 추천 2 - 위드라이프 43인치)**
-
-*   **들어갈 텍스트:**
-    **📺 43인치 대화면 몰입감! 위드라이프 43인치 구글 삼탠바이미**
-    *   **30만원대에 거실 영화관! 1등급 에너지 효율까지!**
-    *   **온 가족이 함께 즐기는 압도적인 시청 경험!**
-*   **배경 이미지 Midjourney 스타일 영문 프롬프트:**
-    `A spacious, modern living room with warm, inviting lighting. A large 43-inch mobile smart TV (like a StandbyME alternative) is centrally placed, vividly displaying a scene from a blockbuster movie. A family or group of friends is comfortably seated on a large sofa, engrossed in the screen. Emphasize cinematic immersion, shared enjoyment, and a cozy yet expansive feel. --ar 1:1 --v 5.2`
-
----
-
-### **네 번째 컷 (총정리 및 CTA)**
-
-*   **들어갈 텍스트:**
-    **내 취향은? 스탠바이미 가성비, 지금 바로 비교해봐!**
-    **👆 더 많은 삼탠바이미 & 구매 링크는 프로필에서!**
-*   **배경 이미지 Midjourney 스타일 영문 프롬프트:**
-    `A dynamic and vibrant collage showcasing various mobile smart TVs (StandbyME alternatives) in different sizes and settings. Icons representing "price tag," "Wi-Fi signal," "Netflix logo," "popcorn," "sofa," and an upward-pointing arrow (for link) are creatively integrated around the TVs. The overall mood is exciting, inspiring, and suggests smart shopping choices. --ar 1:1 --v 5.2`
-
----
+### 4컷
+*   **텍스트:**
+    **MD가 엄선한 스탠바이미 가성비템!**
+    지금 바로 프로필 링크 클릭해서
+    **'MD's Pick 스탠바이미 가성비 상품 BEST 5'**
+    모두 확인하고 현명한 소비하세요!
+    **(10만원대 초가성비템도 있어요!)**
+*   **Midjourney 프롬프트 (영문):**
+    `A flat lay image of various smart gadgets and mobile TV stands. Top-down view, organized beautifully on a light wooden table. Include small tags like 'BEST DEAL', 'MD PICK'. Clean, well-lit, product photography style, --ar 1:1 --v 5.2`
