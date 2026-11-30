@@ -1,65 +1,73 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-## 📺 1. 유튜브 쇼츠/틱톡용 15초 스크립트
+## 1. 유튜브 쇼츠/틱톡용 15초 스크립트
 
-**제목:** 스탠바이미 비싸서 포기? 댓츠 노노! 10년차 MD의 초특급 '삼탠바이미' 대공개!
+**제목:** LG 스탠바이미 비싸서 포기? 😱 2024년 '이것'이 대세! 가성비 끝판왕 삼탠바이미 TOP2!
 
-**[1초-3초] 훅 (Hook)**
-*   **화면:** LG 스탠바이미 광고 영상 (혹은 이미지)이 빠르게 지나가고, "헉! 이 가격 실화?!" 같은 자막과 함께 '비싼 가격'이 강조됨.
-*   **대사:** "스탠바이미... 침 흘리다 가격보고 포기했죠? **댓츠 노노! 지금 당장 이거 보세요!**"
+**(화면 전환 빠르고 역동적인 영상, 가격표 비유 등 시각 효과)**
 
-**[4초-7초] 위드라이프 삼탠바이미 소개**
-*   **화면:** 깔끔한 거실, 주방 등 다양한 공간에서 '위드라이프 구글 32인치 스마트 삼탠바이미'가 부드럽게 움직이며 OTT 시청하는 모습. 주요 기능 자막 ('구글 OS', '30만원대', '1등급')
-*   **대사:** "30만원대에 구글 OS, 넷플릭스, 유튜브 다 되는 스마트 TV가 이동식으로?! MD가 뽑은 **가성비 킹, 위드라이프 삼탠바이미!** 전기세도 1등급!"
+*   **0-3초 (훅 - 빠른 템포, 충격적인 가격표 효과음)**
+    **나레이션:** "LG 스탠바이미 갖고 싶죠? 근데 가격 때문에 지갑이... 텅장? 😱 이제 고민 끝! 이거 보세요!"
+    **(화면: LG 스탠바이미 가격표에 X 표시, 뒤이어 물음표와 함께 '삼탠바이미' 글자 등장)**
 
-**[8초-11초] 무빙큐빅스 삼탠바이미 소개**
-*   **화면:** 고급스러운 침실, 베란다 등에서 '무빙큐빅스 QLED 유무선 프리미엄 삼탠바이미'가 무선으로 사용되는 모습. QLED 화질 강조. 자막 ('QLED 화질', '무선 배터리', '프리미엄')
-*   **대사:** "화질 포기 못해? QLED에 무선 배터리까지! 완벽한 이동성을 자랑하는 **무빙큐빅스 프리미엄 삼탠바이미!** 디자인도 예쁘다구!"
+*   **3-7초 (문제 제기 & 솔루션 제시)**
+    **나레이션:** "비싼 스탠바이미 대신 '삼탠바이미'가 대세! 이동식 TV, 스마트 기능은 그대로! 가격은 반의 반!"
+    **(화면: 다양한 공간에서 삼탠바이미를 편리하게 사용하는 모습 빠르게 편집)**
 
-**[12초-15초] 마무리 및 CTA**
-*   **화면:** 5가지 상품이 카드 형태로 빠르게 지나가고, "MD's Pick" 로고와 함께 "지금 바로 확인!" 문구 강조.
-*   **대사:** "MD가 직접 고른 '스탠바이미 가성비' 끝판왕들! **더 많은 추천템은 댓글 링크에서 확인하세요!** 후회 안 할 걸?"
+*   **7-11초 (메인 추천 1 - 위드라이프 구글 32인치)**
+    **나레이션:** "첫째, **30만원대 구글 스마트TV! 32인치 대화면**에 넷플릭스, 유튜브 바로! 완벽하죠?"
+    **(화면: 위드라이프 32인치 제품 클로즈업, 화면에 넷플릭스/유튜브 UI 오버레이, '32인치', '구글 스마트TV' 텍스트 강조)**
+
+*   **11-14초 (메인 추천 2 - 메가자이언트 24인치)**
+    **나레이션:** "둘째, **10만원대 24인치!** 침대 옆, 주방 어디든 쏙! 가성비 끝판왕은 바로 이거!"
+    **(화면: 메가자이언트 24인치 제품 클로즈업, 작은 방이나 주방에서 활용하는 모습, '10만원대', '컴팩트' 텍스트 강조)**
+
+*   **14-15초 (클로징 & CTA)**
+    **나레이션:** "자세한 비교는 프로필 링크에서! 지금 바로 확인하세요!"
+    **(화면: 제품들 이미지 콜라주, 프로필 링크 유도 문구와 함께 웹사이트 링크 아이콘 등장)**
 
 ---
 
-## 📸 2. 인스타그램 카드뉴스 4컷
+## 2. 인스타그램 카드뉴스 4컷
 
-### 1컷
-*   **텍스트:**
-    **LG 스탠바이미 탐났다면 주목! 👀**
-    비싼 가격에 눈물 흘렸던 당신을 위한
-    **10년차 MD's Pick!**
-    **'스탠바이미 가성비' 끝판왕 등장!**
-    #스탠바이미 #가성비 #삼탠바이미 #이동식TV
-*   **Midjourney 프롬프트 (영문):**
-    `A modern, minimalist living room with warm sunlight. In the center, a sleek mobile smart TV on a stand, looking luxurious but with a blurred background showing a price tag being crossed out. A hand points towards the screen. High contrast, cinematic lighting, --ar 1:1 --v 5.2`
+### **카드 1**
 
-### 2컷
-*   **텍스트:**
-    **[BEST 가성비 킹] 위드라이프 구글 32인치 스마트 삼탠바이미**
-    ✅ 30만원대 초반의 경이로운 가격!
-    ✅ 구글 안드로이드 OS 기본 탑재! (넷플릭스, 유튜브 바로!)
-    ✅ 1등급 에너지 효율로 전기세 걱정 끝!
-    **MD 한줄평: 스마트+가격, 두 마리 토끼 다 잡았다!**
-*   **Midjourney 프롬프트 (영문):**
-    `A cozy bedroom or a bright kitchen with a 32-inch smart TV on a white mobile stand. The TV screen clearly displays the Google Android TV interface with app icons like Netflix and YouTube. A person is comfortably watching. Clean, bright, realistic photo, --ar 1:1 --v 5.2`
+*   **들어갈 텍스트:**
+    **상단:** 🚫 텅장 브레이커, LG 스탠바이미 대신!
+    **하단:** "스탠바이미 갖고 싶어서 돈 모았는데... 왜 이렇게 비싸? 😥"
+    (**태그:** #스탠바이미 #LG스탠바이미 #비싸서포기 #가성비TV)
 
-### 3컷
-*   **텍스트:**
-    **[프리미엄 가성비] 무빙큐빅스 QLED 유무선 프리미엄 삼탠바이미**
-    ✅ QLED 패널로 압도적인 화질!
-    ✅ 유/무선 'Air 배터리'로 완벽한 이동성!
-    ✅ 세련된 화이트 에디션 디자인!
-    **MD 한줄평: 화질+이동성, 스탠바이미 감성 그대로!**
-*   **Midjourney 프롬프트 (영문):**
-    `A chic, minimalist home office or a modern living room. A sleek white mobile QLED TV on a stand, powered wirelessly, displaying vibrant, high-definition content. Focus on the screen's vivid colors and the product's premium design. Soft, diffused lighting, --ar 1:1 --v 5.2`
+*   **배경 이미지 생성용 Midjourney 영문 프롬프트:**
+    `A person looking frustrated and disappointed, holding an empty wallet, standing in a dimly lit room with an expensive, sleek smart TV in the background. The TV screen shows a high price tag. Cinematic, realistic, high contrast, dramatic lighting. --ar 4:5 --style raw --v 5.2`
 
-### 4컷
-*   **텍스트:**
-    **MD가 엄선한 스탠바이미 가성비템!**
-    지금 바로 프로필 링크 클릭해서
-    **'MD's Pick 스탠바이미 가성비 상품 BEST 5'**
-    모두 확인하고 현명한 소비하세요!
-    **(10만원대 초가성비템도 있어요!)**
-*   **Midjourney 프롬프트 (영문):**
-    `A flat lay image of various smart gadgets and mobile TV stands. Top-down view, organized beautifully on a light wooden table. Include small tags like 'BEST DEAL', 'MD PICK'. Clean, well-lit, product photography style, --ar 1:1 --v 5.2`
+### **카드 2**
+
+*   **들어갈 텍스트:**
+    **상단:** ✨ 이동식 TV의 신세계! '삼탠바이미'가 답이다!
+    **하단:** 이동식 스탠드 + 스마트TV/모니터 조합으로 가격은 DOWN! 편리함은 UP!
+    (**태그:** #삼탠바이미 #이동식TV #스마트TV #가심비템)
+
+*   **배경 이미지 생성용 Midjourney 영문 프롬프트:**
+    `A bright, airy, modern apartment living room with a sleek, minimalist mobile TV (SamtanbyMe style) being effortlessly rolled by a hand. The screen displays vibrant streaming content. Soft natural light, cozy and high-tech atmosphere, cinematic, realistic. --ar 4:5 --style raw --v 5.2`
+
+### **카드 3**
+
+*   **들어갈 텍스트:**
+    **상단:** 🔥 베스트픽 1: 압도적 가성비! 32인치 구글 스마트TV (30만원대)
+    **하단:** 넷플릭스, 유튜브 바로! 1등급 에너지 효율까지! 진정한 스탠바이미 경험!
+    **(제품명:** 위드라이프 구글 32인치 스마트TV 무빙라이프 삼탠바이미 세트)
+    (**태그:** #구글TV #32인치TV #스마트TV추천 #위드라이프)
+
+*   **배경 이미지 생성용 Midjourney 영문 프롬프트:**
+    `A modern 32-inch mobile smart TV (SamtanbyMe style) with the Google TV interface showing Netflix, positioned beside a comfortable, minimal bed in a brightly lit bedroom. A cup of coffee is on the bedside table. Cozy, serene, high-resolution, cinematic, realistic. --ar 4:5 --style raw --v 5.2`
+
+### **카드 4**
+
+*   **들어갈 텍스트:**
+    **상단:** 💰 베스트픽 2: 충격적 최저가! 24인치 이동식 모니터 (10만원대)
+    **하단:** 좁은 공간, 서브용으로 딱! OTT 스틱만 더하면 스마트TV 변신!
+    **(제품명:** 메가자이언트 삼탠바이미 SET 이동식 TV 거치대 스탠바이미 중소바이미)
+    (**태그:** #10만원대TV #24인치모니터 #미니TV #가성비최고)
+
+*   **배경 이미지 생성용 Midjourney 영문 프롬프트:**
+    `A compact 24-inch mobile monitor (SamtanbyMe style) displaying a cooking recipe on its screen, positioned neatly on a small, modern kitchen island. A chromecast dongle is subtly attached. Clean, functional, bright space with soft daylight. Realistic, high-resolution. --ar 4:5 --style raw --v 5.2`
