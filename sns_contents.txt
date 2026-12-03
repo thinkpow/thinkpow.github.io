@@ -1,55 +1,47 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-### 1. 유튜브 쇼츠 / 틱톡용 15초 숏폼 스크립트
+## 🎬 1. 유튜브 쇼츠 / 틱톡용 15초 스크립트 (도파민 폭발 훅 장착)
 
-* **장르/분위기:** 도파민 폭발, 트렌디, 공감형 인테리어 꿀템 소개
-* **출연자:** 크리에이터 (침대에 누워있다가 주방, 거실로 순식간에 이동하는 모션)
+* **총 분량:** 15초
+* **연출 톤:** 빠르게 몰아치며 시선을 강탈하는 자극적이고 트렌디한 내레이션 & 자막 연출
 
-```text
-[00:00 - 00:03] (Hook - 시선 강탈 구간)
-화면 효과: 급정색하며 카메라 렌즈를 손으로 툭 치는 모션 + 화면 번쩍임 효과
-자막: "집에서 TV 이 짓거리 하고 있으면 당장 버리세요!!"
-나레이션: "아직도 콘센트 찾아 헤매니? 집순이들 삶의 질 200% 올려주는 이거 모르면 손해!"
-
-[00:03 - 00:10] (Body - 핵심 장점 소구)
-화면 전환: 침대에서 주방으로, 주방에서 욕조 앞까지 스탠드를 끌고 다니며 넷플릭스를 보는 모습 빠른 속도감으로 편집 (컷 편집 극대화)
-자막: [선 없는 자유! 무선 배터리 삼탠바이미]
-나레이션: "선 하나 없이 거실, 침실, 심지어 베란다까지 내 맘대로 끌고 다니는 무선 삼탠바이미! 넷플릭스, 유튜브가 자체 구동까지 된다고?"
-
-[00:10 - 00:15] (CTA - 구매 유도)
-화면 전환: 깔끔한 화이트 인테리어 속 스마트 TV 화면 클로즈업 후 고정
-자막: "30만원대로 나만의 영화관 완성 🎬 (프로필 링크 확인!)"
-나레이션: "침대 밖은 위험해? 이제 집 안 어디가나 내 지정석이야. 고정 댓글 링크 확인해!"
-```
+| 시간 | 화면 연출 (Visual) | 오디오 / 대사 (Audio) |
+| :--- | :--- | :--- |
+| **0~3초 (Hook)** | 침대에 누워있던 사람이 벌떡 일어나며 스마트TV를 거실에서 침실로 1초 만에 끌고 오는 다이내믹한 컷. 화면 중앙에 **"집에 TV 왜 박아둠?"** 강렬한 자막 팝업. | **"집에 TV 아직도 거실에 박아두니? 넷플릭스 보려고 거실까지 기어가지 마라!"** |
+| **3~10초 (Core)** | 주방, 욕실, 침실을 자유롭게 넘나드는 삼탠바이미의 모습. '무선 배터리'와 '구글 OS' 아이콘 쾅쾅 박히는 연출. | **"선 꼬임 제로! 배터리 내장으로 욕실이든 테라스든 내 맘대로 끌고 다니는 무선 삼탠바이미 끝판왕!"** |
+| **10~15초 (Call to Action)** | 최저가 가격 텍스트가 바닥에서 솟구치듯 등장하며 고정 댓글/설명란 가리키는 손가락 모션. | **"거실, 침실 다이머스 영화관 만들기? 지금 당장 댓글창 링크 확인해!"** |
 
 ---
 
-### 2. 인스타그램 카드뉴스 4컷 기획 및 이미지 프롬프트
+## 🎨 2. 인스타그램 카드뉴스 4컷 (이미지 프롬프트 포함)
 
-#### [1컷] 훅 (Hook)
-* **카드 텍스트:** "집순이들 침대 밖으로 못 나오게 만드는 범인 공개.zip"
-* **Midjourney Prompt:**
-  ```text
-  A cozy, aesthetic Korean bedroom with soft warm lighting, a sleek white portable smart TV on a rolling stand next to the bed displaying a vibrant Netflix screen, hyper-realistic, interior design magazine style, 8k, photorealistic --ar 4:5 --v 6.0
-  ```
+### [1컷] 시선 강탈 훅 (Hook)
+* **화면 텍스트:** 
+  > "누워서 넷플릭스 보는데... 왜 거실까지 가냐?"
+  > 집콕러들 뼈 때리는 이동식 스마트 TV의 모든 것!
+* **Midjourney 프롬프트:**
+  > `A cozy modern bedroom interior at night, a sleek 32-inch smart TV on a rolling white movable stand next to the bed, glowing screen showing a popular movie, warm ambient lighting, highly detailed, photorealistic, 8k resolution, cinematic lighting --ar 4:5 --v 6.0`
 
-#### [2컷] 문제 제기 & 솔루션 소구 (메인 상품 1)
-* **카드 텍스트:** "설치 복잡하고 비싸다고? 30만 원대로 끝내는 가성비 끝판왕!"
-* **Midjourney Prompt:**
-  ```text
-  A clean and minimalist studio apartment living room, a modern 32-inch smart TV on a minimalist white movable stand, bright daylight, cozy interior aesthetics, highly detailed product photography style --ar 4:5 --v 6.0
-  ```
+### [2컷] 메인 추천 1 - 가성비 & 스마트 기능
+* **화면 텍스트:** 
+  > 🔥 위드라이프 구글 삼탠바이미 (30만 원대)
+  > - 32인치 넉넉한 화면 & 구글 안드로이드 OS
+  > - 전기세 아끼는 에너지 소비효율 1등급!
+* **Midjourney 프롬프트:**
+  > `A minimalist living room interior, a white 32-inch Android smart TV on a stylish movable wheel stand, clean aesthetic design, soft daylight streaming through the window, ultra-realistic, interior design photography --ar 4:5 --v 6.0`
 
-#### [3컷] 결정적 소구점 (메인 상품 2 - 무선 배터리)
-* **카드 텍스트:** "선 걸리적거림 1도 없음! 전원 코드 없이 집안 어디든 이동 슝~"
-* **Midjourney Prompt:**
-  ```text
-  A stylish young woman relaxing on a sunlit balcony, casually rolling a white wireless smart TV stand next to her, modern minimalist home interior, cinematic lighting, ultra-detailed --ar 4:5 --v 6.0
-  ```
+### [3컷] 메인 추천 2 - 무선 하이엔드 끝판왕
+* **화면 텍스트:** 
+  > ✨ 무빙큐빅스 프리미엄 배터리 무선 (40만 원대)
+  > - 전원 코드 없이 집안 어디나 100% 무선 자유 시청!
+  > - 선명한 FHD QLED 화질로 몰입감 폭발
+* **Midjourney 프롬프트:**
+  > `A luxurious modern apartment balcony, a wireless movable smart TV with a clean white finish being used outdoors without any power cords, sunny day, aesthetic lifestyle photography, high detail --ar 4:5 --v 6.0`
 
-#### [4컷] CTA (행동 유도)
-* **카드 텍스트:** "내 방을 5성급 영화관으로 만드는 법! 지금 프로필 링크에서 최저가 확인하기 👉"
-* **Midjourney Prompt:**
-  ```text
-  A sleek, modern white portable smart TV displaying a cozy movie scene in a luxurious living room, soft ambient lighting, clean composition, high-end tech advertisement style --ar 4:5 --v 6.0
-  ```
+### [4컷] 서브 추천 & 행동 유도 (CTA)
+* **화면 텍스트:** 
+  > 💡 15만 원대 원룸용부터 프리미엄까지!
+  > 내 방 크기와 예산에 딱 맞는 모델은?
+  > 👉 **프로필 링크에서 최저가 바로 확인하기!**
+* **Midjourney 프롬프트:**
+  > `A neatly organized small studio apartment, a compact 24-inch movable white smart TV stand next to a cozy desk, warm and cozy interior mood, high-end commercial product photography, 8k --ar 4:5 --v 6.0`
