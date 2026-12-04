@@ -1,47 +1,66 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-## 🎬 1. 유튜브 쇼츠 / 틱톡용 15초 스크립트 (도파민 폭발 훅 장착)
-
-* **총 분량:** 15초
-* **연출 톤:** 빠르게 몰아치며 시선을 강탈하는 자극적이고 트렌디한 내레이션 & 자막 연출
-
-| 시간 | 화면 연출 (Visual) | 오디오 / 대사 (Audio) |
-| :--- | :--- | :--- |
-| **0~3초 (Hook)** | 침대에 누워있던 사람이 벌떡 일어나며 스마트TV를 거실에서 침실로 1초 만에 끌고 오는 다이내믹한 컷. 화면 중앙에 **"집에 TV 왜 박아둠?"** 강렬한 자막 팝업. | **"집에 TV 아직도 거실에 박아두니? 넷플릭스 보려고 거실까지 기어가지 마라!"** |
-| **3~10초 (Core)** | 주방, 욕실, 침실을 자유롭게 넘나드는 삼탠바이미의 모습. '무선 배터리'와 '구글 OS' 아이콘 쾅쾅 박히는 연출. | **"선 꼬임 제로! 배터리 내장으로 욕실이든 테라스든 내 맘대로 끌고 다니는 무선 삼탠바이미 끝판왕!"** |
-| **10~15초 (Call to Action)** | 최저가 가격 텍스트가 바닥에서 솟구치듯 등장하며 고정 댓글/설명란 가리키는 손가락 모션. | **"거실, 침실 다이머스 영화관 만들기? 지금 당장 댓글창 링크 확인해!"** |
+제공해주신 블로그 포스트(삼탠바이미 이동식 TV 거치대 세트 중심)를 바탕으로 도파민이 폭발하는 15초 숏폼 스크립트와 인스타그램 카드뉴스 프레임을 구성했습니다.
 
 ---
 
-## 🎨 2. 인스타그램 카드뉴스 4컷 (이미지 프롬프트 포함)
+# 🎬 1. 유튜브 쇼츠/틱톡용 15초 숏폼 스크립트
 
-### [1컷] 시선 강탈 훅 (Hook)
-* **화면 텍스트:** 
-  > "누워서 넷플릭스 보는데... 왜 거실까지 가냐?"
-  > 집콕러들 뼈 때리는 이동식 스마트 TV의 모든 것!
-* **Midjourney 프롬프트:**
-  > `A cozy modern bedroom interior at night, a sleek 32-inch smart TV on a rolling white movable stand next to the bed, glowing screen showing a popular movie, warm ambient lighting, highly detailed, photorealistic, 8k resolution, cinematic lighting --ar 4:5 --v 6.0`
+* **장르/분위기:** 초고속 정보 폭격, 자취생/신혼부부 타겟 저격, 트렌디한 템포
+* **총 분량:** 15초
 
-### [2컷] 메인 추천 1 - 가성비 & 스마트 기능
-* **화면 텍스트:** 
-  > 🔥 위드라이프 구글 삼탠바이미 (30만 원대)
-  > - 32인치 넉넉한 화면 & 구글 안드로이드 OS
-  > - 전기세 아끼는 에너지 소비효율 1등급!
-* **Midjourney 프롬프트:**
-  > `A minimalist living room interior, a white 32-inch Android smart TV on a stylish movable wheel stand, clean aesthetic design, soft daylight streaming through the window, ultra-realistic, interior design photography --ar 4:5 --v 6.0`
+| 시간 | 화면 연출 (Visual) | 나레이션 / 대사 (Audio) | 자막 포인트 (Text) |
+| :---: | :--- | :--- | :--- |
+| **00~03초** <br>(💥훅) | 침대에 누워있는 사람 위로 TV가 부드럽게 이동하는 모습. 당황+감탄 표정. | **"잠깐! 아직도 비싼 TV 벽에 못 박으세요?"** | **벽에 구멍 뚫지 마세요! 🛑** |
+| **03~08초** | 거실, 침실, 주방까지 슥슥 끌고 다니며 넷플릭스 보는 릴레이 컷. | **"집 안 어디든 나를 따라다니는 무선 스마트 TV! 삼탠바이미 하나면 끝!"** | **집 안 어디든 무선 이동 📺** |
+| **08~12초** | 30만 원대 가성비 모델부터 코드 없는 프리미엄 무선 배터리 모델까지 슥 지나감. | **"설치도 필요 없고, 가격은 반값인데 퀄리티는 미쳤습니다."** | **반값에 득템하는 기회 💸** |
+| **12~15초** <br>(전환) | 화면에 '고정 링크' 화살표 팡! 뜨면서 제품 실루엣 강조. | **"올인원 세트 특가 정보, 댓글창 링크에서 확인하세요!"** | **👇 최저가 링크 확인!** |
 
-### [3컷] 메인 추천 2 - 무선 하이엔드 끝판왕
-* **화면 텍스트:** 
-  > ✨ 무빙큐빅스 프리미엄 배터리 무선 (40만 원대)
-  > - 전원 코드 없이 집안 어디나 100% 무선 자유 시청!
-  > - 선명한 FHD QLED 화질로 몰입감 폭발
-* **Midjourney 프롬프트:**
-  > `A luxurious modern apartment balcony, a wireless movable smart TV with a clean white finish being used outdoors without any power cords, sunny day, aesthetic lifestyle photography, high detail --ar 4:5 --v 6.0`
+---
 
-### [4컷] 서브 추천 & 행동 유도 (CTA)
-* **화면 텍스트:** 
-  > 💡 15만 원대 원룸용부터 프리미엄까지!
-  > 내 방 크기와 예산에 딱 맞는 모델은?
-  > 👉 **프로필 링크에서 최저가 바로 확인하기!**
+# 🎨 2. 인스타그램 카드뉴스 4컷 (텍스트 & Midjourney 프롬프트)
+
+### [1컷] 시선 강탈 타이틀 컷
+* **이미지 컨셉:** 감성적인 원룸 침실, 침대 옆에 깔끔하게 배치된 화이트 컬러의 32인치 삼탠바이미. 따스한 간접 조명과 넷플릭스가 켜진 화면.
+* **카드 텍스트:** 
+  > "벽에 구멍 뚝-! 이제 TV는 끌고 다니는 겁니다 📺"
+  > **집 안을 영화관으로 만드는 삼탠바이미 총정리**
 * **Midjourney 프롬프트:**
-  > `A neatly organized small studio apartment, a compact 24-inch movable white smart TV stand next to a cozy desk, warm and cozy interior mood, high-end commercial product photography, 8k --ar 4:5 --v 6.0`
+  > `A cozy modern minimalist bedroom, a sleek 32-inch white smart TV on a mobile wheels stand rolling near a comfortable bed, warm ambient lighting, playing a vibrant movie on screen, cozy interior design, photorealistic, 8k, hyper-detailed --ar 4:5`
+
+---
+
+### [2컷] 메인 추천 1 (가성비 끝판왕 32인치)
+* **이미지 컨셉:** 거실 소파 옆에서 깔끔하게 스탠딩되어 있는 32인치 가성비 삼탠바이미 세트. 미니멀한 인테리어.
+* **카드 텍스트:**
+  > **🏆 메인 픽 01. 가성비 & 활용도 끝판왕**
+  > * 대세 32인치 최적의 화면 크기
+  > * 방문 설치 지원으로 똥손도 OK!
+  > * **가격: 349,000원**
+* **Midjourney 프롬프트:**
+  > `A modern minimalist living room interior, a 32-inch white smart TV on a sturdy rolling stand next to a sofa, bright daylight, clean and tidy interior, aesthetic home decor, commercial product photography, 8k --ar 4:5`
+
+---
+
+### [3컷] 메인 추천 2 (프리미엄 무선 배터리형)
+* **이미지 컨셉:** 전원 선 없이 완벽하게 무선으로 베란다 홈카페나 침실 창가에 자유롭게 배치된 화이트 에디션 삼탠바이미.
+* **카드 텍스트:**
+  > **✨ 메인 픽 02. 프리미엄 무선 에디션**
+  > * 선의 제약이 없는 **Air 배터리 탑재**
+  > * 선명한 FHD QLED 화질
+  > * **가격: 425,360원**
+* **Midjourney 프롬프트:**
+  > `A luxury minimalist apartment corner, a cordless white smart TV with a built-in battery on a mobile stand placed near a sunny window, upscale interior design, soft natural lighting, high-end lifestyle vibe, photorealistic, 8k --ar 4:5`
+
+---
+
+### [4컷] 서브 추천 요약 & CTA (행동 유도)
+* **이미지 컨셉:** 10만 원대 컴팩트한 24인치 모델부터 1등급 알뜰 세트까지 한눈에 보기 쉽게 정리된 미니멀한 가구 배치 컷.
+* **카드 텍스트:**
+  > **💡 예산별 서브 추천 라인업**
+  > * 원룸용 10만 원대 24인치 세트
+  > * 전기요금 절약 1등급 알뜰 세트
+  > 
+  > 👉 **상세 스펙 및 최저가 링크는 프로필 링크 확인!**
+* **Midjourney 프롬프트:**
+  > `A neatly organized small study room or studio apartment, a compact 24-inch smart TV on a rolling stand on a wooden desk, cozy and practical interior, warm lighting, flatlay lifestyle mood, high resolution, 8k --ar 4:5`
