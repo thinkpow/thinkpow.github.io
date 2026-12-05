@@ -1,41 +1,42 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-도파민 폭발 15초 영상 제작자, **Social Media Visualizer**입니다. 
-제공해주신 캠핑용 랜턴 및 스마트 TV(삼탠바이미) 데이터를 바탕으로, 첫 3초 안에 스크롤을 멈추게 만들 숏폼 스크립트와 인스타그램 카드뉴스 프레임을 디자인했습니다.
+도파민 폭발 15초 숏폼 스크립트와 인스타그램 카드뉴스 디자인 프롬프트를 공개합니다!
 
 ---
 
-### 🎬 1. 유튜브 쇼츠 / 틱톡 15초 숏폼 스크립트
+### 🎬 1. 유튜브 쇼츠/틱톡용 15초 숏폼 스크립트
 
-* **주제:** 캠핑 감성 살리고 홈시네마까지 접수하는 반칙템 (캠핑용 랜턴 & 삼탠바이미)
-* **목표:** 도파민 자극 훅(Hook)을 통한 즉각적인 클릭 유도
+* **영상 길이:** 15초
+* **타겟:** 방구석 영화관을 꿈꾸는 1인 가구 및 감성 캠핑/인테리어족
+* **핵심 소구:** 20만 원대로 내 방을 특급 호텔 영화관으로 만드는 방법
 
-| 구간 | 화면 연출 (Visual) | 나레이션 / 대사 (Audio) |
-| :---: | :--- | :--- |
-| **0~3초 (Hook)** | 깜깜한 밤, 감성 랜턴 불빛이 켜지며 갑자기 화면이 거실 무빙 TV(삼탠바이미)로 촤르륵 전환되는 속도감 있는 컷합 | **"야, 캠핑장 가서 스마트폰으로 영화 보냐? 텐트 안에서 넷플릭스 100인치로 보는 법, 딱 3초만 봐라!"** |
-| **3~10초 (Body)** | 43인치 대화면 스마트 삼탠바이미의 선명한 화질과 이동식 스탠드를 밀고 당기는 모션 속도감 있게 연출 | **"침실이든 거실이든 내 맘대로 쓱- 이동! 구글 OS 탑재로 넷플릭스, 유튜브 다이렉트 다 꽂아버렸지!"** |
-| **10~15초 (CTA)** | 가격 텍스트(37만 원대) 팝업 + 쿠팡 로켓배송 박스 툭 떨어지는 애니메이션 | **"감성과 실속, 전기세 1등급까지 완벽하다! 오늘 밤 분위기 뒤집고 싶다면? 댓글 링크 고고!"** |
+| 시간 | 화면 연출 (Visual) | 대사 / 내레이션 (Audio) |
+| :--- | :--- | :--- |
+| **00~03초 (Hook)** | 어두운 방안, 침대에 누워 스마트폰을 보다가 갑자기 화면이 커지는 화려한 화면 전환 (급반전) | **"침대 밖으로 1초도 안 나가는 사람, 이거 모르면 무조건 손해입니다!"** |
+| **03~08초 (Problem)** | 좁은 원룸/거실에서 답답하게 스마트폰이나 작은 화면으로 영상 보는 모습 | "맨날 좁은 화면으로 넷플릭스 보다가 목 부러지지 말고..." |
+| **08~13초 (Solution)** | 20만 원대 프리토스 삼탠바이미 무빙스탠드 세트로 침대 옆에서 편하게 OTT를 즐기는 감성적인 모습 | "20만 원대로 내 방을 영화관으로 만드는 '삼탠바이미' 세트!" |
+| **13~15초 (CTA)** | 제품 가격 텍스트 팝업 및 고정 댓글 링크 유도 화살표 애니메이션 | **"고정 댓글에 최저가 링크 남겨둘 테니까 품절 되기 전에 서두르세요!"** |
 
 ---
 
-### 🎨 2. 인스타그램 카드뉴스 4컷 & 미드저니 영문 프롬프트
+### 🎨 2. 인스타그램 카드뉴스 4컷 & 미드저니 프롬프트
 
-#### **[1컷] 시선 강탈 훅 (Hook)**
-* **이미지 텍스트:** "캠핑 랜턴 찾다 인생 가전 만난 사연은?"
-* **미드저니 프롬프트:** 
-  > *A cozy and glowing vintage camping lantern hanging in a dark tent, warm golden light illuminating the atmosphere, cinematic lighting, photorealistic, 8k, social media feed style --ar 4:5 --v 6.0*
+#### [1컷] 시선 강탈 훅 (Hook)
+* **카드 텍스트:** "침대 밖은 위험해! 🛌✨ 방구석을 5성급 영화관으로 만드는 법"
+* **Midjourney 프롬프트:** 
+  > *A cozy and warm modern bedroom at night, a comfortable bed, a sleek movable TV stand displaying a cinematic night view, soft warm fairy lights, moody lighting, aesthetic interior design, hyper-realistic, 8k, photorealistic, shot on 35mm lens --ar 4:5 --v 6.0*
 
-#### **[2컷] 문제 제기 및 해결 (Problem & Solution)**
-* **이미지 텍스트:** "답답한 작은 화면은 🛑 이제 거실과 침실을 씹어먹는 43인치 대화면 삼탠바이미!"
-* **미드저니 프롬프트:** 
-  > *A sleek 43-inch smart TV on a movable white stand (StanbyME style) placed in a warm, minimalist modern living room at night, glowing screen displaying a cinematic movie, cozy mood lighting --ar 4:5 --v 6.0*
+#### [2컷] 문제 제기 (Pain Point)
+* **카드 텍스트:** "언제까지 좁은 스마트폰 화면으로 목 아프게 볼 거야?"
+* **Midjourney 프롬프트:** 
+  > *A frustrated person lying uncomfortably on a sofa holding a small smartphone in a dark messy room, dramatic shadow, cinematic lighting, photorealistic, high detail --ar 4:5 --v 6.0*
 
-#### **[3컷] 핵심 스펙 어필 (Key Features)**
-* **이미지 텍스트:** "넷플릭스 다이렉트 구동! + 에너지 1등급 가성비 스펙까지!"
-* **미d저니 프롬프트:** 
-  > *Close-up of a modern smart TV screen showing a vibrant streaming interface, sleek white rolling stand, aesthetic interior design background, soft focus, high-end lifestyle photography --ar 4:5 --v 6.0*
+#### [3컷] 솔루션 제시 (Product Feature)
+* **카드 텍스트:** "가성비 끝판왕! 프리토스 삼탠바이미 세트로 이동은 자유롭게, 화면은 크게!"
+* **Midjourney 프롬프트:** 
+  > *A sleek and modern white movable TV stand with a clean screen placed beside a cozy minimalist bed, bright daylight coming through the window, clean interior design, commercial product photography, 8k resolution --ar 4:5 --v 6.0*
 
-#### **[4컷] 행동 유도 (Call to Action)**
-* **이미지 텍스트:** "지금 바로 쿠팡 특가 확인하기 🛒 (프로필 링크 클릭)"
-* **미드저니 프롬프트:** 
-  > *A stylish wooden camping table set with warm lantern lights and a digital tablet, inviting outdoor lifestyle setup, sunset background, warm and emotional color grading, high resolution --ar 4:5 --v 6.0*
+#### [4컷] 행동 유도 (CTA)
+* **카드 텍스트:** "고민하는 순간 품절 임박! 🏃💨 프로필 링크에서 최저가 확인하기"
+* **Midjourney 프롬프트:** 
+  > *An aesthetic lifestyle shot of a minimalist living room with a glowing smart TV on a rolling stand, warm inviting atmosphere, high-end interior mood, glowing neon accent light, 3d render style, ultra-detailed --ar 4:5 --v 6.0*
