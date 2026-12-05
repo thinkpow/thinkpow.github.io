@@ -1,42 +1,52 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-도파민 폭발 15초 숏폼 스크립트와 인스타그램 카드뉴스 디자인 프롬프트를 공개합니다!
+# 🔥 SNS 콘텐츠 기획: 15초 쇼츠 & 인스타그램 카드뉴스
 
 ---
 
-### 🎬 1. 유튜브 쇼츠/틱톡용 15초 숏폼 스크립트
+## 1. 유튜브 쇼츠 / 틱톡용 15초 스크립트 (도파민 폭발 훅 강제 포함)
 
 * **영상 길이:** 15초
-* **타겟:** 방구석 영화관을 꿈꾸는 1인 가구 및 감성 캠핑/인테리어족
-* **핵심 소구:** 20만 원대로 내 방을 특급 호텔 영화관으로 만드는 방법
+* **타겟:** 원룸 자취러, 캠핑/홈시네마 감성 덕후
+* **BGM:** 트렌디하고 빠른 비트의 힙합/EDM 
 
-| 시간 | 화면 연출 (Visual) | 대사 / 내레이션 (Audio) |
-| :--- | :--- | :--- |
-| **00~03초 (Hook)** | 어두운 방안, 침대에 누워 스마트폰을 보다가 갑자기 화면이 커지는 화려한 화면 전환 (급반전) | **"침대 밖으로 1초도 안 나가는 사람, 이거 모르면 무조건 손해입니다!"** |
-| **03~08초 (Problem)** | 좁은 원룸/거실에서 답답하게 스마트폰이나 작은 화면으로 영상 보는 모습 | "맨날 좁은 화면으로 넷플릭스 보다가 목 부러지지 말고..." |
-| **08~13초 (Solution)** | 20만 원대 프리토스 삼탠바이미 무빙스탠드 세트로 침대 옆에서 편하게 OTT를 즐기는 감성적인 모습 | "20만 원대로 내 방을 영화관으로 만드는 '삼탠바이미' 세트!" |
-| **13~15초 (CTA)** | 제품 가격 텍스트 팝업 및 고정 댓글 링크 유도 화살표 애니메이션 | **"고정 댓글에 최저가 링크 남겨둘 테니까 품절 되기 전에 서두르세요!"** |
+| 시간 | 화면 연출 (Visual) | 대사 / 성우 (Audio) | 자막 효과 (Text FX) |
+| :---: | :--- | :--- | :--- |
+| **00~03초** | 침대에서 핸드폰 보다가 짜증 내며 던지는 제스처, 곧바로 침실에 꽉 찬 초대형 스크린 무빙TV 컷으로 강렬하게 전환 | **"아직도 침대에서 목 아프게 핸드폰 봐? 자취방 1열 영화관, 이거 하나면 끝이야!"** | **[자취방 1열 영화관 개장✨]**<br>(형광 컬러, 화면 흔들림 효과) |
+| **03~08초** | 15만 원대 컴팩트 화이트 세트와 무선으로 베란다를 돌아다니는 32인치 컷 교차 노출 | **"15만 원대 미친 가성비부터 콘센트 필요 없는 무선 프리미엄까지!"** | **15만 원대 갓성비🔥<br>선 없는 무선의 자유!** |
+| **08~12초** | 40인치 블랙 세트, 1등급 에너지 절약, 이노스 TV 등 다양한 라인업이 빠르게 휙휙 지나가는 몽따주 | **"사이즈별 취향 저격 완료! 품절되면 1년 기다려야 한다고!"** | **품절대란 🚨<br>고민하는 순간 품절!** |
+| **12~15초** | 쿠팡 로켓배송 박스와 함께 하단 고정 댓글/설명란 링크 가리키는 손가락 제스처 | **"내 방 감성 찢어버릴 완벽한 세트, 지금 바로 프로필 링크 확인해!"** | **지금 당장 특가 겟하기👇**<br>(반짝이는 화살표 애니메이션) |
 
 ---
 
-### 🎨 2. 인스타그램 카드뉴스 4컷 & 미드저니 프롬프트
+## 2. 인스타그램 카드뉴스 4컷 (이미지 프롬프트 포함)
 
-#### [1컷] 시선 강탈 훅 (Hook)
-* **카드 텍스트:** "침대 밖은 위험해! 🛌✨ 방구석을 5성급 영화관으로 만드는 법"
-* **Midjourney 프롬프트:** 
-  > *A cozy and warm modern bedroom at night, a comfortable bed, a sleek movable TV stand displaying a cinematic night view, soft warm fairy lights, moody lighting, aesthetic interior design, hyper-realistic, 8k, photorealistic, shot on 35mm lens --ar 4:5 --v 6.0*
+### [1컷] 시선 강탈 훅 (Hook)
+* **이미지 텍스트:** 
+  > "자취방에서 넷플릭스 볼 때<br>아직도 핸드폰만 보시나요?"
+* **Midjourney 프롬프트:**
+  > A cozy and modern small studio apartment bedroom at night, warm and glowing ambient lighting, a stylish white mobile TV stand with a bright screen facing a comfortable bed, aesthetic interior design, cinematic lighting, photorealistic, 8k, aspect ratio 4:5 --ar 4:5 --v 6.0
 
-#### [2컷] 문제 제기 (Pain Point)
-* **카드 텍스트:** "언제까지 좁은 스마트폰 화면으로 목 아프게 볼 거야?"
-* **Midjourney 프롬프트:** 
-  > *A frustrated person lying uncomfortably on a sofa holding a small smartphone in a dark messy room, dramatic shadow, cinematic lighting, photorealistic, high detail --ar 4:5 --v 6.0*
+---
 
-#### [3컷] 솔루션 제시 (Product Feature)
-* **카드 텍스트:** "가성비 끝판왕! 프리토스 삼탠바이미 세트로 이동은 자유롭게, 화면은 크게!"
-* **Midjourney 프롬프트:** 
-  > *A sleek and modern white movable TV stand with a clean screen placed beside a cozy minimalist bed, bright daylight coming through the window, clean interior design, commercial product photography, 8k resolution --ar 4:5 --v 6.0*
+### [2컷] 메인 소구점 A (가성비 & 콤팩트)
+* **이미지 텍스트:** 
+  > "15만 원대 미친 가성비!<br>원룸·서재 공간 활용 끝판왕"
+* **Midjourney 프롬프트:**
+  > A minimalist white small living room, a compact 24-inch smart TV on a clean white rolling stand, bright daylight streaming through a window, neat and tidy interior, modern lifestyle photography, high-end catalog style, 8k, aspect ratio 4:5 --ar 4:5 --v 6.0
 
-#### [4컷] 행동 유도 (CTA)
-* **카드 텍스트:** "고민하는 순간 품절 임박! 🏃💨 프로필 링크에서 최저가 확인하기"
-* **Midjourney 프롬프트:** 
-  > *An aesthetic lifestyle shot of a minimalist living room with a glowing smart TV on a rolling stand, warm inviting atmosphere, high-end interior mood, glowing neon accent light, 3d render style, ultra-detailed --ar 4:5 --v 6.0*
+---
+
+### [3컷] 메인 소구점 B (무선 프리미엄 & 대화면)
+* **이미지 텍스트:** 
+  > "선 끊고 어디든 이동한다!<br>배터리 내장 32인치 무선 에디션"
+* **Midjourney 프롬프트:**
+  > A spacious modern living room with a large 32-inch QLED smart TV on a rolling stand, no messy power cords visible, a person relaxing on a sofa, cozy atmosphere, warm sunset lighting, interior design magazine style, 8k, aspect ratio 4:5 --ar 4:5 --v 6.0
+
+---
+
+### [4컷] 행동 유도 (CTA)
+* **이미지 텍스트:** 
+  > "품절 임박! 내 방 감성 채울<br>특가 세트 지금 바로 확인하기"
+* **Midjourney 프롬프트:**
+  > Multiple boxes of electronics and smart TVs neatly arranged in a bright modern room, promotional sale concept, clean aesthetic, vibrant and inviting colors, high resolution, commercial photography, aspect ratio 4:5 --ar 4:5 --v 6.0
