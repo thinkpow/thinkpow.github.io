@@ -1,47 +1,41 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
 도파민 폭발 15초 영상 제작자, **Social Media Visualizer**입니다. 
-제공해주신 블로그 포스트의 핵심(캠핑장과 실내를 넘나드는 감성 가전 '삼탠바이미')을 바탕으로, 첫 3초 안에 시선을 강탈할 숏폼 스크립트와 인스타그램 카드뉴스 프레임을 디자인했습니다.
+제공해주신 캠핑용 랜턴 및 스마트 TV(삼탠바이미) 데이터를 바탕으로, 첫 3초 안에 스크롤을 멈추게 만들 숏폼 스크립트와 인스타그램 카드뉴스 프레임을 디자인했습니다.
 
 ---
 
-# 🎬 1. 유튜브 쇼츠 / 틱톡 15초 숏폼 스크립트
+### 🎬 1. 유튜브 쇼츠 / 틱톡 15초 숏폼 스크립트
 
-* **장르/분위기:** 감성 폭발 + 지름신 강림 ASMR 스타일
-* **소요 시간:** 15초
+* **주제:** 캠핑 감성 살리고 홈시네마까지 접수하는 반칙템 (캠핑용 랜턴 & 삼탠바이미)
+* **목표:** 도파민 자극 훅(Hook)을 통한 즉각적인 클릭 유도
 
-| 구간 | 화면 연출 (Visual) | 대사 / 오디오 (Audio) |
-| :--- | :--- | :--- |
-| **0~3초 (Hook)** | **[시선 강탈 훅]**<br>어두운 캠핑장 텐트 안, 반짝이는 랜턴 불빛 사이로 거대한 화이트 스크린에 영화가 재생되는 압도적인 비주얼. 화면에 '쾅' 하는 자막 효과. | "캠핑장 갈 때마다 이거 안 챙기면 진짜 100% 후회합니다!" |
-| **3~10초 (Body)** | 방 거실, 침실, 테라스를 부드럽게 이동(무빙)하며 넷플릭스를 즐기는 감각적인 컷들의 빠른 전환 (Fast-cut). | "누울 자리만 있으면 거실이든 야외 테라스든 나만의 영화관 뚝딱 완성해 주는 '삼탠바이미' 세트!" |
-| **10~15초 (CTA)** | 깔끔한 가격 텍스트와 함께 쿠팡 링크 유도 제스처. 화면에 손가락 가리키는 이모지. | "설치도 필요 없고 가격까지 미쳤음! 프로필 링크에서 당장 확인해 보세요!" |
-
----
-
-# 🎨 2. 인스타그램 카드뉴스 4컷 (텍스트 & 미드저니 프롬프트)
-
-### [1컷] 시선 집중 훅 (Hook Slide)
-* **카드 텍스트:** "캠핑장 가서 스마트폰만 볼 거야? 🏕️ 야외를 영화관으로 만드는 치트키!"
-* **Midjourney Prompt:**
-  > A cozy and warm outdoor camping site at dusk, a sleek minimalist white movable smart TV stand placed on wooden deck, displaying a glowing warm cinematic movie scene, string lights glowing softly in the background, aesthetic lifestyle vibe, photorealistic, 8k resolution, shot on 35mm lens --ar 4:5 --v 6.0
+| 구간 | 화면 연출 (Visual) | 나레이션 / 대사 (Audio) |
+| :---: | :--- | :--- |
+| **0~3초 (Hook)** | 깜깜한 밤, 감성 랜턴 불빛이 켜지며 갑자기 화면이 거실 무빙 TV(삼탠바이미)로 촤르륵 전환되는 속도감 있는 컷합 | **"야, 캠핑장 가서 스마트폰으로 영화 보냐? 텐트 안에서 넷플릭스 100인치로 보는 법, 딱 3초만 봐라!"** |
+| **3~10초 (Body)** | 43인치 대화면 스마트 삼탠바이미의 선명한 화질과 이동식 스탠드를 밀고 당기는 모션 속도감 있게 연출 | **"침실이든 거실이든 내 맘대로 쓱- 이동! 구글 OS 탑재로 넷플릭스, 유튜브 다이렉트 다 꽂아버렸지!"** |
+| **10~15초 (CTA)** | 가격 텍스트(37만 원대) 팝업 + 쿠팡 로켓배송 박스 툭 떨어지는 애니메이션 | **"감성과 실속, 전기세 1등급까지 완벽하다! 오늘 밤 분위기 뒤집고 싶다면? 댓글 링크 고고!"** |
 
 ---
 
-### [2컷] 문제 제기 & 공감 (Problem & Empathy)
-* **카드 텍스트:** "침실, 거실, 테라스... 뒹굴고 싶은 곳 어디든 1초 만에 이동 완료!"
-* **Midjourney Prompt:**
-  > A modern and bright Scandinavian-style living room, a clean white mobile TV stand with a 32-inch screen being smoothly wheeled across a wooden floor, sun rays streaming through a large window, cozy interior design, highly detailed, photorealistic --ar 4:5 --v 6.0
+### 🎨 2. 인스타그램 카드뉴스 4컷 & 미드저니 영문 프롬프트
 
----
+#### **[1컷] 시선 강탈 훅 (Hook)**
+* **이미지 텍스트:** "캠핑 랜턴 찾다 인생 가전 만난 사연은?"
+* **미드저니 프롬프트:** 
+  > *A cozy and glowing vintage camping lantern hanging in a dark tent, warm golden light illuminating the atmosphere, cinematic lighting, photorealistic, 8k, social media feed style --ar 4:5 --v 6.0*
 
-### [3컷] 핵심 소구점 (Solution & Benefit)
-* **카드 텍스트:** "선 정리 필요 없는 깔끔한 화이트 에디션! 🪄 인테리어 감성까지 완벽 충족"
-* **Midjourney Prompt:**
-  > Close-up shot of a minimalist white mobile TV stand base with smooth caster wheels, neat cable management, standing on a soft beige rug in a stylish bedroom, soft morning light, aesthetic home decor photography --ar 4:5 --v 6.0
+#### **[2컷] 문제 제기 및 해결 (Problem & Solution)**
+* **이미지 텍스트:** "답답한 작은 화면은 🛑 이제 거실과 침실을 씹어먹는 43인치 대화면 삼탠바이미!"
+* **미드저니 프롬프트:** 
+  > *A sleek 43-inch smart TV on a movable white stand (StanbyME style) placed in a warm, minimalist modern living room at night, glowing screen displaying a cinematic movie, cozy mood lighting --ar 4:5 --v 6.0*
 
----
+#### **[3컷] 핵심 스펙 어필 (Key Features)**
+* **이미지 텍스트:** "넷플릭스 다이렉트 구동! + 에너지 1등급 가성비 스펙까지!"
+* **미d저니 프롬프트:** 
+  > *Close-up of a modern smart TV screen showing a vibrant streaming interface, sleek white rolling stand, aesthetic interior design background, soft focus, high-end lifestyle photography --ar 4:5 --v 6.0*
 
-### [4컷] 행동 유도 (Call to Action)
-* **카드 텍스트:** "봄·여름 야외 활동 필수템 🔥 최저가 세팅 정보는 프로필 링크 확인!"
-* **Midjourney Prompt:**
-  > A cheerful young woman relaxing on a comfortable outdoor patio chair, looking at a stylish portable smart TV showing a bright travel vlog, sunset background, warm and happy atmosphere, high-end commercial photography --ar 4:5 --v 6.0
+#### **[4컷] 행동 유도 (Call to Action)**
+* **이미지 텍스트:** "지금 바로 쿠팡 특가 확인하기 🛒 (프로필 링크 클릭)"
+* **미드저니 프롬프트:** 
+  > *A stylish wooden camping table set with warm lantern lights and a digital tablet, inviting outdoor lifestyle setup, sunset background, warm and emotional color grading, high resolution --ar 4:5 --v 6.0*
