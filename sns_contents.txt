@@ -1,58 +1,57 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-# 🎬 도파민 폭발 15초 숏폼 스크립트 및 인스타그램 카드뉴스 기획
+제시해주신 블로그 포스팅 내용(캠핑 감성과 홈퍼니싱을 모두 잡는 스마트 무빙 TV/삼탠바이미 세트 추천)을 바탕으로 도파민이 폭발하는 15초 숏폼 스크립트와 인스타그램 카드뉴스 4컷 세트를 기획했습니다.
 
 ---
 
-## 1. 유튜브 쇼츠 / 틱톡용 15초 숏폼 스크립트
+### 🎬 1. 유튜브 쇼츠 / 틱톡 15초 스크립트 (도파민 훅 적용)
 
-* **타겟:** 자취생, 인테리어에 진심인 2030세대
-* **기획 의도:** 단 3초 만에 침대와 영화관을 오가는 시각적 변화로 스크롤을 멈추게 만들고, 15만 원대라는 압도적인 가성비로 구매 욕구를 자극
+* **영상 컨셉:** 침대에 누워서, 야외 캠핑장에서 마음대로 끌고 다니는 '스마트 무빙 TV(삼탠바이미)' 끝판왕 비교 소개
+* **총 분량:** 15초
 
-| 시간 | 화면 구성 및 자막 (Visual & Text) | 음성 / 효과음 (Audio & Voiceover) |
-| :---: | :--- | :--- |
-| **00~03초** <br>(💥 훅) | 침대에 누워 스마트폰을 보며 답답해하는 사람. <br>**[자막: "집콕러들 당장 주목! 🚨 방구석이 영화관이 된다고?"]** | **(효과음: 찌릿 ⚡ + 삐익-)** <br>"침대에 누워서 넷플릭스 보는데 화면이 너무 작아?!" |
-| **03~08초** <br>(전개) | 바닥에 있던 TV가 스르륵 침대 옆으로 이동하는 쾌감 있는 컷! <br>**[자막: "15만 원으로 나만의 이동식 영화관 완성 🎥"]** | "이제 주방 갈 때도, 침대 누울 때도 스르륵 끌고 가기만 해!" |
-| **08~13초** <br>(스펙/혜택) | 24인치 컴팩트한 사이즈부터 40인치 QLED 화질까지 휙휙 전환되는 화면. <br>**[자막: "스탠드 + TV 세트가 15만 원대?! 🤯"]** | "스탠드 따로 살 필요 없이, 세트로 15만 원대면 끝이야!" |
-| **13~15초** <br>(CTA) | 고화질 화면을 배경으로 텍스트 강조. <br>**[자막: "품절되기 전에 고고! 🏃💨 (링크 클릭)"]** | "고민하는 사이 품절된다? 링크 누르고 당장 겟해!" |
+| 구간 | 시간 | 화면 연출 (Visual) | 나레이션 / 대사 (Audio) |
+| :--- | :--- | :--- | :--- |
+| **Hook (시선 강탈)** | 0~3초 | 어두운 방 안, 침대 머리맡으로 대형 스마트 TV가 스르륵 스케이트 타듯 미끄러져 들어오는 충격적인 비주얼 (빠른 줌인) | **"집구석이 5성급 호텔로 바뀝니다? 침대에서 절대 안 나오게 만드는 범죄적인 아이템!"** |
+| **Body (핵심 전환)** | 3~10초 | LG 삼탠바이미와 무선 배터리 QLED 큐빅스 제품의 세련된 디자인 교차 편집 (거실, 테라스, 캠핑장 무한 이동 컷) | **"비싸게 큰 TV 사지 마세요! 가성비 끝판왕 LG부터, 선 없는 무선 QLED까지 내 맘대로 끌고 다니는 삼탠바이미 세트 싹 정리해 드림!"** |
+| **CTA (행동 유도)** | 10~15초 | 자막 강조 + 쿠팡 특가 화면 스크롤 캡처 및 프로필 링크 배너 팝업 효과 | **"캠핑장 감성까지 찢어버리는 이 제품, 가격은 반값도 안 한다고? 지금 바로 댓글 링크 확인하세요!"** |
 
 ---
 
-## 2. 인스타그램 카드뉴스 4컷 기획
+### 🖼️ 2. 인스타그램 카드뉴스 4컷 (텍스트 & Midjourney 영문 프롬프트)
 
-### 📌 1컷 (Hook): 시선을 사로잡는 오프닝
-* **이미지 텍스트:** 
-  > 침실이 힙한 영화관이 되는 마법 🎬
-  > "삼탠바이미" 아직도 안 샀다고?
+#### [1컷] 시선 집중 표지
+* **화면 텍스트:** 
+  > "침대에서 1보도 안 움직이는 법?"
+  > 감성 캠퍼 & 집순이 집돌이 필수 소장 템!
+* **이미지 프롬프트를 위한 시각 설명:** 아늑하고 감성적인 원룸 침실, 따뜻한 조명 아래 세련된 화이트 무빙 스탠드 TV(삼탠바이미)가 놓여 있는 모습.
 * **Midjourney 프롬프트:**
-  > A cozy modern bedroom at night, a sleek movable TV stand with a bright screen showing a cinematic movie, warm ambient lighting, aesthetic interior design, 8k resolution, photorealistic, cinematic lighting --ar 4:5 --v 6.0
+  > `A cozy and aesthetic modern studio apartment bedroom, a sleek white portable smart TV on a rolling stand beside a comfortable bed, warm ambient fairy lights, cinematic lighting, photorealistic, 8k, interior design magazine style --ar 4:5 --v 6.0`
 
----
-
-### 📌 2컷 (Body 1): 가성비 입문용 (24인치 세트)
-* **이미지 텍스트:** 
-  > 💸 15만 원대 초가성비!
-  > 원룸 & 자취방 필수템 '24인치 세트'
-  > 스탠드 + TV 올인원 구성으로 끝!
+#### [2컷] 메인 추천 1 - LG 브랜드 신뢰도 세트
+* **화면 텍스트:** 
+  > **BEST 1. LG 32인치 스마트 삼탠바이미**
+  > ✔ 대기업 신뢰도 200% 보장!
+  > ✔ 침실·서재·원룸 어디든 완벽한 무빙
+  > (특가 41만 원대)
+* **이미지 프롬프트를 위한 시각 설명:** 깔끔한 화이트톤 인테리어 속에서 선명한 FHD 화질을 뽐내는 LG 스마트 무빙 TV의 측면 샷.
 * **Midjourney 프롬프트:**
-  > A minimalist small studio apartment, a compact 24-inch smart TV on a clean white rolling floor stand next to a cozy bed, soft natural sunlight, clean interior styling, commercial product photography, highly detailed --ar 4:5 --v 6.0
+  > `Minimalist bright living room, premium white brand smart TV on a movable stand showing a vibrant nature documentary on screen, clean interior, soft natural sunlight, high-end lifestyle photography --ar 4:5 --v 6.0`
 
----
-
-### 📌 3컷 (Body 2): 프리미엄 고화질 (40인치 QLED)
-* **이미지 텍스트:** 
-  > ✨ 화면 크기도 화질도 타협 불가!
-  > '40인치 QLED 4K' 프리미엄 세트
-  > 거실을 채우는 압도적 몰입감
+#### [3컷] 메인 추천 2 - 스펙 끝판왕 무빙큐빅스 QLED
+* **화면 텍스트:** 
+  > **BEST 2. 무빙큐빅스 QLED 배터리 내장형**
+  > ✔ 선으로부터의 해방! 완전 무선 이동
+  > ✔ 압도적인 QLED 컬러 화질 끝판왕
+  > (특가 42만 원대)
+* **이미지 프롬프트를 위한 시각 설명:** 야외 테라스나 캠핑 감성의 우드 데크 위에서 전원선 없이 자유롭게 틀어져 있는 세련된 스마트 TV.
 * **Midjourney 프롬프트:**
-  > A spacious luxury living room, a large 40-inch QLED 4K TV on a stylish movable stand, vibrant and sharp screen display, upscale modern interior design, elegant atmosphere, 8k, photorealistic --ar 4:5 --v 6.0
+  > `A trendy outdoor wooden camping deck at sunset, a wireless portable smart TV standing freely without cords, glowing with warm cinematic colors, cozy outdoor vibe, high resolution --ar 4:5 --v 6.0`
 
----
-
-### 📌 4컷 (CTA): 행동 유도
-* **이미지 텍스트:** 
-  > 🏃💨 고민은 배송만 늦출 뿐!
-  > 내 예산과 공간에 딱 맞는 세트는?
-  > 👉 프로필 링크에서 지금 바로 확인하기
+#### [4컷] 서브 추천 요약 및 행동 유도 (CTA)
+* **화면 텍스트:** 
+  > **10만 원대 가성비부터 1등급 에너지 절감까지!**
+  > 👉 당신에게 딱 맞는 '삼탠바이미'는?
+  > 📌 **자세한 가격 및 구매 링크는 [프로필 링크 / 댓글] 확인!**
+* **이미지 프롬프트를 위한 시각 설명:** 다양한 가격대와 사이즈의 무빙 TV 스탠드 세트들이 감각적으로 콜라주처럼 배치된 쇼핑 가이드 형태의 이미지.
 * **Midjourney 프롬프트:**
-  > A sleek and modern arrangement of various smart TVs on movable stands in a bright showroom, minimalist aesthetic, inviting and trendy atmosphere, high-end tech product display --ar 4:5 --v 6.0
+  > `Flat lay of modern smart TV moving stands and accessories, pastel background, trendy e-commerce advertisement layout, clean and crisp typography space, 3d render style --ar 4:5 --v 6.0`
