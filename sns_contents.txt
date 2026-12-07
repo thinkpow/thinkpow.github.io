@@ -1,57 +1,48 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-제시해주신 블로그 포스팅 내용(캠핑 감성과 홈퍼니싱을 모두 잡는 스마트 무빙 TV/삼탠바이미 세트 추천)을 바탕으로 도파민이 폭발하는 15초 숏폼 스크립트와 인스타그램 카드뉴스 4컷 세트를 기획했습니다.
+### 1. 유튜브 쇼츠 / 틱톡 15초 숏폼 스크립트
+
+* **장르/톤:** 도파민 폭발 홈인테리어/자취생 필수템 저격
+* **BGM:** 트렌디하고 비트감 있는 릴스/쇼츠 인기 음원
+
+| 시간 | 화면 구성 및 자막 (Visual & Text) | 음성 대사 (Voice Over) |
+| :---: | :--- | :--- |
+| **00~03초** <br>(💥훅) | 어두운 방안, 캠핑용 랜턴을 켜려다 툭 던져버림.<br>**자막: "캠핑 랜턴 살 돈으로 이거 사세요물음표"** | "야, 캠핑 랜턴 사서 어디 쓰게? 차라리 방구석을 영화관으로 만들어!" |
+| **03~08초** <br>(전개) | 침실, 거실, 주방을 자유롭게 이동하는 '삼탠바이미'의 모습.<br>**자막: "거실에서 침실로? 10만 원대 무빙 TV"** | "거실에서 보다가 침실로 싹 밀고 가기? 10만 원대 가성비 끝판왕 삼탠바이미 세트!" |
+| **08~12초** <br>(고조) | 넷플릭스 화면이 선명하게 나오는 스마트 TV 줌인.<br>**자막: "넷플릭스·유튜브 바로 OK!"** | "스마트 기능 꽉 찬 이노스 TV로 넷플릭스까지 누워서 갓생 살기 가능!" |
+| **12~15초** <br>(CTA) | 자막과 함께 구매 링크 유도<br>**자막: "고민은 배송만 늦출 뿐! 링크 확인!"** | "고민하면 품절! 지금 바로 프로필 링크 확인해!" |
 
 ---
 
-### 🎬 1. 유튜브 쇼츠 / 틱톡 15초 스크립트 (도파민 훅 적용)
+### 2. 인스타그램 카드뉴스 4컷 & 미드저니 프롬프트
 
-* **영상 컨셉:** 침대에 누워서, 야외 캠핑장에서 마음대로 끌고 다니는 '스마트 무빙 TV(삼탠바이미)' 끝판왕 비교 소개
-* **총 분량:** 15초
-
-| 구간 | 시간 | 화면 연출 (Visual) | 나레이션 / 대사 (Audio) |
-| :--- | :--- | :--- | :--- |
-| **Hook (시선 강탈)** | 0~3초 | 어두운 방 안, 침대 머리맡으로 대형 스마트 TV가 스르륵 스케이트 타듯 미끄러져 들어오는 충격적인 비주얼 (빠른 줌인) | **"집구석이 5성급 호텔로 바뀝니다? 침대에서 절대 안 나오게 만드는 범죄적인 아이템!"** |
-| **Body (핵심 전환)** | 3~10초 | LG 삼탠바이미와 무선 배터리 QLED 큐빅스 제품의 세련된 디자인 교차 편집 (거실, 테라스, 캠핑장 무한 이동 컷) | **"비싸게 큰 TV 사지 마세요! 가성비 끝판왕 LG부터, 선 없는 무선 QLED까지 내 맘대로 끌고 다니는 삼탠바이미 세트 싹 정리해 드림!"** |
-| **CTA (행동 유도)** | 10~15초 | 자막 강조 + 쿠팡 특가 화면 스크롤 캡처 및 프로필 링크 배너 팝업 효과 | **"캠핑장 감성까지 찢어버리는 이 제품, 가격은 반값도 안 한다고? 지금 바로 댓글 링크 확인하세요!"** |
-
----
-
-### 🖼️ 2. 인스타그램 카드뉴스 4컷 (텍스트 & Midjourney 영문 프롬프트)
-
-#### [1컷] 시선 집중 표지
+#### [1컷] 시선 강탈 Hook 컷
 * **화면 텍스트:** 
-  > "침대에서 1보도 안 움직이는 법?"
-  > 감성 캠퍼 & 집순이 집돌이 필수 소장 템!
-* **이미지 프롬프트를 위한 시각 설명:** 아늑하고 감성적인 원룸 침실, 따뜻한 조명 아래 세련된 화이트 무빙 스탠드 TV(삼탠바이미)가 놓여 있는 모습.
-* **Midjourney 프롬프트:**
-  > `A cozy and aesthetic modern studio apartment bedroom, a sleek white portable smart TV on a rolling stand beside a comfortable bed, warm ambient fairy lights, cinematic lighting, photorealistic, 8k, interior design magazine style --ar 4:5 --v 6.0`
+  캠핑용 랜턴 대신?<br>
+  **"방구석을 영화관으로 만드는 법"**
+* **미드저니 영문 프롬프트 (Midjourney Prompt):**
+  > A cozy modern bedroom at night, illuminated by a warm glowing portable TV screen on a sleek white mobile rolling stand, aesthetic interior design, warm lighting, cinematic atmosphere, photorealistic, 8k, --ar 4:5 --v 6.0
 
-#### [2컷] 메인 추천 1 - LG 브랜드 신뢰도 세트
+#### [2컷] MD 추천 1위 (프리토스 삼탠바이미)
 * **화면 텍스트:** 
-  > **BEST 1. LG 32인치 스마트 삼탠바이미**
-  > ✔ 대기업 신뢰도 200% 보장!
-  > ✔ 침실·서재·원룸 어디든 완벽한 무빙
-  > (특가 41만 원대)
-* **이미지 프롬프트를 위한 시각 설명:** 깔끔한 화이트톤 인테리어 속에서 선명한 FHD 화질을 뽐내는 LG 스마트 무빙 TV의 측면 샷.
-* **Midjourney 프롬프트:**
-  > `Minimalist bright living room, premium white brand smart TV on a movable stand showing a vibrant nature documentary on screen, clean interior, soft natural sunlight, high-end lifestyle photography --ar 4:5 --v 6.0`
+  가성비 끝판왕! 10만 원대<br>
+  **"프리토스 삼탠바이미 세트"**<br>
+  (거실/침실 만능 이동식 TV)
+* **미드저니 영문 프롬프트 (Midjourney Prompt):**
+  > A minimalist living room with a white rolling TV cart holding a sleek flat-screen television, soft ambient lighting, clean interior design, cozy mood, high-end lifestyle photography, --ar 4:5 --v 6.0
 
-#### [3컷] 메인 추천 2 - 스펙 끝판왕 무빙큐빅스 QLED
+#### [3컷] MD 추천 2위 (이노스 스마트 TV 패키지)
 * **화면 텍스트:** 
-  > **BEST 2. 무빙큐빅스 QLED 배터리 내장형**
-  > ✔ 선으로부터의 해방! 완전 무선 이동
-  > ✔ 압도적인 QLED 컬러 화질 끝판왕
-  > (특가 42만 원대)
-* **이미지 프롬프트를 위한 시각 설명:** 야외 테라스나 캠핑 감성의 우드 데크 위에서 전원선 없이 자유롭게 틀어져 있는 세련된 스마트 TV.
-* **Midjourney 프롬프트:**
-  > `A trendy outdoor wooden camping deck at sunset, a wireless portable smart TV standing freely without cords, glowing with warm cinematic colors, cozy outdoor vibe, high resolution --ar 4:5 --v 6.0`
+  대기업 감성 그대로!<br>
+  **"이노스 스마트 TV + 무빙거치대"**<br>
+  (넷플릭스·유튜브 바로 시청 가능)
+* **미드저니 영문 프롬프트 (Midjourney Prompt):**
+  > Close up of a modern smart TV on a rolling stand displaying a colorful movie scene in a stylish apartment, warm wooden flooring, aesthetic home decor, photorealistic, --ar 4:5 --v 6.0
 
-#### [4컷] 서브 추천 요약 및 행동 유도 (CTA)
+#### [4컷] CTA (행동 유도) 컷
 * **화면 텍스트:** 
-  > **10만 원대 가성비부터 1등급 에너지 절감까지!**
-  > 👉 당신에게 딱 맞는 '삼탠바이미'는?
-  > 📌 **자세한 가격 및 구매 링크는 [프로필 링크 / 댓글] 확인!**
-* **이미지 프롬프트를 위한 시각 설명:** 다양한 가격대와 사이즈의 무빙 TV 스탠드 세트들이 감각적으로 콜라주처럼 배치된 쇼핑 가이드 형태의 이미지.
-* **Midjourney 프롬프트:**
-  > `Flat lay of modern smart TV moving stands and accessories, pastel background, trendy e-commerce advertisement layout, clean and crisp typography space, 3d render style --ar 4:5 --v 6.0`
+  고민은 배송만 늦출 뿐!<br>
+  **"품절 전에 프로필 링크 확인하세요!"**<br>
+  👉 쿠팡 특가 바로가기
+* **미idjourney 영문 프롬프트 (Midjourney Prompt):**
+  > Flat lay of a smartphone showing a shopping app screen on a wooden table, decorated with small green plants and a cup of coffee, bright and inviting atmosphere, top view, --ar 4:5 --v 6.0
