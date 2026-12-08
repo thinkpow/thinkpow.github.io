@@ -1,49 +1,62 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-도파민 폭발 15초 숏폼 스크립트와 인스타그램 카드뉴스 기획안입니다.
+도파민 폭발 15초 숏폼 스크립트와 인스타그램 카드뉴스 제작을 위한 이미지 프롬프트 기획안입니다.
 
 ---
 
-# 🎬 1. 유튜브 쇼츠 / 틱톡 15초 숏폼 스크립트
+### 🎬 1. 유튜브 쇼츠 / 틱톡 15초 숏폼 스크립트
 
-* **장르/톤:** 트렌디, 반전, 쇼핑 뽐뿌 유발
-* **타겟:** 자취러, 캠핑 감성 추종자, 넷플릭스 중독자
+* **장르/컨셉:** 도파민 자극, 반전 및 비교 리뷰, 템포 빠른 컷편집용
+* **타겟:** 감성 캠핑을 준비하며 장비 고민 중인 2030 아웃도어족
 
-| 시간 | 화면 구성 및 자막 (Visual) | 나레이션 / 대사 (Audio) |
-| :---: | :--- | :--- |
-| **00~03초 (Hook)** | 캄캄한 방 안, 침대에 누워 스마트폰을 멍하게 보던 주인공. 갑자기 화면이 번쩍이며 감성 가득한 무빙 TV로 전환됨. <br>**[자막: "집콕/캠핑러들 이거 모르면 100% 손해 😤"]** | "잠깐! 아직도 침대에서 스마트폰 작은 화면으로 보면서 목 부러지세요?" |
-| **03~08초 (Problem)** | 거치대 없이 불편하게 스마트폰을 보거나, 비싼 TV 설치에 한숨 쉬는 모습. <br>**[자막: "공간 제약? NO! 비싸다고? NO!"]** | "원룸이든 침실이든, 심지어 야외 캠핑장까지 끌고 다니는 '이동식 감성 TV' 끝판왕 등장!" |
-| **08~12초 (Solution)** | 10만 원대 가성비 24인치부터 40인치 QLED 4K 프리미엄 화면까지 스르륵 무빙하는 연출. <br>**[자막: "10만 원대 삼탠바이미 폼 미쳤다 🔥"]** | "10만 원대로 누리는 나만의 방구석 영화관! 스탠드 포함이라 조립도 뚝딱!" |
-| **12~15초 (CTA)** | 프로필 링크를 손가락으로 콕 찌르는 모션 + 쿠팡 로고. <br>**[자막: "가격 마감되기 전에 프로필 링크 클릭 🏃‍♂️💨"]** | "올봄 야외활동과 방구석 감성, 한 방에 끝내고 싶다면 지금 바로 프로필 링크 확인하세요!" |
+```text
+[00:00 - 00:03] ⚡ [Hook] (화면 번쩍! 자막 쾅!)
+"캠핑 가서 유튜브 보려고 콘센트 찾아 삼만리 하셨다구요? 스톱!"
+(음향 효과: 삑- 🚨 경고음)
+
+[00:03 - 00:08] (화면 전환: 15만 원대 가성비 세트 vs 40만 원대 무선 끝판왕 비교 등장)
+"15만 원짜리 극가성비 미니멀 세트부터, 선 끄트머리 안녕! 완전 무선 배터리 내장 QLED 끝판왕까지!"
+
+[00:08 - 00:12] (화면 전환: 야외 캠핑장에서 OTT 화면이 켜지는 감성 숏츠)
+"올해 아웃도어 시즌, 감성과 화질 둘 다 잡는 법? 딱 이 두 개만 비교해 드립니다!"
+
+[00:12 - 00:15] (CTA 멘트 & 자막 강조)
+"품절 되기 전에 고정 댓글 링크 당장 확인하세요!"
+```
 
 ---
 
-# 📸 2. 인스타그램 카드뉴스 4컷 기획
+### 📱 2. 인스타그램 카드뉴스 4컷 기획 (미드저니 프롬프트 포함)
 
-### [1컷] 시선 강탈 후크 (Hook)
+#### [1컷] 시선 강탈 인트로 (Hook)
 * **카드 텍스트:** 
-  - (상단 메인) "야외활동 & 방구석 감성 100배 살리는 법 🔥"
-  - (하단 서브) "캠핑장, 자취방 필수템! 아직도 몰랐어?"
-* **Midjourney 프롬프트를 위한 영문 스타일 가이드:**
-  > A cozy modern camping tent interior at night, warm glowing string lights, a sleek white portable smart TV on a minimalist rolling stand facing a comfortable air mattress, aesthetic moody lighting, cinematic, photorealistic, 8k, aspect ratio 4:1 --v 6.0
+  > "캠핑 갔는데 전원이 없다고? 텐트 안이 영화관이 되는 법!"
+  > (감성 아웃도어 장비 완벽 가이드)
+* **Midjourney 프롬프트:**
+  > `A cozy and glowing modern camping setup at night inside a luxury white tent, string lights sparkling, a sleek portable smart screen glowing softly, warm ambient lighting, cinematic, photorealistic, 8k, aspect ratio 4:5 --ar 4:5 --v 6.0`
 
-### [2컷] 가성비 입문형 솔루션 (메인 A)
+#### [2컷] 메인 1위: 가성비 최강 입문자용 세트
 * **카드 텍스트:** 
-  - (상단 메인) "10만 원대 초가성비! 입문자 필수 세트"
-  - (하단 서브) "메가자이언트 삼탠바이미 24인치 화이트"
-* **Midjourney 프롬프트를 위한 영문 스타일 가이드:**
-  > A minimalist small bedroom interior, a compact 24-inch white smart TV on a rolling stand next to a neat white bed, soft morning sunlight, clean aesthetic, interior design photography, high resolution --v 6.0
+  > "🔥 메인 추천 1위 (가성비 끝판왕)"
+  > **메가자이언트 삼탠바이미 SET (24인치)**
+  > - 15만 원대의 압도적인 가성비!
+  > - 미니멀 캠퍼 & 1인 가구 최적화 화이트 감성
+* **Midjourney 프롬프트:**
+  > `A minimalist compact 24-inch white smart monitor on a clean white rolling stand, placed in a bright aesthetic room, soft natural sunlight, cozy interior design, commercial product photography, highly detailed --ar 4:5 --v 6.0`
 
-### [3컷] 프리미엄 스펙 소구 (메인 B)
+#### [3컷] 메인 2위: 무선 배터리 프리미엄 세트
 * **카드 텍스트:** 
-  - (상단 메인) "화질 타협 없는 분들을 위한 프리미엄 픽 ✨"
-  - (하단 서브) "위드라이프 40인치 QLED 4K UHD 세트"
-* **Midjourney 프롬프트를 위한 영문 스타일 가이드:**
-  > A luxurious modern living room, a large 40-inch QLED 4K smart TV on a premium white mobile stand, vibrant stunning nature documentary on screen, cinematic lighting, ultra-realistic, interior lifestyle --v 6.0
+  > "💎 메인 추천 2위 (무선 아웃도어 끝판왕)"
+  > **무빙큐빅스 QLED 유무선 에디션 (32인치)**
+  > - 선 걸림 없는 '배터리 내장형'
+  > - 야외 어디서나 즐기는 QLED 대화면
+* **Midjourney 프롬프트:**
+  > `A premium 32-inch wireless smart display with battery built-in, standing on a stylish white stand outdoors on a wooden deck during sunset, gorgeous cinematic lighting, high-end tech gear, photorealistic --ar 4:5 --v 6.0`
 
-### [4컷] 행동 유도 (CTA)
+#### [4컷] 아웃트로 및 CTA (행동 유도)
 * **카드 텍스트:** 
-  - (상단 메인) "올봄 품절 대란 예상! ⚡"
-  - (하단 서브) "내 방과 캠핑장을 바꿀 기회, 지금 바로 프로필 링크 확인!"
-* **Midjourney 프롬프트를 위한 영문 스타일 가이드:**
-  > Flat lay composition of camping gear, a warm coffee cup, smartphone showing a shopping cart icon, soft pastel background, top view, clean commercial photography, 3d render style --v 6.0
+  > "내 예산과 스타일에 맞는 선택은?"
+  > 지금 바로 프로필 링크에서 **베스트 5 비교 가이드**를 확인하세요! 🛒
+  > *(품절 임박 주의)*
+* **Midjourney 프롬프트:**
+  > `Flat lay of various minimalist outdoor camping gear, a smartphone showing a shopping cart icon, pastel tones, clean modern composition, top-down view, studio lighting, advertising style --ar 4:5 --v 6.0`
