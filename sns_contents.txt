@@ -1,48 +1,49 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-### 1. 유튜브 쇼츠 / 틱톡 15초 숏폼 스크립트
-
-* **장르/톤:** 도파민 폭발 홈인테리어/자취생 필수템 저격
-* **BGM:** 트렌디하고 비트감 있는 릴스/쇼츠 인기 음원
-
-| 시간 | 화면 구성 및 자막 (Visual & Text) | 음성 대사 (Voice Over) |
-| :---: | :--- | :--- |
-| **00~03초** <br>(💥훅) | 어두운 방안, 캠핑용 랜턴을 켜려다 툭 던져버림.<br>**자막: "캠핑 랜턴 살 돈으로 이거 사세요물음표"** | "야, 캠핑 랜턴 사서 어디 쓰게? 차라리 방구석을 영화관으로 만들어!" |
-| **03~08초** <br>(전개) | 침실, 거실, 주방을 자유롭게 이동하는 '삼탠바이미'의 모습.<br>**자막: "거실에서 침실로? 10만 원대 무빙 TV"** | "거실에서 보다가 침실로 싹 밀고 가기? 10만 원대 가성비 끝판왕 삼탠바이미 세트!" |
-| **08~12초** <br>(고조) | 넷플릭스 화면이 선명하게 나오는 스마트 TV 줌인.<br>**자막: "넷플릭스·유튜브 바로 OK!"** | "스마트 기능 꽉 찬 이노스 TV로 넷플릭스까지 누워서 갓생 살기 가능!" |
-| **12~15초** <br>(CTA) | 자막과 함께 구매 링크 유도<br>**자막: "고민은 배송만 늦출 뿐! 링크 확인!"** | "고민하면 품절! 지금 바로 프로필 링크 확인해!" |
+도파민 폭발 15초 숏폼 스크립트와 인스타그램 카드뉴스 기획안입니다.
 
 ---
 
-### 2. 인스타그램 카드뉴스 4컷 & 미드저니 프롬프트
+# 🎬 1. 유튜브 쇼츠 / 틱톡 15초 숏폼 스크립트
 
-#### [1컷] 시선 강탈 Hook 컷
-* **화면 텍스트:** 
-  캠핑용 랜턴 대신?<br>
-  **"방구석을 영화관으로 만드는 법"**
-* **미드저니 영문 프롬프트 (Midjourney Prompt):**
-  > A cozy modern bedroom at night, illuminated by a warm glowing portable TV screen on a sleek white mobile rolling stand, aesthetic interior design, warm lighting, cinematic atmosphere, photorealistic, 8k, --ar 4:5 --v 6.0
+* **장르/톤:** 트렌디, 반전, 쇼핑 뽐뿌 유발
+* **타겟:** 자취러, 캠핑 감성 추종자, 넷플릭스 중독자
 
-#### [2컷] MD 추천 1위 (프리토스 삼탠바이미)
-* **화면 텍스트:** 
-  가성비 끝판왕! 10만 원대<br>
-  **"프리토스 삼탠바이미 세트"**<br>
-  (거실/침실 만능 이동식 TV)
-* **미드저니 영문 프롬프트 (Midjourney Prompt):**
-  > A minimalist living room with a white rolling TV cart holding a sleek flat-screen television, soft ambient lighting, clean interior design, cozy mood, high-end lifestyle photography, --ar 4:5 --v 6.0
+| 시간 | 화면 구성 및 자막 (Visual) | 나레이션 / 대사 (Audio) |
+| :---: | :--- | :--- |
+| **00~03초 (Hook)** | 캄캄한 방 안, 침대에 누워 스마트폰을 멍하게 보던 주인공. 갑자기 화면이 번쩍이며 감성 가득한 무빙 TV로 전환됨. <br>**[자막: "집콕/캠핑러들 이거 모르면 100% 손해 😤"]** | "잠깐! 아직도 침대에서 스마트폰 작은 화면으로 보면서 목 부러지세요?" |
+| **03~08초 (Problem)** | 거치대 없이 불편하게 스마트폰을 보거나, 비싼 TV 설치에 한숨 쉬는 모습. <br>**[자막: "공간 제약? NO! 비싸다고? NO!"]** | "원룸이든 침실이든, 심지어 야외 캠핑장까지 끌고 다니는 '이동식 감성 TV' 끝판왕 등장!" |
+| **08~12초 (Solution)** | 10만 원대 가성비 24인치부터 40인치 QLED 4K 프리미엄 화면까지 스르륵 무빙하는 연출. <br>**[자막: "10만 원대 삼탠바이미 폼 미쳤다 🔥"]** | "10만 원대로 누리는 나만의 방구석 영화관! 스탠드 포함이라 조립도 뚝딱!" |
+| **12~15초 (CTA)** | 프로필 링크를 손가락으로 콕 찌르는 모션 + 쿠팡 로고. <br>**[자막: "가격 마감되기 전에 프로필 링크 클릭 🏃‍♂️💨"]** | "올봄 야외활동과 방구석 감성, 한 방에 끝내고 싶다면 지금 바로 프로필 링크 확인하세요!" |
 
-#### [3컷] MD 추천 2위 (이노스 스마트 TV 패키지)
-* **화면 텍스트:** 
-  대기업 감성 그대로!<br>
-  **"이노스 스마트 TV + 무빙거치대"**<br>
-  (넷플릭스·유튜브 바로 시청 가능)
-* **미드저니 영문 프롬프트 (Midjourney Prompt):**
-  > Close up of a modern smart TV on a rolling stand displaying a colorful movie scene in a stylish apartment, warm wooden flooring, aesthetic home decor, photorealistic, --ar 4:5 --v 6.0
+---
 
-#### [4컷] CTA (행동 유도) 컷
-* **화면 텍스트:** 
-  고민은 배송만 늦출 뿐!<br>
-  **"품절 전에 프로필 링크 확인하세요!"**<br>
-  👉 쿠팡 특가 바로가기
-* **미idjourney 영문 프롬프트 (Midjourney Prompt):**
-  > Flat lay of a smartphone showing a shopping app screen on a wooden table, decorated with small green plants and a cup of coffee, bright and inviting atmosphere, top view, --ar 4:5 --v 6.0
+# 📸 2. 인스타그램 카드뉴스 4컷 기획
+
+### [1컷] 시선 강탈 후크 (Hook)
+* **카드 텍스트:** 
+  - (상단 메인) "야외활동 & 방구석 감성 100배 살리는 법 🔥"
+  - (하단 서브) "캠핑장, 자취방 필수템! 아직도 몰랐어?"
+* **Midjourney 프롬프트를 위한 영문 스타일 가이드:**
+  > A cozy modern camping tent interior at night, warm glowing string lights, a sleek white portable smart TV on a minimalist rolling stand facing a comfortable air mattress, aesthetic moody lighting, cinematic, photorealistic, 8k, aspect ratio 4:1 --v 6.0
+
+### [2컷] 가성비 입문형 솔루션 (메인 A)
+* **카드 텍스트:** 
+  - (상단 메인) "10만 원대 초가성비! 입문자 필수 세트"
+  - (하단 서브) "메가자이언트 삼탠바이미 24인치 화이트"
+* **Midjourney 프롬프트를 위한 영문 스타일 가이드:**
+  > A minimalist small bedroom interior, a compact 24-inch white smart TV on a rolling stand next to a neat white bed, soft morning sunlight, clean aesthetic, interior design photography, high resolution --v 6.0
+
+### [3컷] 프리미엄 스펙 소구 (메인 B)
+* **카드 텍스트:** 
+  - (상단 메인) "화질 타협 없는 분들을 위한 프리미엄 픽 ✨"
+  - (하단 서브) "위드라이프 40인치 QLED 4K UHD 세트"
+* **Midjourney 프롬프트를 위한 영문 스타일 가이드:**
+  > A luxurious modern living room, a large 40-inch QLED 4K smart TV on a premium white mobile stand, vibrant stunning nature documentary on screen, cinematic lighting, ultra-realistic, interior lifestyle --v 6.0
+
+### [4컷] 행동 유도 (CTA)
+* **카드 텍스트:** 
+  - (상단 메인) "올봄 품절 대란 예상! ⚡"
+  - (하단 서브) "내 방과 캠핑장을 바꿀 기회, 지금 바로 프로필 링크 확인!"
+* **Midjourney 프롬프트를 위한 영문 스타일 가이드:**
+  > Flat lay composition of camping gear, a warm coffee cup, smartphone showing a shopping cart icon, soft pastel background, top view, clean commercial photography, 3d render style --v 6.0
