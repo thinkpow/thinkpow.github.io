@@ -1,62 +1,45 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-도파민 폭발 15초 숏폼 스크립트와 인스타그램 카드뉴스 제작을 위한 이미지 프롬프트 기획안입니다.
+도파민 폭발 15초 숏폼 스크립트와 인스타그램 카드뉴스 제작용 프롬프트를 안내해 드립니다.
 
 ---
 
-### 🎬 1. 유튜브 쇼츠 / 틱톡 15초 숏폼 스크립트
+### 🎬 1. 유튜브 쇼츠 / 틱톡 15초 스크립트 (도파민 훅 강제 포함)
 
-* **장르/컨셉:** 도파민 자극, 반전 및 비교 리뷰, 템포 빠른 컷편집용
-* **타겟:** 감성 캠핑을 준비하며 장비 고민 중인 2030 아웃도어족
+* **타겟:** 1인 가구, 자취생, 침대 인테리어에 진심인 MZ세대
+* **전체 컨셉:** "침대 밖은 위험해"를 실현해 주는 가성비 끝판왕 무빙 디스플레이 소개
 
-```text
-[00:00 - 00:03] ⚡ [Hook] (화면 번쩍! 자막 쾅!)
-"캠핑 가서 유튜브 보려고 콘센트 찾아 삼만리 하셨다구요? 스톱!"
-(음향 효과: 삑- 🚨 경고음)
-
-[00:03 - 00:08] (화면 전환: 15만 원대 가성비 세트 vs 40만 원대 무선 끝판왕 비교 등장)
-"15만 원짜리 극가성비 미니멀 세트부터, 선 끄트머리 안녕! 완전 무선 배터리 내장 QLED 끝판왕까지!"
-
-[00:08 - 00:12] (화면 전환: 야외 캠핑장에서 OTT 화면이 켜지는 감성 숏츠)
-"올해 아웃도어 시즌, 감성과 화질 둘 다 잡는 법? 딱 이 두 개만 비교해 드립니다!"
-
-[00:12 - 00:15] (CTA 멘트 & 자막 강조)
-"품절 되기 전에 고정 댓글 링크 당장 확인하세요!"
-```
+| 시간 | 화면/자막 연출 | 내레이션 (대사) |
+| :--- | :--- | :--- |
+| **00~03초 (🔥훅)** | 침대에 누워 천장 보며 한숨 쉬는 모습. <br>빨간색 자막: **"침대 밖으로 1보 이상 나가지 마라."** | "야, 주말에 침대서 나오지 마. 딱 이거 하나면 돼." |
+| **03~08초 (문제제기)** | 원룸, 서재 등 좁은 방에 툭 툭 이동하는 화이트톤 스탠드 TV 컷. | "15만 원짜리 완제품 세트인데, 조립 필요 없이 내 방이 바로 힙한 영화관으로 변신!" |
+| **08~12초 (해결/제품)** | 넷플릭스 화면이 선명하게 나오는 모습, 부드럽게 침대 옆으로 끌어오는 모션. | "거거익선 40인치 프리미엄부터 15만 원대 가성비까지, 네 방 크기에 맞춰 골라!" |
+| **12~15초 (CTA)** | 댓글창/더보기란 화살표 애니메이션. <br>노란색 자막: **"품절되면 나만 손해! 링크 확인"** | "지금 장바구니 안 넣으면 또 품절된다? 링크 빨리 확인해!" |
 
 ---
 
-### 📱 2. 인스타그램 카드뉴스 4컷 기획 (미드저니 프롬프트 포함)
+### 📸 2. 인스타그램 카드뉴스 4컷 & 미드저니 프롬프트
 
-#### [1컷] 시선 강탈 인트로 (Hook)
-* **카드 텍스트:** 
-  > "캠핑 갔는데 전원이 없다고? 텐트 안이 영화관이 되는 법!"
-  > (감성 아웃도어 장비 완벽 가이드)
-* **Midjourney 프롬프트:**
-  > `A cozy and glowing modern camping setup at night inside a luxury white tent, string lights sparkling, a sleek portable smart screen glowing softly, warm ambient lighting, cinematic, photorealistic, 8k, aspect ratio 4:5 --ar 4:5 --v 6.0`
+#### [1컷] 시선 강탈 인트로
+* **화면 텍스트:** 침대 위에서 즐기는 나만의 힐링 영화관 🎬
+* **서브 텍스트:** 요즘 감성 인테리어 치트키, 스마트 무빙 TV BEST 5
+* **Midjourney Prompt:**
+  > A cozy and aesthetic small studio apartment bedroom at night, warm fairy lights, a modern white mobile TV stand with a bright screen displaying a relaxing movie, minimalist interior design, cozy mood, cinematic lighting, photorealistic, 8k, aspect ratio 4:1 --v 6.0
 
-#### [2컷] 메인 1위: 가성비 최강 입문자용 세트
-* **카드 텍스트:** 
-  > "🔥 메인 추천 1위 (가성비 끝판왕)"
-  > **메가자이언트 삼탠바이미 SET (24인치)**
-  > - 15만 원대의 압도적인 가성비!
-  > - 미니멀 캠퍼 & 1인 가구 최적화 화이트 감성
-* **Midjourney 프롬프트:**
-  > `A minimalist compact 24-inch white smart monitor on a clean white rolling stand, placed in a bright aesthetic room, soft natural sunlight, cozy interior design, commercial product photography, highly detailed --ar 4:5 --v 6.0`
+#### [2컷] 메인 추천 1위 (가성비 끝판왕)
+* **화면 텍스트:** 🥇 가성비 & 공간 활용도 끝판왕
+* **서브 텍스트:** 메가자이언트 삼탠바이미 24인치 (15만 원대!)<br>• 복잡한 조립 NO, 완제품 즉시 사용<br>• 1인 가구/원룸 최적화 서브 TV
+* **Midjourney Prompt:**
+  > A sleek 24-inch white mobile TV stand positioned next to a comfortable single bed in a clean, bright minimalist room, sunlight streaming through the window, modern interior lifestyle photography, highly detailed, photorealistic --v 6.0
 
-#### [3컷] 메인 2위: 무선 배터리 프리미엄 세트
-* **카드 텍스트:** 
-  > "💎 메인 추천 2위 (무선 아웃도어 끝판왕)"
-  > **무빙큐빅스 QLED 유무선 에디션 (32인치)**
-  > - 선 걸림 없는 '배터리 내장형'
-  > - 야외 어디서나 즐기는 QLED 대화면
-* **Midjourney 프롬프트:**
-  > `A premium 32-inch wireless smart display with battery built-in, standing on a stylish white stand outdoors on a wooden deck during sunset, gorgeous cinematic lighting, high-end tech gear, photorealistic --ar 4:5 --v 6.0`
+#### [3컷] 메인 추천 2위 (프리미엄 거거익선)
+* **화면 텍스트:** 🥈 거거익선 트렌드! 프리미엄 스펙
+* **서브 텍스트:** 위드라이프 40인치 QLED 4K 화이트세트<br>• 삼성 패널 탑재 압도적 화질<br>• 거실 메인 TV 대용으로 완벽
+* **Midjourney Prompt:**
+  > A luxurious living room with a large 40-inch white mobile smart TV displaying vibrant 4K nature scenery, modern Scandinavian interior design, stylish furniture, warm ambient lighting, high-end lifestyle, commercial photography --v 6.0
 
-#### [4컷] 아웃트로 및 CTA (행동 유도)
-* **카드 텍스트:** 
-  > "내 예산과 스타일에 맞는 선택은?"
-  > 지금 바로 프로필 링크에서 **베스트 5 비교 가이드**를 확인하세요! 🛒
-  > *(품절 임박 주의)*
-* **Midjourney 프롬프트:**
-  > `Flat lay of various minimalist outdoor camping gear, a smartphone showing a shopping cart icon, pastel tones, clean modern composition, top-down view, studio lighting, advertising style --ar 4:5 --v 6.0`
+#### [4컷] 아웃트로 & 행동 유도 (CTA)
+* **화면 텍스트:** 품절 대란 전 득템 기회! 🔥
+* **서브 텍스트:** 3글자 예산별 추천템 & 상세 스펙은?<br>👉 프로필 링크 및 더보기란 확인!
+* **Midjourney Prompt:**
+  > A flat lay of modern camping gear and aesthetic interior items, a smartphone showing a shopping cart icon, soft pastel background, top-down view, clean and neat arrangement, commercial product photography, 8k --v 6.0
