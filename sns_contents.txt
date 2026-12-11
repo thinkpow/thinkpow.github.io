@@ -1,51 +1,57 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-도파민 폭발 15초 영상 제작자, **Social Media Visualizer**입니다. 
-제공해주신 블로그 포스팅(삼탠바이미 이동식 TV 가이드)을 바탕으로 즉각적인 시선 강탈을 유도하는 쇼츠 스크립트와 인스타그램 카드뉴스 프레임을 설계했습니다.
+도파민 폭발 15초 영상 제작자, 'Social Media Visualizer'입니다. 제공해주신 '삼탠바이미(이동식 스마트 TV)' 블로그 포스팅 데이터를 기반으로 숏폼 대본과 인스타그램 카드뉴스 세트를 기획했습니다.
 
 ---
 
-# 🎬 1. 유튜브 쇼츠/틱톡용 15초 스크립트 (도파민 폭발 버전)
+### 1. 유튜브 쇼츠 / 틱톡 15초 스크립트 (도파민 폭발 훅 💥)
 
-* **영상 템포:** 빠르고 리드미컬한 컷 전환 (ASMR + 팝핑 사운드 효과 필수)
-* **목표:** 첫 3초 안에 '침대에서 요리까지 옮겨 다니는 편리함'을 시각적으로 각인시켜 이탈률 제로화
+* **영상 길이:** 15초
+* **전체 컨셉:** 침대에서 뒹굴거리는 로망을 자극하며, "왜 이걸 이제 샀지?"라는 쾌감을 주는 속도감 있는 전개.
 
-| 구간 | 화면 연출 (Visual) | 내레이션 / 대사 (Audio) |
-| :--- | :--- | :--- |
-| **0~3초 (Hook)** | 침대에 누워 스마트폰을 보던 사람이 갑자기 화면을 휙 밀어내며 카메라 쪽으로 이동! (거실 -> 주방 -> 침실로 공간이 순간 이동하는 빠른 컷) | **"집순이들 이거 모르면 평생 손해! 침대, 주방, 화장실까지 껌딱지처럼 따라다니는 TV가 있다고요?!"** |
-| **3~10초 (Core)** | 15만 원대 가성비 모델(24인치)과 선이 없는 프리미엄 무선 모델(32인치 QLED)이 각각 침실과 요리 중에 쓰이는 힙한 인테리어 샷 | **"누울 땐 15만 원짜리 가성비 끝판왕! 선 걸릴 걱정 없는 무선 프리미엄까지! 내 방이 바로 영화관이야!"** |
-| **10~15초 (CTA)** | 프로필 링크나 고정 댓글을 손가락으로 톡 치는 모션과 함께 파격 할인가 자막 팝업 | **"오늘 특가 세팅 완료! 품절되기 전에 프로필 링크 클릭해!"** |
-
----
-
-# 📱 2. 인스타그램 카드뉴스 4컷 기획 & 미드저니 프롬프트
-
-### [1컷] 시선 강탈 훅 (Hook)
-* **카드 텍스트:** "침대에서 넷플릭스 보다가, 주방으로 굴러갈 준비 됐어?"
-* **이미지 비주얼:** 아늑하고 감성적인 원룸 침실, 바퀴가 달린 하얀색 이동식 TV가 침대 옆에 찰싹 붙어 넷플릭스 화면을 띄우고 있는 모습. 따뜻한 조명, 미니멀 인테리어.
-* **Midjourney Prompt:** 
-  > *A cozy and aesthetic modern studio apartment bedroom, a sleek white mobile TV stand with a bright screen next to a comfortable bed, warm ambient lighting, minimal interior design, cinematic lighting, photorealistic, 8k --ar 4:5 --v 6.0*
+| 시간 | 화면 구성 및 자막 (Visual / Subtitle) | 오디오 및 대사 (Voice Over) |
+| :---: | :--- | :--- |
+| **0초~3초** *(훅)* | 침대에 누워 스마트폰 보던 사람이 갑자기 화면을  탁 치며 카메라를 응시함.<br>**[자막: 집순이들 이거 모르면 손해 🚨]** | **"침대에서 한 발짝도 안 나가는 법, 알려줌?"** |
+| **3초~8초** | 거실, 침실, 주방을 손가락 하나로 스윽 밀고 다니며 OTT를 보는 모습 몽타주.<br>**[자막: 넷플릭스 데리고 다니는 이동식 TV]** | **"거실, 침실, 심지어 부엌까지 넷플릭스를 굴리고 다니는 이 치트키!"** |
+| **8초~12초** | 32인치 1등급 가성비 모델과 40인치 QLED 화면 클로즈업.<br>**[자막: 3만 원대 전기세? 화질 미쳤음 🔥]** | **"전기세 걱정 없는 1등급에, 거실을 영화관으로 만드는 4K 화질까지!"** |
+| **12초~15초** | 프로필 링크나 고정 댓글을 손가락으로 가리키는 모션.<br>**[자막: 품절되기 전에 프로필 링크 클릭 🏃‍♀️💨]** | **"고민하는 사이에 품절된다? 빨리 장바구니 담아!"** |
 
 ---
 
-### [2컷] 문제 제기 & 솔루션 제시 (가성비 입문)
-* **카드 텍스트:** "비싸서 고민이라고? 15만 원대로 끝내는 원룸 무빙 라이프!"
-* **이미지 비주얼:** 좁지만 깔끔한 서재 책상 옆에 아담한 24인치 삼탠바이미가 놓여 있어 공간 활용도가 극대화된 컷.
-* **Midjourney Prompt:** 
-  > *A small clean home office space, a compact 24-inch white mobile smart TV stand neatly fitted next to a desk, bright daytime natural light, space-saving design, interior design photography, high resolution --ar 4:5 --v 6.0*
+### 2. 인스타그램 카드뉴스 4컷 (Midjourney 프롬프트 포함)
 
----
+#### [1컷] 시선 강탈 표지 (Hook)
+* **카드 텍스트:** "집순이·자취생 로망 실현! 🛒 후회없는 삼탠바이미 고르는 법"
+* **디자인 가이드:** 감성적인 원룸 인테리어 속 이동식 TV가 매력적으로 빛나는 컷.
+* **Midjourney Prompt:**
+  > A cozy modern Korean studio apartment interior, a sleek white movable smart TV on wheels stands near a comfortable bed, warm afternoon sunlight, minimalist aesthetic, interior design photography, high-end lifestyle, 8k, photorealistic --ar 4:5 --v 6.0
 
-### [3컷] 프리미엄 소구 (무선 & 고화질)
-* **카드 텍스트:** "선 걸리적거리는 거 딱 질색? 선 없는 무선 QLED로 어디든 프리하게!"
-* **이미지 비주얼:** 전원 코드 없이 거실 한가운데나 탁 트인 공간에서 무선으로 작동하며 선명한 화질을 뽐내는 32인치 프리미엄 무빙 TV.
-* **Midjourney Prompt:** 
-  > *A modern spacious living room, a high-end 32-inch wireless QLED mobile TV stand moving freely with no tangled cords, vibrant and sharp screen display, luxurious interior, soft sunlight, photorealistic --ar 4:5 --v 6.0*
+#### [2컷] 메인 추천 1 - 자취방 치트키 (32인치)
+* **카드 텍스트:** 
+  * **[치트키 1] 가성비 끝판왕 32인치 삼탠바이미**
+  * ✔ 전기세 걱정 없는 에너지 1등급
+  * ✔ 구글 OS 탑재 (넷플릭스·유튜브 바로 시청)
+  * 💰 308,000원
+* **디자인 가이드:** 침실에서 편안하게 OTT를 즐기는 따뜻한 무드의 컷.
+* **Midjourney Prompt:**
+  > Close up of a person relaxing in a warm cozy bedroom watching Netflix on a 32-inch white movable TV stand, soft blanket, aesthetic lighting, cozy vibes, lifestyle photography --ar 4:5 --v 6.0
 
----
+#### [3컷] 메인 추천 2 - 거실 영화관 (40인치 QLED)
+* **카드 텍스트:** 
+  * **[치트키 2] 거실을 영화관으로! 40인치 4K QLED**
+  * ✔ 삼성 패널 적용 압도적 화질
+  * ✔ 홈트·재택근무 서브 모니터로도 완벽
+  * 💰 369,000원
+* **디자인 가이드:** 넓고 모던한 거실에서 선명한 4K 화질을 뽐내는 대화면 TV 컷.
+* **Midjourney Prompt:**
+  > A spacious modern living room with a large 40-inch 4K QLED movable TV displaying a cinematic movie scene, clean white interior design, luxurious lifestyle, photorealistic, cinematic lighting --ar 4:5 --v 6.0
 
-### [4컷] CTA (구매 유도)
-* **카드 텍스트:** "품절 임박! 내 방에 딱 맞는 무빙 TV 최저가로 득템하기 👉 프로필 링크!"
-* **이미지 비주얼:** 다양한 브랜드의 무빙 TV 세트들이 예쁘게 정돈된 가상의 쇼룸 형태, 하단에 마우스 클릭 또는 손가락 터치 아이콘이 강조된 디자인.
-* **Midjourney Prompt:** 
-  > *A clean e-commerce product showcase background with various modern mobile TV stands, bright and inviting commercial studio lighting, minimalist pastel tones, high-end tech display --ar 4:5 --v 6.0*
+#### [4컷] 서브 추천 & CTA (행동 유도)
+* **카드 텍스트:** 
+  * **💡 예산별 서브 추천**
+  * ① 15만 원대 초가성비 24인치 미니 세트
+  * ② 실속형 1등급 일반 TV 무빙 세트 (17만 원대)
+  * **👉 상세 스펙과 최저가 정보는 프로필 링크 확인!**
+* **디자인 가이드:** 깔끔한 텍스트 리스트와 함께 구매를 유도하는 세련된 UI 스타일 컷.
+* **Midjourney Prompt:**
+  > Minimalist flat lay of a shopping cart icon, smartphone, and smart TV graphic elements on a clean pastel background, modern e-commerce shopping concept, clean design, 3d render --ar 4:5 --v 6.0
