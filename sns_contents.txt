@@ -1,57 +1,54 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-도파민 폭발 15초 영상 제작자, 'Social Media Visualizer'입니다. 제공해주신 '삼탠바이미(이동식 스마트 TV)' 블로그 포스팅 데이터를 기반으로 숏폼 대본과 인스타그램 카드뉴스 세트를 기획했습니다.
+도파민 폭발 15초 숏폼 크리에이터이자 SNS 비주얼 디렉터입니다. 제공해주신 '삼탠바이미 세트 상품군' 블로그 포스팅의 핵심 내용을 바탕으로, 첫 3초 안에 시선을 강탈하는 숏폼 대본과 인스타그램 카드뉴스 프레임을 완성했습니다.
 
 ---
 
-### 1. 유튜브 쇼츠 / 틱톡 15초 스크립트 (도파민 폭발 훅 💥)
+# 🎬 1. 유튜브 쇼츠 / 틱톡용 15초 숏폼 스크립트
 
-* **영상 길이:** 15초
-* **전체 컨셉:** 침대에서 뒹굴거리는 로망을 자극하며, "왜 이걸 이제 샀지?"라는 쾌감을 주는 속도감 있는 전개.
+> **📌 연출 가이드:** 침대에 누워서 태블릿으로 불편하게 영상을 보다가, 바퀴 달린 대화면 TV를 스르륵 끌고 오는 직관적인 시각적 대조(Before & After)를 첫 3초 안에 보여주세요.
 
-| 시간 | 화면 구성 및 자막 (Visual / Subtitle) | 오디오 및 대사 (Voice Over) |
-| :---: | :--- | :--- |
-| **0초~3초** *(훅)* | 침대에 누워 스마트폰 보던 사람이 갑자기 화면을  탁 치며 카메라를 응시함.<br>**[자막: 집순이들 이거 모르면 손해 🚨]** | **"침대에서 한 발짝도 안 나가는 법, 알려줌?"** |
-| **3초~8초** | 거실, 침실, 주방을 손가락 하나로 스윽 밀고 다니며 OTT를 보는 모습 몽타주.<br>**[자막: 넷플릭스 데리고 다니는 이동식 TV]** | **"거실, 침실, 심지어 부엌까지 넷플릭스를 굴리고 다니는 이 치트키!"** |
-| **8초~12초** | 32인치 1등급 가성비 모델과 40인치 QLED 화면 클로즈업.<br>**[자막: 3만 원대 전기세? 화질 미쳤음 🔥]** | **"전기세 걱정 없는 1등급에, 거실을 영화관으로 만드는 4K 화질까지!"** |
-| **12초~15초** | 프로필 링크나 고정 댓글을 손가락으로 가리키는 모션.<br>**[자막: 품절되기 전에 프로필 링크 클릭 🏃‍♀️💨]** | **"고민하는 사이에 품절된다? 빨리 장바구니 담아!"** |
+* **[0:00 - 0:03] 훅 (Hook - 시선 강탈)**
+  * **화면 연출:** 작은 태블릿을 인상 쓰며 보던 화면에서, 갑자기 침대 앞까지 끌려온 거대한 43인치 스마트 TV 화면으로 팍! 전환.
+  * **자막:** "집에 TV 있는데... 왜 또 사냐고요?" (형광펜 효과, 진동)
+  * **나레이션 (속도감 있게):** "거실 TV 무거워서 못 옮긴다고요? 아직도 이 치트키를 모르네!"
+
+* **[0:03 - 0:10] 전개 (Core - 기능 소구)**
+  * **화면 연출:** 바퀴가 달린 스탠드를 손가락 하나로 가볍게 밀며 거실에서 침실로 이동하는 모습 컷 편집. 넷플릭스 로고 팝업.
+  * **자막:** "바퀴 달린 넷플릭스 극장 🎬" / "설치 필요 없음! 구글 OS 탑재!"
+  * **나레이션:** "침실이든 자취방이든 바퀴 달고 스르륵~ 셋탑박스 필요 없이 구글로 바로 넷플릭스 뚝딱!"
+
+* **[0:10 - 0:15] CTA (Call to Action - 구매 유도)**
+  * **화면 연출:** 20만 원대 가격 태그 그래픽이 쿵 하고 떨어지며, 프로필 링크 유도 화살표 애니메이션.
+  * **자막:** "삶의 질 수직 상승 👆 고정 댓글 링크 확인!"
+  * **나레이션:** "가격까지 완벽한 삼탠바이미 세트! 품절되기 전에 고정 댓글 링크 확인하세요!"
 
 ---
 
-### 2. 인스타그램 카드뉴스 4컷 (Midjourney 프롬프트 포함)
+# 📱 2. 인스타그램 카드뉴스 4컷 제작 기획
 
-#### [1컷] 시선 강탈 표지 (Hook)
-* **카드 텍스트:** "집순이·자취생 로망 실현! 🛒 후회없는 삼탠바이미 고르는 법"
-* **디자인 가이드:** 감성적인 원룸 인테리어 속 이동식 TV가 매력적으로 빛나는 컷.
-* **Midjourney Prompt:**
-  > A cozy modern Korean studio apartment interior, a sleek white movable smart TV on wheels stands near a comfortable bed, warm afternoon sunlight, minimalist aesthetic, interior design photography, high-end lifestyle, 8k, photorealistic --ar 4:5 --v 6.0
+### 📌 [1컷] 시선 집중 타이틀 컷
+* **이미지 텍스트:** "침대에 누워서 영화관 가기 🎟️" / "삶의 질 수직 상승 치트키: 삼탠바이미 BEST 5"
+* **Midjourney 프롬프트:**
+  > A cozy modern bedroom at night, a sleek 43-inch smart TV on a mobile wheel stand next to a comfortable bed, playing a warm cinematic movie on screen, ambient warm fairy lights, moody lighting, highly detailed, photorealistic, interior design photography, 8k --ar 4:5 --v 6.0
 
-#### [2컷] 메인 추천 1 - 자취방 치트키 (32인치)
-* **카드 텍스트:** 
-  * **[치트키 1] 가성비 끝판왕 32인치 삼탠바이미**
-  * ✔ 전기세 걱정 없는 에너지 1등급
-  * ✔ 구글 OS 탑재 (넷플릭스·유튜브 바로 시청)
-  * 💰 308,000원
-* **디자인 가이드:** 침실에서 편안하게 OTT를 즐기는 따뜻한 무드의 컷.
-* **Midjourney Prompt:**
-  > Close up of a person relaxing in a warm cozy bedroom watching Netflix on a 32-inch white movable TV stand, soft blanket, aesthetic lighting, cozy vibes, lifestyle photography --ar 4:5 --v 6.0
+---
 
-#### [3컷] 메인 추천 2 - 거실 영화관 (40인치 QLED)
-* **카드 텍스트:** 
-  * **[치트키 2] 거실을 영화관으로! 40인치 4K QLED**
-  * ✔ 삼성 패널 적용 압도적 화질
-  * ✔ 홈트·재택근무 서브 모니터로도 완벽
-  * 💰 369,000원
-* **디자인 가이드:** 넓고 모던한 거실에서 선명한 4K 화질을 뽐내는 대화면 TV 컷.
-* **Midjourney Prompt:**
-  > A spacious modern living room with a large 40-inch 4K QLED movable TV displaying a cinematic movie scene, clean white interior design, luxurious lifestyle, photorealistic, cinematic lighting --ar 4:5 --v 6.0
+### 📌 [2컷] 메인 추천 1 - 가성비 & 활용도 끝판왕
+* **이미지 텍스트:** "메인 추천 01" / "위드라이프 구글 43인치 스마트TV 세트" / "셋탑박스 필요 없는 구글 OS 탑재! 37만 원대"
+* **Midjourney 프롬프트:**
+  > Close-up of a white minimal living room, a 43-inch smart tv on a white rolling wheeled stand, crisp display showing netflix interface, clean aesthetic, soft natural daylight, minimalist interior design, commercial product photography --ar 4:5 --v 6.0
 
-#### [4컷] 서브 추천 & CTA (행동 유도)
-* **카드 텍스트:** 
-  * **💡 예산별 서브 추천**
-  * ① 15만 원대 초가성비 24인치 미니 세트
-  * ② 실속형 1등급 일반 TV 무빙 세트 (17만 원대)
-  * **👉 상세 스펙과 최저가 정보는 프로필 링크 확인!**
-* **디자인 가이드:** 깔끔한 텍스트 리스트와 함께 구매를 유도하는 세련된 UI 스타일 컷.
-* **Midjourney Prompt:**
-  > Minimalist flat lay of a shopping cart icon, smartphone, and smart TV graphic elements on a clean pastel background, modern e-commerce shopping concept, clean design, 3d render --ar 4:5 --v 6.0
+---
+
+### 📌 [3컷] 메인 추천 2 - 원룸 & 자취방 자폭 픽
+* **이미지 텍스트:** "메인 추천 02" / "프리토스 32인치 삼탠바이미 세트" / "20만 원대로 완성하는 나만의 방구석 영화관 🛋️"
+* **Midjourney 프롬프트:**
+  > A cozy small studio apartment, compact 32-inch tv on a sleek black moving stand beside a cozy single bed, warm wooden flooring, aesthetic interior styling, cozy evening atmosphere, editorial style --ar 4:5 --v 6.0
+
+---
+
+### 📌 [4컷] 추가 라인업 & 행동 유도 (CTA)
+* **이미지 텍스트:** "블랙 감성부터 10만원대 입문형까지!" / "당신에게 딱 맞는 세트는?" / "🛒 프로필 링크 또는 스토리 탭에서 바로 확인인하세요!"
+* **Midjourney 프롬프트:**
+  > Flat lay composition of various modern tech accessories and smart tv screens on a clean wooden desk, modern lifestyle shopping concept, bright and airy lighting, minimalist aesthetic, professional advertisement shot --ar 4:5 --v 6.0
