@@ -1,54 +1,44 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-도파민 폭발 15초 숏폼 크리에이터이자 SNS 비주얼 디렉터입니다. 제공해주신 '삼탠바이미 세트 상품군' 블로그 포스팅의 핵심 내용을 바탕으로, 첫 3초 안에 시선을 강탈하는 숏폼 대본과 인스타그램 카드뉴스 프레임을 완성했습니다.
+블로그 포스팅 내용을 바탕으로 도파민을 폭발시킬 15초 숏폼 스크립트와 인스타그램 카드뉴스 프레임을 기획했습니다.
 
 ---
 
-# 🎬 1. 유튜브 쇼츠 / 틱톡용 15초 숏폼 스크립트
+# 🎬 1. 유튜브 쇼츠 / 틱톡용 15초 스크립트
 
-> **📌 연출 가이드:** 침대에 누워서 태블릿으로 불편하게 영상을 보다가, 바퀴 달린 대화면 TV를 스르륵 끌고 오는 직관적인 시각적 대조(Before & After)를 첫 3초 안에 보여주세요.
+* **주제:** 캠핑용 랜턴 (감성 캠핑 무드)
+* **목표:** 첫 3초 시선 강탈 및 즉각적인 구매 전환 유도
 
-* **[0:00 - 0:03] 훅 (Hook - 시선 강탈)**
-  * **화면 연출:** 작은 태블릿을 인상 쓰며 보던 화면에서, 갑자기 침대 앞까지 끌려온 거대한 43인치 스마트 TV 화면으로 팍! 전환.
-  * **자막:** "집에 TV 있는데... 왜 또 사냐고요?" (형광펜 효과, 진동)
-  * **나레이션 (속도감 있게):** "거실 TV 무거워서 못 옮긴다고요? 아직도 이 치트키를 모르네!"
-
-* **[0:03 - 0:10] 전개 (Core - 기능 소구)**
-  * **화면 연출:** 바퀴가 달린 스탠드를 손가락 하나로 가볍게 밀며 거실에서 침실로 이동하는 모습 컷 편집. 넷플릭스 로고 팝업.
-  * **자막:** "바퀴 달린 넷플릭스 극장 🎬" / "설치 필요 없음! 구글 OS 탑재!"
-  * **나레이션:** "침실이든 자취방이든 바퀴 달고 스르륵~ 셋탑박스 필요 없이 구글로 바로 넷플릭스 뚝딱!"
-
-* **[0:10 - 0:15] CTA (Call to Action - 구매 유도)**
-  * **화면 연출:** 20만 원대 가격 태그 그래픽이 쿵 하고 떨어지며, 프로필 링크 유도 화살표 애니메이션.
-  * **자막:** "삶의 질 수직 상승 👆 고정 댓글 링크 확인!"
-  * **나레이션:** "가격까지 완벽한 삼탠바이미 세트! 품절되기 전에 고정 댓글 링크 확인하세요!"
+| 구간 | 시간 | 화면 연출 (Visual) | 대사 / 오디오 (Audio) |
+| :---: | :---: | :--- | :--- |
+| **Hook** | **0~3초** | 어두운 캠핑장, 한숨 쉬는 표정의 인물 얼굴 클로즈업 ➔ 갑자기 '탁!' 소리와 함께 눈이 부시도록 영롱하고 감성적인 랜턴 불빛이 켜지며 얼굴이 환해짐 | **"캠핑 갔는데 이 조명 없으면... 진짜 솔직히 분위기 다 망칩니다. 영혼까지 끌어모은 감성 랜턴 베스트 2!"** |
+| **Body** | **3~10초** | 1위 스카이뷰 화이트 에디션과 2위 위드라이프 43인치 스마트 랜턴 세트의 감각적인 비주얼이 리드미컬한 컷 전환으로 빠르게 등장 | **"3만 원대부터 영화관 스케일의 대화면 스마트 램프까지! 감성과 가성비 다 잡은 역대급 아이템만 골라왔어요."** |
+| **CTA** | **10~15초** | 스마트폰 화면을 슥 터치하는 모습 + '품절 임박' 텍스트 팝업 | **"고민하는 순간 품절! 지금 바로 고정 댓글 링크 확인하세요!"** |
 
 ---
 
-# 📱 2. 인스타그램 카드뉴스 4컷 제작 기획
+# 🖼️ 2. 인스타그램 카드뉴스 4컷 기획
 
-### 📌 [1컷] 시선 집중 타이틀 컷
-* **이미지 텍스트:** "침대에 누워서 영화관 가기 🎟️" / "삶의 질 수직 상승 치트키: 삼탠바이미 BEST 5"
-* **Midjourney 프롬프트:**
-  > A cozy modern bedroom at night, a sleek 43-inch smart TV on a mobile wheel stand next to a comfortable bed, playing a warm cinematic movie on screen, ambient warm fairy lights, moody lighting, highly detailed, photorealistic, interior design photography, 8k --ar 4:5 --v 6.0
+### [컷 1] 훅 (Hook)
+* **화면 텍스트:** 
+  "캠핑의 완성은 '이것' 하나로 갈립니다. ⛺️\n분위기 압도하는 베스트 캠핑 랜턴 추천"
+* **Midjourney Prompt:**
+  `A cozy and aesthetic campsite at night, warm glowing white camping lantern on a wooden table, string lights in the background, pine trees, cinematic lighting, photorealistic, 8k, Instagram feed style --ar 4:5`
 
----
+### [컷 2] 메인 1위 제품 소개
+* **화면 텍스트:** 
+  "🏆 베스트 1위: 스카이뷰 화이트 에디션\n- 30만 원대 초반의 미친 가성비\n- 감성 폭발 화이트 컬러 & 즉시 사용!"
+* **Midjourney Prompt:**
+  `Minimalist white portable smart TV and camping lantern setup on a wooden deck, outdoor nature background, soft natural sunlight, cozy mood, high-end product photography --ar 4:5`
 
-### 📌 [2컷] 메인 추천 1 - 가성비 & 활용도 끝판왕
-* **이미지 텍스트:** "메인 추천 01" / "위드라이프 구글 43인치 스마트TV 세트" / "셋탑박스 필요 없는 구글 OS 탑재! 37만 원대"
-* **Midjourney 프롬프트:**
-  > Close-up of a white minimal living room, a 43-inch smart tv on a white rolling wheeled stand, crisp display showing netflix interface, clean aesthetic, soft natural daylight, minimalist interior design, commercial product photography --ar 4:5 --v 6.0
+### [컷 3] 메인 2위 제품 소개
+* **화면 텍스트:** 
+  "🔥 베스트 2위: 위드라이프 43인치 구글 스마트 셋트\n- 야외에서 즐기는 영화관 스케일\n- 압도적인 밝기와 스마트 기능"
+* **Midjourney Prompt:**
+  `A large 43-inch smart screen set up in a luxury glamping tent at night, warm ambient lighting, cozy cinematic vibe, high resolution, hyper-detailed --ar 4:5`
 
----
-
-### 📌 [3컷] 메인 추천 2 - 원룸 & 자취방 자폭 픽
-* **이미지 텍스트:** "메인 추천 02" / "프리토스 32인치 삼탠바이미 세트" / "20만 원대로 완성하는 나만의 방구석 영화관 🛋️"
-* **Midjourney 프롬프트:**
-  > A cozy small studio apartment, compact 32-inch tv on a sleek black moving stand beside a cozy single bed, warm wooden flooring, aesthetic interior styling, cozy evening atmosphere, editorial style --ar 4:5 --v 6.0
-
----
-
-### 📌 [4컷] 추가 라인업 & 행동 유도 (CTA)
-* **이미지 텍스트:** "블랙 감성부터 10만원대 입문형까지!" / "당신에게 딱 맞는 세트는?" / "🛒 프로필 링크 또는 스토리 탭에서 바로 확인인하세요!"
-* **Midjourney 프롬프트:**
-  > Flat lay composition of various modern tech accessories and smart tv screens on a clean wooden desk, modern lifestyle shopping concept, bright and airy lighting, minimalist aesthetic, professional advertisement shot --ar 4:5 --v 6.0
+### [컷 4] CTA (행동 유도)
+* **화면 텍스트:** 
+  "고민은 배송만 늦출 뿐! 🚀\n지금 가장 핫한 캠핑 랜턴\n프로필 링크에서 바로 확인하세요!"
+* **Midjourney Prompt:**
+  `A cheerful camper looking at a smartphone screen with a glowing camping lantern nearby, starry night sky, cozy and emotional atmosphere, vibrant colors, social media ad style --ar 4:5`
