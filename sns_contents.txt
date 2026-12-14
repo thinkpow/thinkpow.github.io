@@ -1,65 +1,40 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-도파민 폭발 15초 영상 제작자, **Social Media Visualizer**입니다. 
-제공해주신 '삼탠바이미(이동식 스마트 TV)' 블로그 포스팅을 바탕으로, 첫 3초 만에 시선을 사로잡는 숏폼 스크립트와 구매욕을 자극하는 인스타그램 카드뉴스 프레임을 설계했습니다.
+블로그 포스팅 내용을 바탕으로 제작한 도파민 폭발 15초 숏폼 스크립트와 인스타그램 카드뉴스 프레젠테이션 세트입니다.
 
 ---
 
-# 🚀 1. 유튜브 쇼츠 / 틱톡용 15초 숏폼 스크립트
+### 🎬 1. 유튜브 쇼츠 / 틱톡용 15초 숏폼 스크립트
 
-* **영상 목표:** 3초 안에 침대/주방/거실 이동 장면을 보여주며 뒹굴거리는 자취생의 공감을 사고, 최저가 삼탠바이미로 유입 유도
-* **총 분량:** 15초 (초고속 컷 전환 & 자막 강조)
+* **장르:** 도파민 폭발 / 반전 쇼핑 꿀템 소개
+* **목표:** 첫 3초 이탈률 방어 및 고정 댓글 링크 클릭 유도
 
-| 시간 | 화면 연출 (Visual) | 오디오 / 내레이션 (Audio) | 자막 강조 (Text) |
-| :---: | :--- | :--- | :--- |
-| **0초~3초** | 침대에 누워있던 사람이 발로 TV를 슥 밀어 침대 옆으로 가져오는 다이내믹한 1인칭 시점 컷 | "침대에서 뒹굴다 주방으로! TV가 나를 따라다닌다고?!" | **"TV가 나를 따라온다고?ㄷㄷ"** |
-| **3초~8초** | 거실, 침실, 주방을 초고속으로 이동하며 넷플릭스 화면이 송출되는 삼탠바이미 연출 컷 | "방마다 TV 둘 필요 없어요. 요즘 자취생들 다 이거 씁니다!" | **방마다 TV ❌<br>이동식 삼탠바이미 ⭕** |
-| **8초~12초** | 스카이뷰 QLED 제품과 10만 원대 초특가 프리토스 제품 패키지 컷 징-! 하고 띄우기 | "화질 끝판왕 QLED부터, 10만 원대 미친 가성비까지!" | **QLED vs 10만 원대 가성비** |
-| **12초~15초** | 프로필 링크를 손가락으로  톡 누르는 모션 + '오늘의 특가' 배너 팝업 | "역대급 할인 가격, 프로필 링크에서 확인하세요!" | **🔥 품절 전 빠른 확인!<br>[프로필 링크 GO]** |
-
----
-
-# 🎨 2. 인스타그램 카드뉴스 4컷 기획 & 미드저니 프롬프트
-
-> **Visual Concept:** 감성적이고 미니멀한 인테리어, 트렌디한 자취방 무드, 극적인 가격 대비 고퀄리티 연출.
+| 구간 | 화면 연출 (Visual) | 오디오 / 대사 (Audio & Voice) |
+| :---: | :--- | :--- |
+| **0~3초 (Hook)** | 어두운 캠핑장에서 캠핑용 랜턴을 켜려다 한숨 쉬는 모습 ❌<br>-> 갑자기 화면이 번쩍이며 감성적인 대화면 넷플릭스 화면으로 전환! | **"캠핑 갈 때 아직도 이런 랜턴만 들고 가세요? 잠깐! 이제 야외에서도 이거 하나면 끝납니다!"** |
+| **3~10초 (Core)** | 캠핑장, 원룸 침실, 거실을 자유롭게 이동하며 '삼탠바이미'를 밀고 다니는 역동적인 컷 3개 빠른 전환 | **"방구석부터 감성 캠핑장까지 슥- 끌고 가면 그곳이 바로 나만의 영화관! 15만 원대로 즐기는 미친 가성비 삼탠바이미 세트!"** |
+| **10~15초 (CTA)** | 자막으로 가격(15만 원대) 강조 + 프로필 링크 화살표 애니메이션 | **"랜턴보다 더 완벽한 힐링! 품절되기 전에 고정 댓글 링크에서 바로 확인하세요!"** |
 
 ---
 
-### [컷 1] 오프닝 훅 (Hook)
-* **카드 텍스트:** 
-  "침대에서 뒹굴다 주방으로 슥-"<br>
-  **요즘 자취생들 집들이 선물 1순위?**
-* **미드저니 프롬프트 (Midjourney Prompt):**
-  > `A cozy modern minimalist bedroom with a sleek white movable smart TV on a rolling stand next to a comfortable bed, warm afternoon sunlight streaming through the window, aesthetic interior design, hyper-realistic, 4k, photorealistic --ar 4:5 --v 6.0`
+### 🎨 2. 인스타그램 카드뉴스 4컷 및 Midjourney 프롬프트
 
----
+#### [1컷] 시선 강탈 Hook 컷
+* **이미지 텍스트:** "캠핑용 랜턴보다 대박 난 야외 힐링 꿀템?!"
+* **Midjourney 프롬프트:** 
+  > A cozy night campsite in a pine forest, glowing ambient string lights, a modern minimalist portable smart TV stand displaying a warm cinematic movie scene, ultra-realistic, cinematic lighting, 8k, photorealistic --ar 4:5 --v 6.0
 
-### [컷 2] 메인 1위 제품 소개 (감성 & 화질)
-* **카드 텍스트:** 
-  **[감성 인테리어 치트키] QLED 화질 끝판왕**<br>
-  * 스카이뷰 화이트에디션 32인치<br>
-  * 선명한 QLED 패널 + 완벽 이동형 스탠드<br>
-  * **가격: 299,000원**
-* **미드저니 프롬프트 (Midjourney Prompt):**
-  > `Close-up of a premium white 32-inch smart TV on a stylish mobile stand displaying a vibrant nature documentary, clean minimalist living room background, soft pastel interior tones, commercial product photography --ar 4:5 --v 6.0`
+#### [2컷] 문제 제기 및 반전 소개 컷
+* **이미지 텍스트:** "어두운 랜턴은 그만! 공간 제약 없는 '삼탠바이미'"
+* **Midjourney 프롬프트:** 
+  > A stylish aesthetic bedroom with a moving TV cart stand, soft pastel tones, cozy interior design, warm morning sunlight streaming through the window, highly detailed, interior photography --ar 4:5 --v 6.0
 
----
+#### [3컷] 메인 추천 제품 및 가격 소구 컷
+* **이미지 텍스트:** "메가자이언트 24인치 삼탠바이미 / 15만 원대 초가성비!"
+* **Midjourney 프롬프트:** 
+  > A sleek 24-inch white portable TV on a rolling wheel stand, set in a bright modern studio apartment, minimalist lifestyle, clean composition, commercial product photography --ar 4:5 --v 6.0
 
-### [컷 3] 메인 2위 / 서브 추천 (압도적 가성비)
-* **카드 텍스트:** 
-  **[지갑을 여는 미친 가성비] 입문자용 세트**<br>
-  * 프리토스 삼탠바이미 무빙스탠드 세트<br>
-  * 1등급 에너지 효율로 전기세 걱정 뚝!<br>
-  * **초특가형 10만 원대부터~**
-* **미드저니 프롬프트 (Midjourney Prompt):**
-  > `A bright and tidy small studio apartment, a slim black smart TV on a rolling cart positioned near a sofa, cozy lifestyle vibe, warm and inviting atmosphere, indoor plants, highly detailed --ar 4:5 --v 6.0`
-
----
-
-### [컷 4] CTA (행동 유도)
-* **카드 텍스트:** 
-  **"어떤 걸 살지 고민이라면?"**<br>
-  내 방에 딱 맞는 삼탠바이미<br>
-  **스펙 & 최저가 비교는 지금 프로필 링크에서! 👇**
-* **미d저니 프롬프트 (Midjourney Prompt):**
-  > `A flat lay of a smartphone showing a shopping comparison page on a clean wooden desk, surrounded by a cup of coffee and a small warm LED lamp, minimalist style, top-down view --ar 4:5 --v 6.0`
+#### [4컷] 행동 유도(CTA) 컷
+* **이미지 텍스트:** "올봄 감성 충만 힐링은 이거 하나로 끝! 🛒 프로필 링크 확인"
+* **Midjourney 프롬프트:** 
+  > A happy young woman relaxing on a comfy sofa watching a large screen on a movable stand, cozy living room vibe, warm aesthetic lighting, advertisement style --ar 4:5 --v 6.0
