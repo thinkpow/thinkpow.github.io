@@ -1,40 +1,59 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-블로그 포스팅 내용을 바탕으로 제작한 도파민 폭발 15초 숏폼 스크립트와 인스타그램 카드뉴스 프레젠테이션 세트입니다.
+제공해주신 '캠핑용 랜턴(감성 아웃도어/홈캠핑 디스플레이)' 블로그 포스팅을 바탕으로, 도파민을 폭발시킬 15초 숏폼 스크립트와 인스타그램 카드뉴스 디자인 프롬프트를 기획했습니다.
 
 ---
 
-### 🎬 1. 유튜브 쇼츠 / 틱톡용 15초 숏폼 스크립트
+# 🎬 1. 유튜브 쇼츠/틱톡용 15초 숏폼 스크립트
 
-* **장르:** 도파민 폭발 / 반전 쇼핑 꿀템 소개
-* **목표:** 첫 3초 이탈률 방어 및 고정 댓글 링크 클릭 유도
+* **목표:** 첫 3초 안에 시선을 강탈하고(Hook), 캠핑장에서 스마트폰 대신 대화면 감성을 찾는 이들의 공감을 자극해 구매 링크 클릭 유도
+* **총 분량:** 15초 (빠른 템포, 자막 효과 강조)
 
-| 구간 | 화면 연출 (Visual) | 오디오 / 대사 (Audio & Voice) |
-| :---: | :--- | :--- |
-| **0~3초 (Hook)** | 어두운 캠핑장에서 캠핑용 랜턴을 켜려다 한숨 쉬는 모습 ❌<br>-> 갑자기 화면이 번쩍이며 감성적인 대화면 넷플릭스 화면으로 전환! | **"캠핑 갈 때 아직도 이런 랜턴만 들고 가세요? 잠깐! 이제 야외에서도 이거 하나면 끝납니다!"** |
-| **3~10초 (Core)** | 캠핑장, 원룸 침실, 거실을 자유롭게 이동하며 '삼탠바이미'를 밀고 다니는 역동적인 컷 3개 빠른 전환 | **"방구석부터 감성 캠핑장까지 슥- 끌고 가면 그곳이 바로 나만의 영화관! 15만 원대로 즐기는 미친 가성비 삼탠바이미 세트!"** |
-| **10~15초 (CTA)** | 자막으로 가격(15만 원대) 강조 + 프로필 링크 화살표 애니메이션 | **"랜턴보다 더 완벽한 힐링! 품절되기 전에 고정 댓글 링크에서 바로 확인하세요!"** |
+| 구간 | 시간 | 화면 연출 (Visual) | 나레이션 & 대사 (Audio/Voice) |
+| :--- | :--- | :--- | :--- |
+| **Hook** | 0초~3초 | 어두운 텐트 안, 스마트폰 작은 화면을 보며 인상 쓰는 사람의 옆모습 ➡️ **"아직도 텐트에서 폰으로 영화 보냐?"** 대형 자막 쾅! | "캠핑 가서 폰으로 영화 보다가 목 부러지기 일보 직전인 사람? 🛑 잠깐!" |
+| **Problem / Solution** | 3초~10초 | 메가자이언트 24인치 & 스카이뷰 32인치 화이트 무빙 TV가 감성 텐트 안에서 화사하게 빛나는 씬 (BGM 쿵쾅거리는 비트로 전환) | "이동식이라 텐트 안이든 차박이든 3초 만에 나만의 미니 영화관 뚝딱 완성!" |
+| **Benefit & CTA** | 10초~15초 | 감성 폭발하는 캠핑장 야경 속에서 팝콘을 먹으며 웃는 모습 ➡️ 화면에 [프로필 링크 10만 원대 긴급 공수] 자막 고정 | "10만 원대로 올봄 캠핑 클라스 바꿀 사람? 프로필 링크로 고고!" |
 
 ---
 
-### 🎨 2. 인스타그램 카드뉴스 4컷 및 Midjourney 프롬프트
+# 📱 2. 인스타그램 카드뉴스 4컷 기획 및 이미지 프롬프트
 
-#### [1컷] 시선 강탈 Hook 컷
-* **이미지 텍스트:** "캠핑용 랜턴보다 대박 난 야외 힐링 꿀템?!"
-* **Midjourney 프롬프트:** 
-  > A cozy night campsite in a pine forest, glowing ambient string lights, a modern minimalist portable smart TV stand displaying a warm cinematic movie scene, ultra-realistic, cinematic lighting, 8k, photorealistic --ar 4:5 --v 6.0
+* **디자인 톤앤매너:** 감성적인 미니멀리즘 아웃도어, 따뜻한 조명, 화이트톤 인테리어, 인스타그램 피드 맞춤형 (비율 1:1)
 
-#### [2컷] 문제 제기 및 반전 소개 컷
-* **이미지 텍스트:** "어두운 랜턴은 그만! 공간 제약 없는 '삼탠바이미'"
-* **Midjourney 프롬프트:** 
-  > A stylish aesthetic bedroom with a moving TV cart stand, soft pastel tones, cozy interior design, warm morning sunlight streaming through the window, highly detailed, interior photography --ar 4:5 --v 6.0
+### [1컷] 시선 강탈 타이틀 컷
+* **화면 텍스트:** 
+  > "올봄 캠핑 클라스를 바꿀<br>치트키템 BEST 2"
+  > (부제: 랜턴보다 밝고 예쁜 감성 디스플레이)
+* **Midjourney 프롬프트:**
+  > A cozy and aesthetic night camping setup inside a modern white tent, warm string lights glowing softly, a sleek white portable smart TV screen displaying a cinematic nature scene, minimalist outdoor lifestyle, cozy mood, high-end photography, 8k, photorealistic --ar 1:1 --v 6.0
 
-#### [3컷] 메인 추천 제품 및 가격 소구 컷
-* **이미지 텍스트:** "메가자이언트 24인치 삼탠바이미 / 15만 원대 초가성비!"
-* **Midjourney 프롬프트:** 
-  > A sleek 24-inch white portable TV on a rolling wheel stand, set in a bright modern studio apartment, minimalist lifestyle, clean composition, commercial product photography --ar 4:5 --v 6.0
+### [2컷] 메인 1위 - 가성비 끝판왕 (24인치 세트)
+* **화면 텍스트:**
+  > 🔥 **메인 1위: 메가자이언트 24인치 세트**
+  > - 10만 원대 압도적 가성비!
+  > - 텐트 & 차박 맞춤형 콤팩트 사이즈
+  > - 화이트 감성 인테리어 소품으로 완벽
 
-#### [4컷] 행동 유도(CTA) 컷
-* **이미지 텍스트:** "올봄 감성 충만 힐링은 이거 하나로 끝! 🛒 프로필 링크 확인"
-* **Midjourney 프롬프트:** 
-  > A happy young woman relaxing on a comfy sofa watching a large screen on a movable stand, cozy living room vibe, warm aesthetic lighting, advertisement style --ar 4:5 --v 6.0
+* **Midjourney 프롬프트:**
+  > A compact 24-inch white portable smart TV stand placed neatly in a cozy camper van interior, soft warm ambient lighting, aesthetic camping gear, clean modern design, commercial product photography, highly detailed --ar 1:1 --v 6.0
+
+### [3컷] 메인 2위 - 프리미엄 화질파 (32인치 QLED 세트)
+* **화면 텍스트:**
+  > ✨ **메인 2위: 스카이뷰 32인치 QLED 세트**
+  > - 30만 원대 언더 프리미엄 화질
+  > - FHD QLED로 야외에서도 선명하게!
+  > - OTT 바로 즐기는 스마트 시스템
+
+* **Midjourney 프롬프트:**
+  > A premium 32-inch white QLED smart TV on a rolling stand set up under a tarp at a scenic campsite during twilight, vibrant screen display, luxury outdoor glamping vibe, cinematic lighting, 8k resolution --ar 1:1 --v 6.0
+
+### [4컷] 행동 유도(CTA) 컷
+* **화면 텍스트:**
+  > "품절되기 전에 영접하세요!"
+  > 
+  > 📌 **상세 스펙 & 최저가 비교는?**
+  > 지금 바로 프로필 링크 확인하기 👆
+
+* **Midjourney 프롬프트:**
+  > Flat lay of aesthetic camping essentials, a cute portable LED lantern, a smartphone showing a shopping cart icon, pastel tones, cozy outdoor vibe, minimalist design, top-down view, advertising design --ar 1:1 --v 6.0
