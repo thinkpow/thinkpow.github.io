@@ -1,46 +1,49 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-제공해주신 블로그 포스팅 내용(삼탠바이미 이동식 스마트 TV BEST 5)을 바탕으로 제작한 도파민 폭발 숏폼 스크립트와 인스타그램 카드뉴스 프레임입니다.
+### 1. 유튜브 쇼츠 / 틱톡 15초 숏폼 스크립트
+
+* **타이틀:** 캠핑장에 TV 들고 갔더니 생긴 일 (도파민 폭발 15초 컷)
+* **연출 팁:** 화면 전환은 3초마다 빠르게! 자막은 형광 컬러로 크게 띄울 것.
+
+| 시간 | 화면 구성 및 효과 | 내 나레이션 / 대사 |
+| :--- | :--- | :--- |
+| **0초~3초 (Hook)** | *(칠흑같이 어두운 캠핑장 텐트 안, 갑자기 환한 QLED 화면이 켜지며 넷플릭스 사운드 울림)* | **"캠핑 가서 스마트폰으로 영화 보지 마세요. 진짜 눈 버립니다!"** |
+| **3초~8초 (Problem)** | *(불편하게 고개 숙여 작은 스마트폰을 들고 있는 사람의 모습 실루엣)* | "텐트 안에서, 타프 아래서, 심지어 원룸 침실까지!" |
+| **8초~12초 (Solution)** | *(가성비 10만 원대 블랙 세트와 감성 폭발 31만 원대 화이트 에디션 무빙 스탠드가 스르륵 움직이는 컷)* | "10만 원대 가성비 끝판왕부터 감성 충만 QLED 화이트 에디션까지!" |
+| **12초~15초 (CTA)** | *(구매 링크를 가리키는 손가락 애니메이션 + '품절 임박' 자막)* | **"올봄 야외 감성 완벽하게 챙기는 법! 고정 댓글 링크 확인하세요!"** |
 
 ---
 
-# 🎬 1. 유튜브 쇼츠 / 틱톡 15초 숏폼 스크립트
+### 2. 인스타그램 카드뉴스 4컷 & 미드저니 프롬프트
 
-* **주제:** 침실이 영화관이 되는 30만 원대 삼탠바이미
-* **타겟:** 1인 가구, 침대와 일체화된 프로 자취러
+#### 🛒 1컷: 오프닝 (시선 강탈 훅)
+* **화면 텍스트:** 
+  > "캠핑의 밤, 감성을 180도 바꿀 단 하나의 아이템!"
+  > (봄 야외활동 필수 준비 가이드)
+* **미드저니 프롬프트 (Midjourney Prompt):**
+  > `A cozy and aesthetic night campsite under warm string lights, a modern minimalist camping lantern casting a soft glow, high-end lifestyle photography, cinematic lighting, photorealistic, 8k --ar 4:5 --v 6.0`
 
-| 구간 | 시간 | 화면 연출 (Visual) | 대사 / 오디오 (Audio) |
-| :--- | :--- | :--- | :--- |
-| **Hook** | 0초~3초 | 침대에 누워있는 사람 얼굴 위로 스마트TV가 바퀴를 굴리며 스윽 다가오는 압도적 1인칭 시점 (POV) | **"아직도 TV 벽에 못 박니? 집 안 어디든 굴려가는 영화관!"** |
-| **Body** | 3초~10초 | 40인치와 43인치 화면으로 넷플릭스 켜지는 장면, 부드럽게 방으로 끌고 들어오는 모션 | **"30만 원대 가격에 구글 OS 탑재! 넷플릭스, 유튜브가 바로 실행되는 위드라이프 삼탠바이미 세트야!"** |
-| **CTA** | 10초~15초 | 고화질 QLED부터 10만 원대 가성비 모델까지 휙휙 지나가는 텍스트/제품 컷 + 프로필 링크 화살표 | **"내 방 크기에 딱 맞는 인생 TV, 프로필 링크에서 최저가로 득템해!"** |
+#### 💡 2컷: 메인 추천 1위 (가성비 입문용)
+* **화면 텍스트:**
+  > [메인 추천 1위] 가성비 극대화 입문용 세트
+  > - 10만 원대 초반의 압도적인 가격!
+  > - 캠핑장 & 원룸 어디서나 완벽 호환
+  > - 가격: 140,000원
+* **미드저니 프롬프트:**
+  > `A sleek black 24-inch portable smart TV stand setup inside a cozy modern tent, warm ambient lighting, minimalistic interior design, highly detailed product photography, commercial style --ar 4:5 --v 6.0`
 
----
+#### ✨ 3컷: 메인 추천 2위 (프리미엄 화이트 에디션)
+* **화면 텍스트:**
+  > [메인 추천 2위] 고화질 QLED 프리미엄 세트
+  > - 트렌디한 화이트 에디션 컬러
+  > - 선명한 32인치 대화면 OTT 몰입감 
+  > - 가격: 319,000원
+* **미드저니 프롬프트:**
+  > `A luxurious white edition 32-inch smart TV on a mobile stand inside a bright, aesthetic living room with plants and natural sunlight, editorial design, clean and modern --ar 4:5 --v 6.0`
 
-# 🖼️ 2. 인스타그램 카드뉴스 4컷 세트
-
-### [1컷] 오프닝 훅 (Hook)
-* **텍스트:** "침대가 영화관이 되는 가장 완벽한 방법, 삼탠바이미 BEST 5"
-* **Midjourney 프롬프트:**
-  > A cozy modern bedroom at night, warm ambient lighting, a sleek portable smart TV on a rolling stand next to a comfortable bed, displaying a vibrant Netflix screen, cinematic atmosphere, hyper-realistic, interior design photography, 8k resolution, --ar 4:5 --v 6.0
-
----
-
-### [2컷] 메인 탑픽 1 & 2 (황금 타협점 vs 대화면)
-* **텍스트:** "공간 활용 40인치 vs 압도적 몰입감 43인치! 위드라이프 세트"
-* **Midjourney 프롬프트:**
-  > Two sleek mobile smart TVs of different sizes on white rolling stands in a minimalist bright living room, modern interior aesthetic, soft sunlight coming through a large window, clean composition, commercial product photography, --ar 4:5 --v 6.0
-
----
-
-### [3컷] 타겟별 서브 라인업 (QLED & 극가성비)
-* **텍스트:** "선명한 QLED부터 10만 원대 입문용까지! 맞춤형 서브 추천"
-* **Midjourney 프롬프트:**
-  > A trendy studio apartment interior, a compact and stylish white moving TV stand with a vivid QLED screen, aesthetic home decor, cozy mood lighting, lifestyle photography, sharp focus, --ar 4:5 --v 6.0
-
----
-
-### [4컷] CTA (구매 유도)
-* **텍스트:** "내 방에 딱 맞는 인생 TV 최저가 정보는? 프로필 링크 꾹!"
-* **Midjourney 프롬프트:**
-  > A person relaxing on a cozy sofa holding a smartphone, a stylish portable smart TV in front of them showing a shopping app, warm and inviting atmosphere, flat lay style elements, modern lifestyle, high-end commercial photo, --ar 4:5 --v 6.0
+#### 🏃‍♂️ 4컷: 아웃트로 & 콜투액션 (CTA)
+* **화면 텍스트:**
+  > "품절되기 전에 장바구니 담으세요!"
+  > ✔ 상세 스펙 및 최저가 링크는 프로필 링크 및 본문 확인!
+* **미드저니 프롬프트:**
+  > `A flat lay arrangement of trendy outdoor camping gear and a glowing smart device on a wooden table, top-down view, bright daylight, inviting and clean aesthetic --ar 4:5 --v 6.0`
