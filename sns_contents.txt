@@ -1,50 +1,60 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-제공해주신 블로그 포스팅(이동식 스마트 TV / 삼탠바이미)의 핵심 내용을 바탕으로 도파민을 폭발시킬 15초 숏폼 스크립트와 인스타그램 카드뉴스 프레젠테이션을 구성했습니다.
+도파민 폭발 15초 숏폼 스크립트와 인스타그램 카드뉴스 기획안입니다.
 
 ---
 
-# 📺 [15초 숏폼 스크립트 (유튜브 쇼츠 / 틱톡)]
+# 🎬 1. 유튜브 쇼츠 / 틱톡용 15초 숏폼 스크립트
 
-* **영상 길이:** 15초
-* **타겟:** 침대 밖으로 나가기 귀찮은 홈콕족, 인테리어와 실용성 모두 잡고 싶은 1인가구
+* **영상 목표:** 첫 3초 이내 이탈률 방어 및 '삼탠바이미' 구매 욕구 자극
+* **BGM:** 트렌디하고 중독성 있는 빠른 템포의 비트
+* **자막 효과:** 형광 컬러(노랑/핑크) + 굵은 고딕체 필수
 
-| 구간 | 시간 | 화면 연출 (Visual) | 나레이션 & 대사 (Audio) | 자막 효과 (Text) |
-| :--- | :--- | :--- | :--- | :--- |
-| **Hook** | **0~3초** | 침대에 누워 스마트폰을 보다가 목이 꺾이는 답답한 모습 ➡️ 갑자기 화면이 확 전환되며 침대 옆으로 부드럽게 미끄러져 오는 43인치 대형 이동식 TV | **"아직도 침대에서 목 꺾이며 폰 보냐? 드디어 제발 좀 사라고 입 아픈 거 들여놨다!"** | **[침대에서 목 꺾인 사람? ✋]<br>드디어 나왔다! 역대급 필수템** |
-| **Body** | **3~10초** | 주방에서 요리 레시피를 띄워두고 요리하는 모습, 이어 안방 침실로 원터치로 끌고 와 넷플릭스를 켜는 감성적인 룸 뷰 컷 고속 전환 | **"주방에선 레시피 척척! 안방에선 넷플릭스 극장 개봉! 109cm 대화면에 구글 스마트 TV까지 완벽 그 자체!"** | **요리할 땐 레시피 뚝딱!🍳<br>누우면 바로 영화관 🎬** |
-| **Call to Action (CTA)** | **10~15초** | 한성컴퓨터 QLED와 위드라이프 43인치 제품 실물 컷과 함께 가격 자막 강조 | **"이 스펙에 이 가격 실화냐? 오늘 품절되기 전에 프로필 링크 클릭해!"** | **전기요금 1등급 & QLED 화질!<br>👉 프로필 링크에서 최저가 확인!** |
+| 구간 | 시간 | 화면 연출 (Visual) | 대사 / 내레이션 (Audio) |
+| :---: | :---: | :--- | :--- |
+| **Hook** | **00~03초** | 침대에 누워 스마트폰 보던 사람이 짜증내며 던지는 제스처 + 화면 휙 전환 | **"제발 스마트폰 그만보고 이거 사세요! 방구석이 5성급 호텔 영화관으로 바뀝니다!"** |
+| **Body** | **03~10초** | 거실, 침실, 주방으로 이동식 TV를 가볍게 밀고 다니며 넷플릭스를 보는 감성 컷 (스카이뷰 QLED / 위드라이프 40인치) | **"거실에서보다가~ 침실로 싹 밀고 와서 넷플릭스 뚝딱! QLED 화질 미쳤고 구글 OS까지 완벽해!"** |
+| **CTA** | **10~15초** | 쿠팡 최저가 화면 및 '오늘의 특가' 배너 강조, 프로필 링크 꾹 누르는 손가락 애니메이션 | **"누워있는 시간이 아까워지는 삶의 질 치트키! 가격은 프로필 링크에서 확인하세요!"** |
 
 ---
 
-# 📸 [인스타그램 카드뉴스 4컷 기획 & 미드저니 프롬프트]
+# 🎨 2. 인스타그램 카드뉴스 4컷 기획 및 이미지 프롬프트
 
-### **[1컷] 도입 (Hook) - 시선 강탈**
+* **디자인 톤앤매너:** 미니멀, 감성적인 인테리어, 따뜻한 우드&화이트 톤, 고해상도 라이프스타일 컷
+* **사용 툴:** Midjourney / DALL-E 3 호환 영문 프롬프트
+
+---
+
+### [1컷] 시선 강탈 훅 (Hook)
 * **카드 텍스트:** 
-  "침실, 거실, 주방... 내 맘대로 끌고 다니는 방구석 영화관 🎬"
+  > "침대에서 뒹굴거릴 때, 이거 하나면 끝남."
+  > 삶의 질 200% 올려주는 치트키!
 * **Midjourney 프롬프트:**
-  > A cozy modern bedroom in a minimalist apartment, a sleek 43-inch portable smart TV on a rolling white stand parked right next to a comfortable unmade bed, warm ambient lighting, cinematic lighting, photorealistic, 8k, interior design photography --ar 4:5 --v 6.0
+  > `A cozy, modern minimalist bedroom at night, warm ambient lighting, a sleek white movable smart TV stand (similar to Samsung StanbyME) displaying a cinematic movie scene on screen, aesthetic interior design, aesthetic mood, photorealistic, 8k resolution, captured on 35mm lens --ar 4:5 --v 6.0`
 
 ---
 
-### **[2컷] 메인 소구점 1 (위드라이프 43인치) - 대화면 & OTT**
+### [2컷] 메인 소구점 1 - 가성비 & 화질 (스카이뷰 32인치 QLED)
 * **카드 텍스트:**
-  "위드라이프 구글 43인치 무빙라이프<br>✔️ 109cm 대화면으로 몰입감 극대화<br>✔️ 안드로이드 OS 탑재 (넷플릭스/유튜브 무선 연동)<br>✔️ 전기요금 아껴주는 에너지 1등급!"
+  > "화질에 진심이라면 무조건 QLED!"
+  > 32인치 완벽한 사이즈로 원룸·침실 찰떡궁합
 * **Midjourney 프롬프트:**
-  > A stylish living room with a large 43-inch portable smart TV displaying a vibrant colorful Netflix movie scene on screen, smooth rolling stand, modern minimalist aesthetic, soft natural light from a window, high-end home appliances catalog style --ar 4:5 --v 6.0
+  > `A stylish white 32-inch QLED smart TV on a rolling wheel stand placed next to a comfortable bed in a bright modern studio apartment, aesthetic interior, soft sunlight streaming through the window, clean and minimal style, high-end lifestyle photography, photorealistic --ar 4:5 --v 6.0`
 
 ---
 
-### **[3컷] 메인 소구점 2 (한성컴퓨터 QLED) - 화질 & 감성 인테리어**
+### [3컷] 메인 소구점 2 - 대화면 OTT (위드라이프 40인치 구글스마트)
 * **카드 텍스트:**
-  "한성컴퓨터 QLED 뷰스타일 무빙스탠드<br>✔️ QLED 패널의 선명하고 찬란한 색감<br>✔️ 32인치로 원룸·서재 공간 제약 제로!<br>✔️ 카페 같은 감성 인테리어 완성"
+  > "작은 화면은 답답해? 40인치 대화면 출격!"
+  > 구글 OS 탑재로 넷플릭스·유튜브 다이렉트 구동
 * **Midjourney 프롬프트:**
-  > A cozy small studio apartment interior, a sleek 32-inch QLED smart TV on a stylish white movable stand displaying aesthetic pastel landscape art, warm mood lighting, plants, cozy lifestyle vibe, highly detailed --ar 4:5 --v 6.0
+  > `A spacious modern living room with a large 40-inch smart TV on a heavy-duty movable stand, displaying a vibrant Netflix movie interface, cozy sofa, warm lighting, interior design magazine style, hyper-detailed, 8k --ar 4:5 --v 6.0`
 
 ---
 
-### **[4컷] CTA (행동 유도) - 구매 전환**
+### [4컷] 행동 유도 (CTA)
 * **카드 텍스트:**
-  "삶의 질 수직 상승하는 홈콕족 필수템!<br>놓치면 후회하는 최저가 구매 찬스 🛒<br><br>👉 **프로필 링크 및 더보기란에서 바로 확인하세요!**"
+  > "고민하는 사이 재고는 소진됩니다! 🔥"
+  > 지금 바로 프로필 링크에서 최저가 확인하기
 * **Midjourney 프롬프트:**
-  > A clean, flat lay or lifestyle shot of a modern smartphone showing an online shopping cart page next to a stylish movable TV stand in a bright, beautiful living room, aesthetic, inviting atmosphere, high resolution --ar 4:5 --v 6.0
+  > `A minimalist and clean flat lay of a smartphone showing a shopping cart icon with a trendy home aesthetic background, soft pastel tones, modern lifestyle vibe, high-end e-commerce banner style, 3d render, clean composition --ar 4:5 --v 6.0`
