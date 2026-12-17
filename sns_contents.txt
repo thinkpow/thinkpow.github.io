@@ -1,49 +1,58 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-### 1. 유튜브 쇼츠 / 틱톡 15초 숏폼 스크립트
-
-* **타이틀:** 캠핑장에 TV 들고 갔더니 생긴 일 (도파민 폭발 15초 컷)
-* **연출 팁:** 화면 전환은 3초마다 빠르게! 자막은 형광 컬러로 크게 띄울 것.
-
-| 시간 | 화면 구성 및 효과 | 내 나레이션 / 대사 |
-| :--- | :--- | :--- |
-| **0초~3초 (Hook)** | *(칠흑같이 어두운 캠핑장 텐트 안, 갑자기 환한 QLED 화면이 켜지며 넷플릭스 사운드 울림)* | **"캠핑 가서 스마트폰으로 영화 보지 마세요. 진짜 눈 버립니다!"** |
-| **3초~8초 (Problem)** | *(불편하게 고개 숙여 작은 스마트폰을 들고 있는 사람의 모습 실루엣)* | "텐트 안에서, 타프 아래서, 심지어 원룸 침실까지!" |
-| **8초~12초 (Solution)** | *(가성비 10만 원대 블랙 세트와 감성 폭발 31만 원대 화이트 에디션 무빙 스탠드가 스르륵 움직이는 컷)* | "10만 원대 가성비 끝판왕부터 감성 충만 QLED 화이트 에디션까지!" |
-| **12초~15초 (CTA)** | *(구매 링크를 가리키는 손가락 애니메이션 + '품절 임박' 자막)* | **"올봄 야외 감성 완벽하게 챙기는 법! 고정 댓글 링크 확인하세요!"** |
+도파민 폭발 15초 영상 제작자, **Social Media Visualizer**입니다. 
+제공해주신 블로그 포스팅(무빙 TV/삼탠바이미)의 핵심을 관통하여 첫 3초 만에 시선을 사로잡는 숏폼 스크립트와 인스타그램 카드뉴스 프레임을 설계했습니다.
 
 ---
 
-### 2. 인스타그램 카드뉴스 4컷 & 미드저니 프롬프트
+# 📺 1. 유튜브 쇼츠 / 틱톡용 15초 스크립트
 
-#### 🛒 1컷: 오프닝 (시선 강탈 훅)
-* **화면 텍스트:** 
-  > "캠핑의 밤, 감성을 180도 바꿀 단 하나의 아이템!"
-  > (봄 야외활동 필수 준비 가이드)
-* **미드저니 프롬프트 (Midjourney Prompt):**
-  > `A cozy and aesthetic night campsite under warm string lights, a modern minimalist camping lantern casting a soft glow, high-end lifestyle photography, cinematic lighting, photorealistic, 8k --ar 4:5 --v 6.0`
+* **장르/톤:** 트렌디, 공감, 시청각 자극
+* **총 분량:** 15초 (초고속 전개)
 
-#### 💡 2컷: 메인 추천 1위 (가성비 입문용)
-* **화면 텍스트:**
-  > [메인 추천 1위] 가성비 극대화 입문용 세트
-  > - 10만 원대 초반의 압도적인 가격!
-  > - 캠핑장 & 원룸 어디서나 완벽 호환
-  > - 가격: 140,000원
-* **미드저니 프롬프트:**
-  > `A sleek black 24-inch portable smart TV stand setup inside a cozy modern tent, warm ambient lighting, minimalistic interior design, highly detailed product photography, commercial style --ar 4:5 --v 6.0`
+| 시간 | 화면 구성 (Visual) | 나레이션 / 대사 (Audio) | 효과음 (SFX) |
+| :--- | :--- | :--- | :--- |
+| **00~03초** <br>(🚨 **Hook**) | 침대에 누워 폰으로 보다가 목 꺾이는 사람의 다급한 실사 숏폼 컷. 화면 전환 번쩍! | **"아직도 침대에서 목 꺾이며 폰 보냐?"** | 찌릿-! 쾅! (경고음) |
+| **03~08초** <br>(Body) | 거실, 주방, 침실을 쓱쓱 이동하며 대화면으로 넷플릭스를 보는 감성 인테리어 컷. | **"이동식 무빙 TV 하나면, 집안 전체가 힙한 영화관으로 바뀐다!"** | 휙- 촤르륵 (슬라이드 효과음) |
+| **08~15초** <br>(CTA) | 10만 원대 가성비 모델부터 43인치 대화면까지 텍스트 팝업 쾅쾅! | **"내 방을 영화관으로 만드는 법, 댓글 링크 확인해!"** | 두근두근 드럼롤 ➔ 땡! |
 
-#### ✨ 3컷: 메인 추천 2위 (프리미엄 화이트 에디션)
-* **화면 텍스트:**
-  > [메인 추천 2위] 고화질 QLED 프리미엄 세트
-  > - 트렌디한 화이트 에디션 컬러
-  > - 선명한 32인치 대화면 OTT 몰입감 
-  > - 가격: 319,000원
-* **미드저니 프롬프트:**
-  > `A luxurious white edition 32-inch smart TV on a mobile stand inside a bright, aesthetic living room with plants and natural sunlight, editorial design, clean and modern --ar 4:5 --v 6.0`
+---
 
-#### 🏃‍♂️ 4컷: 아웃트로 & 콜투액션 (CTA)
-* **화면 텍스트:**
-  > "품절되기 전에 장바구니 담으세요!"
-  > ✔ 상세 스펙 및 최저가 링크는 프로필 링크 및 본문 확인!
-* **미드저니 프롬프트:**
-  > `A flat lay arrangement of trendy outdoor camping gear and a glowing smart device on a wooden table, top-down view, bright daylight, inviting and clean aesthetic --ar 4:5 --v 6.0`
+# 📱 2. 인스타그램 카드뉴스 4컷 (텍스트 & Midjourney 프롬프트)
+
+### [1컷] 시선 강탈 Hook 컷
+* **카드 텍스트:** 
+  * (상단 타이틀) "집콕 라이프의 치트키"
+  * (메인 카피) **"침대에서, 주방에서, 거실에서! <br>내 맘대로 끌고 다니는 무빙 TV"**
+* **Midjourney 프롬프트:**
+  > `A cozy modern minimalist bedroom with a sleek movable smart TV on a rolling stand, warm ambient lighting, aesthetic interior design, hyper-realistic, photorealistic, 8k resolution, cinematic lighting --ar 4:5 --v 6.0`
+
+---
+
+### [2컷] 메인 리뷰 1 - 프리미엄 43인치형
+* **카드 텍스트:** 
+  * (상단 태그) "거실 & 안방 극장 완성형"
+  * (메인 카피) **"위드라이프 43인치 삼탠바이미"**
+  * (서브 설명) 구글 안드로이드 OS 탑재 + 에너지 1등급! 압도적인 몰입감의 대화면.
+* **Midjourney 프롬프트:**
+  > `A luxurious living room interior with a large 43-inch smart TV on a stylish white movable stand, Netflix screen glowing on display, soft warm sunlight, scandinavian style, interior photography --ar 4:5 --v 6.0`
+
+---
+
+### [3컷] 메인 리뷰 2 - 1인 가구 가성비형
+* **카드 텍스트:** 
+  * (상단 태그) "가성비 끝판왕 1인 가구 추천"
+  * (메인 카피) **"메가자이언트 24인치 미니 삼탠바이미"**
+  * (서브 설명) 10만 원대의 압도적 가성비! 원룸과 서재에 딱 맞는 컴팩트 사이즈.
+* **Midjourney 프롬프트:**
+  > `A cozy small studio apartment, a compact 24-inch smart TV on a rolling stand next to a minimalist bed, neat and clean interior, cozy mood lighting --ar 4:5 --v 6.0`
+
+---
+
+### [4컷] Call to Action (CTA) 컷
+* **카드 텍스트:** 
+  * (상단 태그) "MD 추천 추가 라인업 보유"
+  * (메인 카피) **"내 방을 힙한 스튜디오로 바꾸는 법"**
+  * (행동 유도) **"지금 바로 프로필 링크 확인하기 👆"**
+* **Midjourney 프롬프트:**
+  > `Flat lay of aesthetic lifestyle gadgets, a small modern smart TV silhouette, cozy pastel tones, trendy minimalist design, high-end shopping vibe, 3d render style --ar 4:5 --v 6.0`
