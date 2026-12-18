@@ -1,62 +1,49 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-### 🎬 1. 유튜브 쇼츠 / 틱톡 15초 숏폼 스크립트
-
-* **영상 컨셉:** 침대에 누워서, 거실 창가에서, 주방에서까지 집안 어디든 끌고 다니는 '삼탠바이미'의 매력을 15초 안에 각인시키는 도파민 폭발 훅 중심 스크립트.
-* **템포:** 빠르고 리드미컬한 컷 전환 (BGM: 트렌디하고 빠른 비트의 힙합/EDM)
+도파민 폭발 15초 숏폼 스크립트와 인스타그램 카드뉴스 기획안입니다.
 
 ---
 
-**[0초 ~ 03초] ⚡ 시선 강탈 훅 (Hook)**
-* **화면 연출:** 침대에 누워있던 주인공이 화면을 향해 팝콘을 던지며 급발진. 곧바로 바퀴 달린 TV를 침대맡으로 드래그해오는 초고속 줌인 컷.
-* **자막:** "아직도 TV 고정해놓고 쓰니? 😱"
-* **대사 (나레이션/성우):** "집에서 TV 딱 한 대만 사야 한다면, 제발 이거 사세요!"
+### 🎬 1. 유튜브 쇼츠 / 틱톡용 15초 스크립트
 
-**[03초 ~ 10초] 🔥 핵심 소구점 (Body)**
-* **화면 연출:** 거실 소파 -> 침실 -> 홈카페 창가로 TV를 부드럽게 끌고 다니며 넷플릭스를 시청하는 멀티 뷰 레이아웃 전환.
-* **자막:** 
-  - *거실에선 43인치 대화면 OTT!*
-  - *구글 OS로 앱 다운까지 완벽!*
-* **대사:** "침실에선 영화관, 주방에선 넷플릭스! 43인치 대화면에 구글 스마트 기능까지 완벽한데, 전기요금 걱정 없는 1등급이라고?"
+* **장르/분위기:** 초고속 정보 폭격, 자취생/집순이 저격, 도파민 유발
+* **BGM:** 트렌디하고 빠른 비트의 힙합/EDM 룹
 
-**[10초 ~ 15초] 💰 CTA (행동 유도)**
-* **화면 연출:** 하단에 최저가 할인 가격 배너(37만 원대)가 팡파레 효과와 함께 터지며, 손가락이 링크를 누르는 애니메이션.
-* **자막:** "고정 TV는 이제 끄읏-! 🛒 프로필 링크에서 최저가 확인!"
-* **대사:** "내 방을 나만의 영화관으로 만드는 법, 댓글 링크에서 바로 확인하세요!"
+| 시간 | 화면 연출 (Visual) | 대사 및 효과음 (Audio) |
+| :---: | :--- | :--- |
+| **00~03초**<br>(⚡**Hook**) | 침대에 누워 태블릿 보다가 답답하다는 듯 이불 뻥 차는 장면. 화면 전환 효과와 함께 "멈춰!" 사운드. | **(나레이션 - 급한 목소리)**<br>"아직도 침대에서 작은 태블릿으로 넷플릭스 보냐? 드디어 미친 거 나왔다!" |
+| **03~08초** | 거실 소파, 침실, 주방까지 바퀴 달린 TV를 끌고 다니며 편하게 보는 모습 컷합 편집. | **(나레이션 - 신나는 톤)**<br>"집안 어디든 바퀴만 굴리면 나만의 4K 영화관 완성! '삼탠바이미' 하나면 끝이야!" |
+| **08~12초** | 위드라이프 40인치와 가성비 프리토스 제품 패키지/가격텍스트 쾅 박히는 모션. | **(나레이션)**<br>"삼성 패널 꽉 찬 4K부터, 10만 원대 미친 가성비까지 골라 쓰는 맛!" |
+| **12~15초**<br>(CTA) | 스마트폰 화면을 가리키는 손가락 제스처. "프로필 링크 클릭" 그래픽. | **(나레이션)**<br>"오늘 특가 품절되기 전에, 프로필 링크 빨리 눌러!" |
 
 ---
 
-<br>
+### 🎨 2. 인스타그램 카드뉴스 4컷 (이미지 프롬프트 포함)
 
-### 📱 2. 인스타그램 카드뉴스 4컷 (이미지 프롬프트 포함)
-
-#### [1컷] 시선 집중 표지 (Hook)
+#### [1컷] 훅 (Hook) - 시선 강탈
 * **화면 텍스트:** 
-  > "침대, 거실, 주방... 어디든 끌고 간다! 📺"
-  > "2026년 가전 트렌드 1위, 삼탠바이미 총정리"
+  "침대, 거실, 주방... 
+  집 안 어디가 내 영화관이 되는 법?"
 * **Midjourney 프롬프트:**
-  > `A trendy modern Korean living room, a sleek white 43-inch mobile smart TV on a rolling stand positioned near a cozy sofa, warm soft sunlight streaming through a large window, cinematic lighting, photorealistic, interior design magazine style, 8k --ar 4:5 --v 6.0`
+  > A cozy, modern minimalist bedroom at night, a sleek white movable smart TV stand smoothly rolling from the corner, vibrant Netflix screen glowing, cinematic lighting, photorealistic, 8k, interior design photography, trendy lifestyle --ar 4:1 --v 6.0
 
-#### [2컷] 메인 소구점 1 (대화면 & OTT)
+#### [2컷] 메인 리뷰 1위 소개
 * **화면 텍스트:** 
-  > "이동식이라고 화질 포기했어? NO!"
-  > "43인치 대화면 + 구글 안드로이드 OS 탑재"
-  > "넷플릭스·유튜브를 내 방으로 그대로 쏙-"
+  "👑 위드라이프 40인치 QLED 4K 세트
+  집콕러 최종 병기, 압도적 화질 36만 원대!"
 * **Midjourney 프롬프트:**
-  > `Close-up shot of a 43-inch smart TV screen displaying a vibrant Netflix movie scene in a dimly lit cozy bedroom, cinematic glow, aesthetic interior, high resolution --ar 4:5 --v 6.0`
+  > A high-end white movable 40-inch QLED 4K TV stand placed in a bright, luxurious living room, crisp and vivid nature documentary on screen, high-tech interior, soft natural sunlight, elegant aesthetic --ar 4:1 --v 6.0
 
-#### [3컷] 메인 소구점 2 (전기세 걱정 NO & 실용성)
+#### [3컷] 메인 리뷰 2위 & 서브 추천 요약
 * **화면 텍스트:** 
-  > "하루 종일 틀어놔도 안심! ⚡"
-  > "에너지 소비효율 1등급으로 전기요금 부담 뚝-"
-  > "원룸부터 거실까지 꼭 맞는 사이즈 선택 가능"
+  "✨ 믿을 수 있는 한성컴퓨터 &
+  지갑을 지켜주는 17만 원대 초가성비까지!"
 * **Midjourney 프롬프트:**
-  > `A clean, minimalist small apartment interior with a white mobile TV stand next to a minimalist bed, soft pastel tones, bright morning light, cozy lifestyle photography --ar 4:5 --v 6.0`
+  > A clean and tidy studio apartment interior, a compact 32-inch movable smart TV next to a cozy bed, warm mood lighting, minimalist aesthetic, comfortable and practical lifestyle, high resolution --ar 4:1 --v 6.0
 
-#### [4컷] 구매 유도 CTA (Call to Action)
+#### [4컷] CTA (행동 유도)
 * **화면 텍스트:** 
-  > "10년 차 MD가 엄선한 베스트 5종 🛒"
-  > "초가성비 10만 원대부터 QLED 화질까지!"
-  > "지금 바로 프로필 링크에서 최저가 확인하세요 👇"
+  "품절되기 전에 최저가 스펙 비교는?
+  지금 바로 프로필 링크 확인 👆"
 * **Midjourney 프롬프트:**
-  > `A sleek white mobile smart TV stand set against a neutral beige wall in a modern studio apartment, shopping concept, clean and professional product photography style, 8k --ar 4:5 --v 6.0`
+  > A stylish smartphone mockup floating against a warm pastel gradient background, minimalist graphic design, shopping and tech trend concept, clean typography space --ar 4:1 --v 6.0
