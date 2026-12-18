@@ -1,55 +1,62 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-도파민 폭발 15초 숏폼 대본과 인스타그램 카드뉴스 프롬프트 패키지입니다.
+### 🎬 1. 유튜브 쇼츠 / 틱톡 15초 숏폼 스크립트
+
+* **영상 컨셉:** 침대에 누워서, 거실 창가에서, 주방에서까지 집안 어디든 끌고 다니는 '삼탠바이미'의 매력을 15초 안에 각인시키는 도파민 폭발 훅 중심 스크립트.
+* **템포:** 빠르고 리드미컬한 컷 전환 (BGM: 트렌디하고 빠른 비트의 힙합/EDM)
 
 ---
 
-# 🎬 1. 유튜브 쇼츠 / 틱톡 15초 숏폼 스크립트
+**[0초 ~ 03초] ⚡ 시선 강탈 훅 (Hook)**
+* **화면 연출:** 침대에 누워있던 주인공이 화면을 향해 팝콘을 던지며 급발진. 곧바로 바퀴 달린 TV를 침대맡으로 드래그해오는 초고속 줌인 컷.
+* **자막:** "아직도 TV 고정해놓고 쓰니? 😱"
+* **대사 (나레이션/성우):** "집에서 TV 딱 한 대만 사야 한다면, 제발 이거 사세요!"
 
-* **영상 주제:** 삼탠바이미 내돈내산 추천 (가성비 vs QLED)
-* **목표:** 첫 3초 안에 이탈률 방어 및 구매 링크 클릭 유도
+**[03초 ~ 10초] 🔥 핵심 소구점 (Body)**
+* **화면 연출:** 거실 소파 -> 침실 -> 홈카페 창가로 TV를 부드럽게 끌고 다니며 넷플릭스를 시청하는 멀티 뷰 레이아웃 전환.
+* **자막:** 
+  - *거실에선 43인치 대화면 OTT!*
+  - *구글 OS로 앱 다운까지 완벽!*
+* **대사:** "침실에선 영화관, 주방에선 넷플릭스! 43인치 대화면에 구글 스마트 기능까지 완벽한데, 전기요금 걱정 없는 1등급이라고?"
 
-| 구간 | 시간 | 화면 연출 (Visual) | 대사 / 오디오 (Audio) |
-| :--- | :--- | :--- | :--- |
-| **Hook** | 0~3초 | 침대에서 뒹굴며 스마트폰 보다가, 화면 전환 효과와 함께 이동식 TV를 침대 맡으로 슥 끌고 오는 장면 | **"아직도 침대에 누워서 스마트폰 액정 깨져라 들고 계세요?"** |
-| **Problem** | 3~7초 | 거실 TV는 멀고, 스마트폰은 답답한 답답한 상황 연출 (한숨 푹 쉬는 밈) | **"거실 가기엔 귀찮고, 넷플릭스는 큰 화면으로 보고 싶을 때 딱 이거죠!"** |
-| **Solution** | 7~12초 | 10만 원대 가성비 24인치와 화사한 32인치 QLED 화이트 에디션 제품 실제 구동 화면 교차 노출 | **"10만 원대 가성비 끝판왕부터, 인테리어 살려주는 QLED 화이트 에디션까지! 내 방이 바로 영화관이 돼요."** |
-| **CTA** | 12~15초 | 쿠팡 장바구니 화면 또는 제품 상세 페이지로 손가락이 터치되는 모션 | **"후회 없는 모델 고르는 법, 더 자세한 정보는 고정 댓글 링크를 확인하세요!"** |
+**[10초 ~ 15초] 💰 CTA (행동 유도)**
+* **화면 연출:** 하단에 최저가 할인 가격 배너(37만 원대)가 팡파레 효과와 함께 터지며, 손가락이 링크를 누르는 애니메이션.
+* **자막:** "고정 TV는 이제 끄읏-! 🛒 프로필 링크에서 최저가 확인!"
+* **대사:** "내 방을 나만의 영화관으로 만드는 법, 댓글 링크에서 바로 확인하세요!"
 
 ---
 
-# 🖼️ 2. 인스타그램 카드뉴스 4컷 세트
+<br>
 
-### [1컷] 훅킹 타이틀 (Hook)
-* **이미지 텍스트:** 
-  * "침대에서 뒹굴며 넷플릭스 보는 법"
-  * "방구석을 영화관으로 만드는 완벽한 선택"
+### 📱 2. 인스타그램 카드뉴스 4컷 (이미지 프롬프트 포함)
+
+#### [1컷] 시선 집중 표지 (Hook)
+* **화면 텍스트:** 
+  > "침대, 거실, 주방... 어디든 끌고 간다! 📺"
+  > "2026년 가전 트렌드 1위, 삼탠바이미 총정리"
 * **Midjourney 프롬프트:**
-  > A cozy modern bedroom interior at night, warm mood lighting, a stylish white mobile TV stand with a bright screen playing a cozy movie, aesthetic and minimal lifestyle, soft aesthetic lighting, photorealistic, 8k, --ar 4:5 --v 6.0
+  > `A trendy modern Korean living room, a sleek white 43-inch mobile smart TV on a rolling stand positioned near a cozy sofa, warm soft sunlight streaming through a large window, cinematic lighting, photorealistic, interior design magazine style, 8k --ar 4:5 --v 6.0`
 
----
-
-### [2컷] 문제 제기 (Problem)
-* **이미지 텍스트:** 
-  * "고정된 TV는 그만!"
-  * "내가 있는 곳이 곧 명당이 되는 법"
+#### [2컷] 메인 소구점 1 (대화면 & OTT)
+* **화면 텍스트:** 
+  > "이동식이라고 화질 포기했어? NO!"
+  > "43인치 대화면 + 구글 안드로이드 OS 탑재"
+  > "넷플릭스·유튜브를 내 방으로 그대로 쏙-"
 * **Midjourney 프롬프트:**
-  > A frustrated person lying on a bed looking at a small smartphone screen in a dark room, cinematic lighting, cozy apartment interior background, photorealistic, high detail, --ar 4:5 --v 6.0
+  > `Close-up shot of a 43-inch smart TV screen displaying a vibrant Netflix movie scene in a dimly lit cozy bedroom, cinematic glow, aesthetic interior, high resolution --ar 4:5 --v 6.0`
 
----
-
-### [3컷] 솔루션 & 제품 소개 (Solution)
-* **이미지 텍스트:** 
-  * "가성비 입문자용 24인치" VS "화사한 QLED 32인치"
-  * "내 방 크기에 딱 맞는 맞춤 선택"
+#### [3컷] 메인 소구점 2 (전기세 걱정 NO & 실용성)
+* **화면 텍스트:** 
+  > "하루 종일 틀어놔도 안심! ⚡"
+  > "에너지 소비효율 1등급으로 전기요금 부담 뚝-"
+  > "원룸부터 거실까지 꼭 맞는 사이즈 선택 가능"
 * **Midjourney 프롬프트:**
-  > Two sleek mobile TV stands side by side in a bright minimalist living room, one compact 24-inch black model and one premium 32-inch white QLED model, clean Scandinavian interior design, professional product photography, 8k --ar 4:5 --v 6.0
+  > `A clean, minimalist small apartment interior with a white mobile TV stand next to a minimalist bed, soft pastel tones, bright morning light, cozy lifestyle photography --ar 4:5 --v 6.0`
 
----
-
-### [4컷] 행동 유도 (Call to Action)
-* **이미지 텍스트:** 
-  * "어떤 걸 사야 할지 고민이라면?"
-  * "프로필 링크에서 후회 없는 추천템 확인하기!"
+#### [4컷] 구매 유도 CTA (Call to Action)
+* **화면 텍스트:** 
+  > "10년 차 MD가 엄선한 베스트 5종 🛒"
+  > "초가성비 10만 원대부터 QLED 화질까지!"
+  > "지금 바로 프로필 링크에서 최저가 확인하세요 👇"
 * **Midjourney 프롬프트:**
-  > A minimalist aesthetic interior background with a glowing smartphone mockup showing a shopping cart icon, clean typography space, warm pastel tones, modern and trendy design --ar 4:5 --v 6.0
+  > `A sleek white mobile smart TV stand set against a neutral beige wall in a modern studio apartment, shopping concept, clean and professional product photography style, 8k --ar 4:5 --v 6.0`
