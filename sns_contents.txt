@@ -1,61 +1,43 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-도파민 폭발 15초 영상 제작자, **Social Media Visualizer**입니다. 
-제공해주신 '삼탠바이미 이동식 스마트 TV' 블로그 포스팅을 바탕으로, 단 3초 만에 스크롤을 멈추게 만들 숏폼 스크립트와 시선을 사로잡는 인스타그램 카드뉴스 프레임을 설계했습니다.
+도파민 폭발 15초 숏폼 스크립트와 인스타그램 카드뉴스 프롬프트 기획안입니다.
 
 ---
 
-# 🎬 1. 유튜브 쇼츠 / 틱톡 15초 스크립트 (도파민 폭발형)
+### 🎬 1. 유튜브 쇼츠/틱톡용 15초 스크립트 (도파민 훅 ⚡)
 
-* **타겟:** 자취생, 신혼부부, 침대와 분리되기 싫어하는 모든 이들
-* **연출 톤:** 속도감 있는 컷 전환 + 자막 강조 + 위트 있는 팩트 폭행
+* **영상 컨셉:** 거실에만 박혀있는 고물 TV를 버리고, 침대·주방·캠핑장까지 마음대로 끌고 다니는 '삼탠바이미'의 짜릿한 이동성을 보여주는 초고속 템포 영상.
+* **타겟:** "귀차니즘 만렙", "침대 밖은 위험해"를 외치는 자취러 & 신혼부부
 
-| 시간 | 화면 연출 (Visual) | 성우/출연자 대사 (Voice) & 자막 |
-| :--- | :--- | :--- |
-| **00~03초** <br>(💥훅) | 침대에 누워 스마트폰 보다가 답답해하며 한숨 쉬는 모습. 갑자기 화면 전환(SWIPE) | **"아직도 고정된 TV 보러 거실 가니? 🛑"** <br>(자막 쾅! 화면 줌인) |
-| **03~08초** | 안방, 주방, 거실을 바퀴 달린 TV와 함께 자유롭게 이동하는 쾌감 넘치는 몽타주 | **"이동식 스마트 TV 하나면, 침실이 바로 넷플릭스 영화관이야!"** |
-| **08~13초** | 40인치 vs 43인치 화면 비교 컷 및 안드로이드 구글 TV UI 화면 띄우기 | **"구글 TV 탑재로 넷플릭스 쌉가능! 40인치랑 43인치 가격 차이 단 1만 원?!"** |
-| **13~15초** <br>(🔥CTA) | 최저가 화면 및 프로필 하단 링크 핑거 스냅(Finger Snap) 동작 | **"삶의 질 수직 상승하는 삼탠바이미 최저가, 댓글 링크 확인해! 👇"** |
+| 구간 | 시간 | 화면 연출 (Visual) | 대사 및 효과음 (Audio / Voice) |
+| :---: | :---: | :--- | :--- |
+| **Hook** | 0~3초 | **[화면 줌인]** 거실 벽에 박힌 답답한 TV 화면에 큼지막한 빨간색 'X' 마크 쾅! <br>→ 곧바로 침대 옆으로 부드럽게 미끄러져 들어오는 화이트 삼탠바이미 컷. | **(효과음: 땡! 삐-익 ⚡)**<br>"TV 아직도 거실 벽에 박아두니? 인생 손해 보는 중이야!" |
+| **Body** | 3~10초 | **[속도감 있는 화면 전환 (Fast Cut)]**<br>1초: 주방에서 레시피 보면서 요리하는 컷<br>2초: 침대에 누워서 넷플릭스 뒹굴며 보는 컷<br>3초: 테라스나 캠핑장에서 감성 터지는 QLED 화면 컷 | "요리할 땐 주방으로! 침대 누워선 안방으로! <br>QLED 화질이라 시력까지 구원받는다고!" |
+| **Call to Action (CTA)** | 10~15초 | **[자막 강조 & 가격 팝업]** '3만 원대 월납 아님! 20만 원대 풀세트!' 자막 팡팡.<br>프로필 링크 터치하는 손가락 제스처 애니메이션. | "이동식 무빙 스탠드 포함해서 20만 원대 실화냐? <br>품절 되기 전에 댓글 링크 당장 확인해!" |
 
 ---
 
-# 📸 2. 인스타그램 카드뉴스 4컷 & 미드저니 프롬프트
+### 🎨 2. 인스타그램 카드뉴스 4컷 기획 & 미드저니 프롬프트
 
-### [컷 1] 시선 강탈 훅 (Hook)
-* **이미지 컨셉:** 침대 머리맡에 세워진 세련된 이동식 TV, 은은한 무드등, 넷플릭스가 켜져 있는 아늑한 원룸 인테리어.
-* **카드 텍스트:** 
-  > "벽에 못 박지 마세요! 🔨❌"
-  > 침대에서 거실까지, 내 맘대로 끌고 다니는 안방극장 완성 📺✨
+> **💡 미드저니 공통 스타일 적용 사항:**
+> `--ar 4:5 --v 6.0 --style raw` (인스타그램 최적화 세로 비율 및 실사 감성 극대화)
+
+#### **[1컷] 시선 강탈 훅 (Hook)**
+* **이미지 텍스트:** "거실 TV는 이제 그만! 집안 어디든 나만의 영화관 🎬"
 * **Midjourney Prompt:**
-  > `A cozy modern studio apartment bedroom, a sleek portable smart TV on a rolling stand next to the bed, playing a vibrant movie scene, warm ambient lighting, aesthetic interior design, photorealistic, 8k, hyper-detailed, cinematic lighting --ar 4:5`
+  > `A cozy modern minimalist living room in a bright apartment, a sleek white portable smart TV on a rolling wheel stand placed next to a soft comfortable bed, warm sunlight streaming through the window, cinematic lighting, photorealistic, interior design magazine style --ar 4:5 --v 6.0 --style raw`
 
----
-
-### [컷 2] 핵심 소구점 (가성비 & 40/43인치 비교)
-* **이미지 컨셉:** 깔끔한 거실 공간에서 두 대의 모던한 스마트 TV 스탠드가 나란히 배치된 미니멀한 뷰.
-* **카드 텍스트:**
-  > "단 1만 원 차이? 💸"
-  > 40인치 스탠다드 vs 43인치 대화면!
-  > 취향 따라 고르는 역대급 가성비 픽 🔥
+#### **[2컷] 메인 소구점 (화질 + 감성 디자인)**
+* **이미지 텍스트:** "FHD QLED 고화질로 넷플릭스 몰입감 200% 상승!"
 * **Midjourney Prompt:**
-  > `Two modern minimalist portable smart TVs on wheels displayed in a bright, clean living room, sunlight streaming through a window, interior design magazine style, high resolution, crisp details --ar 4:5`
+  > `Close-up shot of a 32-inch white smart TV screen showing a stunning vibrant nature landscape in 4K resolution, clean aesthetic white metal stand, modern bedroom interior background softly blurred, high-end consumer electronics photography --ar 4:5 --v 6.0 --style raw`
 
----
-
-### [컷 3] 기능적 장점 (구글 안드로이드 & 에너지 효율)
-* **이미지 컨셉:** 화면에 넷플릭스/유튜브 아이콘이 띄워져 있고, 주방에서 요리하며 편하게 시청하는 모습.
-* **카드 텍스트:**
-  > "넷플릭스·유튜브 별도 기기 연결 NO!"
-  > 구글 안드로이드 탑재 & 1등급 전기요금 절약까지 완벽-V
+#### **[3컷] 공간 활용성 (어디든 끌고 가는 무빙 스테이션)**
+* **이미지 텍스트:** "요리할 땐 주방으로, 잠들기 전엔 침실로 슥- 🛒"
 * **Midjourney Prompt:**
-  > `A person cooking in a stylish bright kitchen, looking at a portable smart TV nearby displaying a popular streaming app UI, warm domestic vibe, highly detailed, photorealistic --ar 4:5`
+  > `A stylish young woman smiling while rolling a white portable smart TV stand from a bright modern kitchen towards a cozy hallway, lifestyle photography, natural warm tones, highly detailed --ar 4:5 --v 6.0 --style raw`
 
----
-
-### [컷 4] 행동 유도 (CTA - 프로필 링크 유도)
-* **이미지 컨셉:** 감성적인 홈카페 분위기의 거실, 쇼파 옆에 놓인 삼탠바이미 화면에 '특가 할인' 텍스트 자막 합성용 여백.
-* **카드 텍스트:**
-  > "자취생·신혼부부 삶의 질 200% 올리는 법!"
-  > 📌 **지금 바로 프로필 링크에서 최저가 확인하기!**
+#### **[4컷] CTA (구매 유도)**
+* **이미지 텍스트:** "가성비 & 고화질 삼탠바이미 BEST 5 <br>프로필 링크에서 최저가 확인하기 👉"
 * **Midjourney Prompt:**
-  > `A cozy and aesthetic living room interior with a sofa, a stylish mobile TV stand, soft pastel color palette, warm and inviting atmosphere, commercial photography style, 8k --ar 4:5`
+  > `Flat lay photography of minimalist tech gadgets, a modern smartphone showing a shopping cart icon, soft pastel background, clean aesthetic, high-end e-commerce banner style, professional studio lighting --ar 4:5 --v 6.0 --style raw`
