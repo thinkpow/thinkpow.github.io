@@ -1,43 +1,55 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-도파민 폭발 15초 숏폼 스크립트와 인스타그램 카드뉴스 프롬프트 기획안입니다.
+제공해주신 블로그 포스트(캠핑용 랜턴 및 삼탠바이미 내용)를 바탕으로, 도파민 폭발 15초 숏폼 스크립트와 인스타그램 카드뉴스 이미지 프롬프트를 기획했습니다.
 
 ---
 
-### 🎬 1. 유튜브 쇼츠/틱톡용 15초 스크립트 (도파민 훅 ⚡)
+# 🎬 1. 유튜브 쇼츠 / 틱톡용 15초 숏폼 스크립트
 
-* **영상 컨셉:** 거실에만 박혀있는 고물 TV를 버리고, 침대·주방·캠핑장까지 마음대로 끌고 다니는 '삼탠바이미'의 짜릿한 이동성을 보여주는 초고속 템포 영상.
-* **타겟:** "귀차니즘 만렙", "침대 밖은 위험해"를 외치는 자취러 & 신혼부부
+* **영상 주제:** 방구석을 5성급 호텔로 바꾸는 삼탠바이미
+* **타겟:** 자취생, 인테리어에 진심인 2030세대
+* **목표:** 첫 3초 이내에 시선을 사로잡고 구매 링크 클릭 유도
 
-| 구간 | 시간 | 화면 연출 (Visual) | 대사 및 효과음 (Audio / Voice) |
-| :---: | :---: | :--- | :--- |
-| **Hook** | 0~3초 | **[화면 줌인]** 거실 벽에 박힌 답답한 TV 화면에 큼지막한 빨간색 'X' 마크 쾅! <br>→ 곧바로 침대 옆으로 부드럽게 미끄러져 들어오는 화이트 삼탠바이미 컷. | **(효과음: 땡! 삐-익 ⚡)**<br>"TV 아직도 거실 벽에 박아두니? 인생 손해 보는 중이야!" |
-| **Body** | 3~10초 | **[속도감 있는 화면 전환 (Fast Cut)]**<br>1초: 주방에서 레시피 보면서 요리하는 컷<br>2초: 침대에 누워서 넷플릭스 뒹굴며 보는 컷<br>3초: 테라스나 캠핑장에서 감성 터지는 QLED 화면 컷 | "요리할 땐 주방으로! 침대 누워선 안방으로! <br>QLED 화질이라 시력까지 구원받는다고!" |
-| **Call to Action (CTA)** | 10~15초 | **[자막 강조 & 가격 팝업]** '3만 원대 월납 아님! 20만 원대 풀세트!' 자막 팡팡.<br>프로필 링크 터치하는 손가락 제스처 애니메이션. | "이동식 무빙 스탠드 포함해서 20만 원대 실화냐? <br>품절 되기 전에 댓글 링크 당장 확인해!" |
+| 시간 | 화면 비주얼 (Visual) | 오디오 / 대사 (Audio & Voice) |
+| :--- | :--- | :--- |
+| **00:00~00:03 (Hook)** | 어두운 방안, 침대에 누워 영화를 보는 시선. 갑자기 화면이 번쩍이며 충격적인 자막 등장. | **"잠깐! 아직도 거실 벽에 고정된 TV 보심? 인생 낭비 중이신데요?"** |
+| **00:03~00:09 (Body)** | 침실, 주방, 거실을 자유롭게 이동하는 삼탠바이미의 세련된 모습 (화이트 & 블랙 세트 컷 전환) | **"침대에서 보다가, 요리할 땐 주방으로 슥— 끌고 오는 '삼탠바이미' 하나면 방구석이 바로 5성급 영화관!"** |
+| **00:09~00:15 (CTA)** | 가격 대비 압도적인 퀄리티 강조 및 프로필 링크(고정 댓글) 유도 | **"10만 원대 가성비부터 QLED 끝판왕까지! 품절되기 전에 댓글 링크 확인!"** |
 
 ---
 
-### 🎨 2. 인스타그램 카드뉴스 4컷 기획 & 미드저니 프롬프트
+# 🖼️ 2. 인스타그램 카드뉴스 4컷 기획 및 미드저니 프롬프트
 
-> **💡 미드저니 공통 스타일 적용 사항:**
-> `--ar 4:5 --v 6.0 --style raw` (인스타그램 최적화 세로 비율 및 실사 감성 극대화)
+> **💡 Midjourney 스타일 공통 가이드:** `--ar 4:5 --v 6.0 --style raw`
 
-#### **[1컷] 시선 강탈 훅 (Hook)**
-* **이미지 텍스트:** "거실 TV는 이제 그만! 집안 어디든 나만의 영화관 🎬"
-* **Midjourney Prompt:**
-  > `A cozy modern minimalist living room in a bright apartment, a sleek white portable smart TV on a rolling wheel stand placed next to a soft comfortable bed, warm sunlight streaming through the window, cinematic lighting, photorealistic, interior design magazine style --ar 4:5 --v 6.0 --style raw`
+### [1컷] 시선 강탈 훅 (Hook)
+* **카드 텍스트:** "아직도 TV를 거실에만 두시나요?" (침대에 누워 안타까워하는 이모지)
+* **이미지 컨셉:** 답답한 거실 벽걸이 TV와 대비되는, 침실에서 여유롭게 OTT를 즐기는 아늑한 방의 전경.
+* **Midjourney 프롬프트:**
+  > `A cozy modern bedroom at night, a person lying in a soft white bed watching a sleek movable TV screen displaying a cinematic movie, warm ambient lighting, aesthetic interior design, hyper-realistic, 8k --ar 4:5 --v 6.0 --style raw`
 
-#### **[2컷] 메인 소구점 (화질 + 감성 디자인)**
-* **이미지 텍스트:** "FHD QLED 고화질로 넷플릭스 몰입감 200% 상승!"
-* **Midjourney Prompt:**
-  > `Close-up shot of a 32-inch white smart TV screen showing a stunning vibrant nature landscape in 4K resolution, clean aesthetic white metal stand, modern bedroom interior background softly blurred, high-end consumer electronics photography --ar 4:5 --v 6.0 --style raw`
+---
 
-#### **[3컷] 공간 활용성 (어디든 끌고 가는 무빙 스테이션)**
-* **이미지 텍스트:** "요리할 땐 주방으로, 잠들기 전엔 침실로 슥- 🛒"
-* **Midjourney Prompt:**
-  > `A stylish young woman smiling while rolling a white portable smart TV stand from a bright modern kitchen towards a cozy hallway, lifestyle photography, natural warm tones, highly detailed --ar 4:5 --v 6.0 --style raw`
+### [2컷] 문제 제기 & 솔루션 제시
+* **카드 텍스트:** "내 방, 거실, 주방까지 맘대로 끌고 다니는 '삼탠바이미'"
+* **이미지 컨셉:** 화이트 에디션 32인치 스마트 TV가 깔끔한 무빙 스탠드와 결합되어 미니멀한 방을 이동하는 모습.
+* **Midjourney 프롬프트:**
+  > `A sleek white 32-inch smart TV on a minimalist movable white wheel stand, placed in a bright Scandinavian style minimalist living room, clean background, modern interior design, photorealistic, architectural photography --ar 4:5 --v 6.0 --style raw`
 
-#### **[4컷] CTA (구매 유도)**
-* **이미지 텍스트:** "가성비 & 고화질 삼탠바이미 BEST 5 <br>프로필 링크에서 최저가 확인하기 👉"
-* **Midjourney Prompt:**
-  > `Flat lay photography of minimalist tech gadgets, a modern smartphone showing a shopping cart icon, soft pastel background, clean aesthetic, high-end e-commerce banner style, professional studio lighting --ar 4:5 --v 6.0 --style raw`
+---
+
+### [3컷] 베스트 상품 비교 (스펙 vs 가성비)
+* **카드 텍스트:** 
+  * 🔥 **메인 1위:** QLED 화질 끝판왕 화이트 (31만 원대)
+  * 💸 **메인 2위:** 원룸 맞춤 초가성비 블랙 (14만 원대)
+* **이미지 컨셉:** 고급스러운 화이트 컬러와 시크한 블랙 컬러의 삼탠바이미 세트가 나란히 배치된 세련된 쇼룸 느낌.
+* **Midjourney 프롬프트:**
+  > `Two modern portable TVs on stands side by side, one in sleek matte black and one in clean minimalist white, displayed in a modern lifestyle studio showroom, soft studio lighting, high-end product photography --ar 4:5 --v 6.0 --style raw`
+
+---
+
+### [4컷] 행동 유도 (CTA)
+* **카드 텍스트:** "고민은 배송만 늦출 뿐! 👉 프로필 링크에서 최저가 확인하기"
+* **이미지 컨셉:** 감성적인 조명이 빛나는 방 안에서 스마트폰 화면을 통해 상품을 구경하는 듯한 따뜻하고 설레는 분위기.
+* **Midjourney 프롬프트:**
+  > `A cozy aesthetic room corner with warm fairy lights, a smartphone showing a shopping page on a wooden desk, lifestyle and shopping concept, soft focus, cinematic lighting, highly detailed --ar 4:5 --v 6.0 --style raw`
