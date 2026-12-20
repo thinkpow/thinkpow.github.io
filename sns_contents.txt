@@ -1,58 +1,46 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-도파민 폭발 15초 숏폼 스크립트와 인스타그램 카드뉴스 프레젠테이션 세트를 공개합니다! 첫 3초 안에 스크롤을 멈추게 만들 강력한 훅을 장착했습니다.
+### 1. 유튜브 쇼츠 / 틱톡용 15초 숏폼 스크립트
 
----
+* **총 분량:** 15초
+* **타겟:** 자취생, 홈시네마족, 넷플릭스 중독자
 
-### 🎬 1. 유튜브 쇼츠 / 틱톡 15초 숏폼 스크립트
-
-* **타겟:** 방구석 힐링과 넷플릭스 몰아보기를 사랑하는 1인가구 및 자취생
-* **목표:** 캠핑용 랜턴 사려다 우연히 발견한 '삼탠바이미'로 시선을 빼앗고 최저가 구매 유도
-
-| 구간 | 화면 연출 (Visual) | 대사 / 오디오 (Audio) |
+| 시간 | 화면 구성 및 자막 (Visual & Text) | 나레이션 / 대사 (Audio) |
 | :--- | :--- | :--- |
-| **0~3초 (Hook)** | 침대에 누워 스마트폰을 보다가 한숨 쉬는 자취방 모습. 갑자기 화면이 번쩍이며 거실로 이동하는 화려한 전환 효과! | **"캠핑용 랜턴 사려고요? 야, 나가기 귀찮잖아! 방 안을 영화관으로 만들어줄 특급 템 가져왔다!"** |
-| **3~10초 (Body)** | 40인치·43인치 무빙 TV를 거실 창가나 침대 옆으로 가볍게 끌고 오는 쾌감 넘치는 모션. 넷플릭스 로고 팡팡! | **"이동식 스마트 TV, 일명 삼탠바이미! 침대에 누워서 리모컨 하나로 넷플릭스 뚝딱! 거실, 서재 어디든 바퀴 달려서 슥- 끌고 가기만 하면 끝이야!"** |
-| **10~15초 (CTA)** | 1만 원 차이로 43인치 업그레이드되는 화면 자막 강조 + 고정 댓글 링크 가리키는 손가락 제스처 | **"40인치랑 43인치 가격 차이 단 1만 원?! 전기세까지 아껴주는 1등급 핫딜! 고정 댓글 링크 누르고 방구석 영화관 당장 개장해!"** |
+| **00:00~00:03 (Hook)** | 침대에 누워 스마트폰 보던 사람이 갑자기 경악하며 일어나는 쾅! 효과음<br>**[자막: "침대에서 넷플릭스 보다 목 부러질 뻔한 사람? 👀"]** | "잠깐! 침대에서 폰 보다 목 부러질 뻔한 사람, 당장 이거 봐!" |
+| **00:03~00:09 (Problem/Solution)** | 거실에서 주방으로, 방 안으로 자유롭게 밀고 다니는 '삼탠바이미' 무빙 샷<br>**[자막: "집안 어디든 1초 만에 영화관 뚝딱! 🎬"]** | "거실, 침실, 주방까지 1초 만에 끌고 다니는 이동식 스마트 TV 세트야!" |
+| **00:09~00:15 (CTA)** | 위드라이프 43인치 화면에 넷플릭스 화면이 선명하게 켜지는 모습<br>**[자막: "가성비 대박! 프로필 링크에서 초특가 확인! 🔥"]** | "43인치 대화면에 구글 OS까지 탑재했는데 가격 미쳤어! 프로필 링크로 고고!" |
 
 ---
 
-### 🎨 2. 인스타그램 카드뉴스 4컷 & 미드저니 프롬프트
+### 2. 인스타그램 카드뉴스 4컷 (이미지 프롬프트 포함)
 
-#### [1컷] 시선 강탈 인트로 
-* **이미지 컨셉:** 어두운 밤, 아늑하고 감성적인 자취방 침대에 누워 거대한 스크린으로 영화를 보는 세련된 무드.
-* **Midjourney Prompt:** 
-  > A cozy and aesthetic modern bedroom at night, a person lying comfortably in bed watching a large bright movable smart TV screen playing a cinematic movie, warm ambient lighting, minimalist interior design, cozy atmosphere, photorealistic, 8k, cinematic lighting --ar 4:5 --v 6.0
-* **카드 텍스트:** 
-  > **캠핑용 랜턴 대신 '이거' 사세요!**
-  > 방구석을 5성급 영화관으로 만드는 15초 컷 꿀템
+#### [1컷] 훅 (Hook)
+* **화면 텍스트:** 
+  * "침대에서 뒹굴며 넷플릭스 보는 게 낙이라고? 🍿"
+  * "근데 아직도 고정된 TV 보니?"
+* **Midjourney 영문 프롬프트:**
+  > A cozy modern bedroom at night, warm mood lighting, a person relaxing comfortably in bed watching a large movable smart TV on a rolling stand, highly detailed, photorealistic, cinematic lighting, 8k, aspect ratio 4:5 --v 6.0
 
-#### [2컷] 메인 추천 1 (40인치 삼탠바이미)
-* **이미지 컨셉:** 깔끔한 화이트톤 거실에 놓인 40인치 무빙 TV 스탠드 세트, 미니멀 라이프스타일.
-* **Midjourney Prompt:** 
-  > A sleek 40-inch portable smart TV on a rolling white stand placed in a bright, modern minimalist living room, daylight streaming through a window, clean interior, high-end tech gadget style, photorealistic --ar 4:5 --v 6.0
-* **카드 텍스트:**
-  > **위드라이프 스마트 40인치 무빙라이프세트**
-  > * **가격:** 367,000원
-  > * 안드로이드 OS 탑재 + 에너지 1등급
-  > * 복잡한 조립 없이 배송받고 바로 사용!
+#### [2컷] 문제 제기 & 솔루션 제시
+* **화면 텍스트:** 
+  * "누워서도, 요리하면서도, 주말엔 거실로!"
+  * "집안 어디든 끌고 다니는 **'삼탠바이미'**의 시대"
+* **Midjourney 영문 프롬프트:**
+  > A sleek movable TV stand with a large screen smoothly rolling across a bright minimalist apartment floor, daytime, lifestyle photography, elegant interior design, high resolution, 8k, aspect ratio 4:5 --v 6.0
 
-#### [3컷] 메인 추천 2 (단 1만 원 추가로 43인치!)
-* **이미지 컨셉:** 더 커진 대화면 디스플레이와 함께 세련된 인테리어를 자랑하는 스마트 TV 세트.
-* **Midjourney Prompt:** 
-  > A larger 43-inch movable smart TV displaying vibrant colors in a stylish contemporary apartment, warm interior wood tones, cozy and luxurious vibe, highly detailed --ar 4:5 --v 6.0
-* **카드 텍스트:**
-  > **위드라이프 구글 43인치 삼탠바이미 세트**
-  > * **가격:** 377,000원
-  > * 단 **1만 원 추가**로 43인치 압도적 대화면!
-  > * 신혼부부 & 1인가구 원픽 혼수템
+#### [3컷] 메인 베스트셀러 상품 비교 (핵심 소구점)
+* **화면 텍스트:** 
+  * 🔥 **MD 추천 베스트 2!**
+  * 1️⃣ **위드라이프 43인치:** 압도적 몰입감 + 구글 OS (37만 원대)
+  * 2️⃣ **위드라이프 40인치:** 원룸/침실 최적화 사이즈 (36만 원대)
+  * *(초가성비 10만 원대부터 QLED 모델까지 다양!)*
+* **Midjourney 영문 프롬프트:**
+  > Minimalist product showcase of two modern smart TVs on stylish moving stands, clean white background, soft studio lighting, commercial e-commerce photography, ultra-detailed, 8k, aspect ratio 4:5 --v 6.0
 
-#### [4컷] 아웃트로 및 CTA (구매 유도)
-* **이미지 컨셉:** 엄지척 이모지와 함께 구매 링크 유도를 직관적으로 보여주는 감각적인 쇼핑 배너 디자인.
-* **Midjourney Prompt:** 
-  > A modern and minimalist shopping banner design background, soft pastel gradients, futuristic tech and lifestyle vibe, clean typography space --ar 4:5 --v 6.0
-* **카드 텍스트:**
-  > **오늘부터 내 방이 바로 영화관!**
-  > 
-  > 👉 **프로필 링크 / 더보기란에서 '최저가 핫딜' 바로 확인하기!**
-  > *(선착순 할인 마감 주의!)*
+#### [4컷] 행동 유도 (CTA)
+* **화면 텍스트:** 
+  * "내 방을 5성급 영화관으로 만드는 가장 완벽한 방법 ✨"
+  * "최저가 구매 링크 및 상세 비교는 **프로필 링크** 또는 **고정 댓글** 확인!"
+* **Midjourney 영문 프롬프트:**
+  > A stylish living room with a glowing smart TV displaying a movie scene at dusk, cozy aesthetic, inviting atmosphere, professional interior photography, 8k, aspect ratio 4:5 --v 6.0
