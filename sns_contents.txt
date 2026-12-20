@@ -1,52 +1,58 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-도파민 폭발 15초 숏폼 스크립트와 인스타그램 카드뉴스 기획안입니다.
+도파민 폭발 15초 숏폼 스크립트와 인스타그램 카드뉴스 프레젠테이션 세트를 공개합니다! 첫 3초 안에 스크롤을 멈추게 만들 강력한 훅을 장착했습니다.
 
 ---
 
-# 🎬 1. 유튜브 쇼츠 / 틱톡 15초 스크립트 (도파민 폭발 훅 장착)
+### 🎬 1. 유튜브 쇼츠 / 틱톡 15초 숏폼 스크립트
 
-* **영상 길이:** 15초
-* **타겟:** 감성 캠핑과 방구석 인테리어를 동시에 잡고 싶은 Z세대 및 1인가구
-* **BGM:** 트렌디하고 비트감 있는 틱톡 바이럴 힙합/Lo-fi 비트
+* **타겟:** 방구석 힐링과 넷플릭스 몰아보기를 사랑하는 1인가구 및 자취생
+* **목표:** 캠핑용 랜턴 사려다 우연히 발견한 '삼탠바이미'로 시선을 빼앗고 최저가 구매 유도
 
-| 구간 | 시간 | 화면 연출 (Visual) | 대사 / 내레이션 (Audio) |
-| :---: | :---: | :--- | :--- |
-| **Hook (훅)** | **0초~3초** | 어두운 방 안, 감성적인 랜턴 불빛이 켜지며 얼굴을 비추다 갑자기 화면이 번쩍이며 '억 소리 나는 캠핑 장비'들이 잔뜩 쌓인 난장판 방으로 전환 | **"캠핑 갈 때마다 짐 싸다 현타 오는 사람? 🛑 잠깐!"** |
-| **Problem** | **3초~7초** | 무겁고 복잡한 캠핑 랜턴과 거추장스러운 짐들을 X표시와 함께 빠르게 스와이프해서 날려버림 | **"무겁고 복잡한 랜턴은 그만! 감성과 실용성 둘 다 챙기는 법 알려줌."** |
-| **Solution** | **7초~12초** | 10만 원대 가성비 '삼탠바이미 24인치'와 캠핑장 테이블 위에 놓인 무드 있는 미니멀 랜턴의 완벽한 조화 컷 | **"캠핑장선 무드등! 방구석에선 영화관 치트키! 이거 하나면 끝임."** |
-| **CTA (유도)** | **12초~15초** | 화면에 '초특가 링크 고정댓글' 자막 팝업 + 반짝이는 텍스트 효과와 함께 손가락으로 링크 가리키는 모션 | **"올인원 끝판왕, 프로필 링크에서 당장 확인해!"** |
+| 구간 | 화면 연출 (Visual) | 대사 / 오디오 (Audio) |
+| :--- | :--- | :--- |
+| **0~3초 (Hook)** | 침대에 누워 스마트폰을 보다가 한숨 쉬는 자취방 모습. 갑자기 화면이 번쩍이며 거실로 이동하는 화려한 전환 효과! | **"캠핑용 랜턴 사려고요? 야, 나가기 귀찮잖아! 방 안을 영화관으로 만들어줄 특급 템 가져왔다!"** |
+| **3~10초 (Body)** | 40인치·43인치 무빙 TV를 거실 창가나 침대 옆으로 가볍게 끌고 오는 쾌감 넘치는 모션. 넷플릭스 로고 팡팡! | **"이동식 스마트 TV, 일명 삼탠바이미! 침대에 누워서 리모컨 하나로 넷플릭스 뚝딱! 거실, 서재 어디든 바퀴 달려서 슥- 끌고 가기만 하면 끝이야!"** |
+| **10~15초 (CTA)** | 1만 원 차이로 43인치 업그레이드되는 화면 자막 강조 + 고정 댓글 링크 가리키는 손가락 제스처 | **"40인치랑 43인치 가격 차이 단 1만 원?! 전기세까지 아껴주는 1등급 핫딜! 고정 댓글 링크 누르고 방구석 영화관 당장 개장해!"** |
 
 ---
 
-# 📸 2. 인스타그램 카드뉴스 4컷 기획 & 미드저니 프롬프트
+### 🎨 2. 인스타그램 카드뉴스 4컷 & 미드저니 프롬프트
 
-### [제 1컷] 시선 강탈 도입 (Hook)
+#### [1컷] 시선 강탈 인트로 
+* **이미지 컨셉:** 어두운 밤, 아늑하고 감성적인 자취방 침대에 누워 거대한 스크린으로 영화를 보는 세련된 무드.
+* **Midjourney Prompt:** 
+  > A cozy and aesthetic modern bedroom at night, a person lying comfortably in bed watching a large bright movable smart TV screen playing a cinematic movie, warm ambient lighting, minimalist interior design, cozy atmosphere, photorealistic, 8k, cinematic lighting --ar 4:5 --v 6.0
 * **카드 텍스트:** 
-  > "캠핑의 밤, 감성과 실용성을 한 번에 잡는 법?"
-  > (지루한 짐 싸기는 이제 그만!)
-* **Midjourney 프롬프트:**
-  > `A cozy and warm aesthetic camping night scene, a glowing vintage style camping lantern on a wooden table, starry night sky, soft warm bokeh light, minimalist style, hyper-realistic, photorealistic, 8k, --ar 4:5 --v 6.0`
+  > **캠핑용 랜턴 대신 '이거' 사세요!**
+  > 방구석을 5성급 영화관으로 만드는 15초 컷 꿀템
 
-### [제 2컷] 문제 제기 & 타겟 공감
-* **카드 텍스트:** 
-  > "매번 무겁고 짐 되는 장비들... 
-  > 이제는 스마트하게 바꿀 때!"
-* **Midjourney 프롬프트:**
-  > `A messy modern apartment room contrasted with a clean aesthetic camping gear setup, soft ambient lighting, cinematic moody atmosphere, highly detailed, commercial product photography --ar 4:5 --v 6.0`
+#### [2컷] 메인 추천 1 (40인치 삼탠바이미)
+* **이미지 컨셉:** 깔끔한 화이트톤 거실에 놓인 40인치 무빙 TV 스탠드 세트, 미니멀 라이프스타일.
+* **Midjourney Prompt:** 
+  > A sleek 40-inch portable smart TV on a rolling white stand placed in a bright, modern minimalist living room, daylight streaming through a window, clean interior, high-end tech gadget style, photorealistic --ar 4:5 --v 6.0
+* **카드 텍스트:**
+  > **위드라이프 스마트 40인치 무빙라이프세트**
+  > * **가격:** 367,000원
+  > * 안드로이드 OS 탑재 + 에너지 1등급
+  > * 복잡한 조립 없이 배송받고 바로 사용!
 
-### [제 3컷] 솔루션 제시 (핵심 상품 소개)
-* **카드 텍스트:** 
-  > "원룸·방구석 영화관 치트키!
-  > 메가자이언트 삼탠바이미 & 감성 랜턴 세트"
-  > (10만 원대 압도적 가성비!)
-* **Midjourney 프롬프트:**
-  > `A sleek portable TV stand setup (Samtangi style) placed in a cozy bedroom next to a warm glowing camping lantern, modern interior design, aesthetic mood, soft pastel tones, 8k resolution --ar 4:5 --v 6.0`
+#### [3컷] 메인 추천 2 (단 1만 원 추가로 43인치!)
+* **이미지 컨셉:** 더 커진 대화면 디스플레이와 함께 세련된 인테리어를 자랑하는 스마트 TV 세트.
+* **Midjourney Prompt:** 
+  > A larger 43-inch movable smart TV displaying vibrant colors in a stylish contemporary apartment, warm interior wood tones, cozy and luxurious vibe, highly detailed --ar 4:5 --v 6.0
+* **카드 텍스트:**
+  > **위드라이프 구글 43인치 삼탠바이미 세트**
+  > * **가격:** 377,000원
+  > * 단 **1만 원 추가**로 43인치 압도적 대화면!
+  > * 신혼부부 & 1인가구 원픽 혼수템
 
-### [제 4컷] 행동 유도 (CTA)
-* **카드 텍스트:** 
-  > "올봄, 완벽한 아웃도어 & 홈라이프 완성!"
-  > 🔥 지금 바로 최저가 스펙 확인하기
-  > 👉 [프로필 링크 확인]
-* **Midjourney 프롬프트:**
-  > `A stylish lifestyle flat lay of minimalist camping gear and a portable screen, warm sunlight streaming through, trendy Instagram aesthetic, high-end commercial style, clean background --ar 4:5 --v 6.0`
+#### [4컷] 아웃트로 및 CTA (구매 유도)
+* **이미지 컨셉:** 엄지척 이모지와 함께 구매 링크 유도를 직관적으로 보여주는 감각적인 쇼핑 배너 디자인.
+* **Midjourney Prompt:** 
+  > A modern and minimalist shopping banner design background, soft pastel gradients, futuristic tech and lifestyle vibe, clean typography space --ar 4:5 --v 6.0
+* **카드 텍스트:**
+  > **오늘부터 내 방이 바로 영화관!**
+  > 
+  > 👉 **프로필 링크 / 더보기란에서 '최저가 핫딜' 바로 확인하기!**
+  > *(선착순 할인 마감 주의!)*
