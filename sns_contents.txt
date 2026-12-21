@@ -1,53 +1,61 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-도파민 폭발 15초 숏폼 스크립트와 인스타그램 카드뉴스 기획안입니다.
+제공해주신 블로그 포스팅 내용을 바탕으로 도파민을 폭발시킬 15초 숏폼 스크립트와 인스타그램 카드뉴스 프롬프트를 기획했습니다.
 
 ---
 
-### 1. 유튜브 쇼츠 / 틱톡 15초 스크립트 (도파민 훅 적용)
+# 🎬 1. 유튜브 쇼츠/틱톡용 15초 스크립트
 
-* **영상 컨셉:** 캠핑 감성을 극대화하는 무선 무드등 & 야외 시네마 셋업
-* **총 분량:** 15초
+* **영상 길이:** 15초
+* **타겟:** 캠핑족, 감성 인테리어 찐팬
+* **핵심 소구:** 10만 원대로 완성하는 감성 캠핑 & 스마트 라이프
 
-| 시간 | 화면 구성 및 연출 | 오디오 / 대사 (Voice Over) |
-| :--- | :--- | :--- |
-| **00:00~00:03 (Hook)** | 칠흑 같은 어둠 속, 감성 랜턴(삼탠바이미)의 은은하고 따뜻한 불빛이 탁 켜지는 순간과 동시에 넷플릭스 오프닝 사운드 효과음! | **"잠깐! 아직도 어둡게 캠핑 가세요? 텐트 안을 영화관으로 만드는 치트키!"** |
-| **00:03~00:09 (Body)** | 전원 코드 없이 야외 잔디밭을 자유롭게 이동하는 무선 배터리(Air 배터리) 탑재 씬 & QLED의 선명한 화질 클로즈업 | **"선 따윈 필요없어! 무선 배터리로 거실부터 텐트까지 완벽 제어!"** |
-| **00:09~00:15 (CTA)** | 30만 원대 압도적 가성비 자막 팝업과 함께 캠핑장에서 맥주를 마시며 웃는 사람들의 모습 | **"40인치 대화면이 30만 원대? 품절되기 전에 당장 고고!"** |
+| 시간 | 화면/효과 | 성우 대사 (Hook 강제 포함) |
+| :---: | :--- | :--- |
+| **0~3초 (Hook)** | 칠흑 같은 캠핑장, 감성 랜턴 빛 대신 눈부시게 빛나는 무빙 TV 화면 등장! (경보음 삐- 효과음) | **"캠핑장에 웬 TV? 미쳤다! 이거 하나로 감성 끝장남!"** |
+| **3~9초 (전개)** | 24인치 컴팩트한 사이즈부터 32인치 구글 TV까지 휙휙 이동하는 모습 | "10만 원대 초가성비! 원룸이든 텐트 안이든 내 맘대로 끌고 다니는 삼탠바이미 세트!" |
+| **9~12초 (설득)** | 넷플릭스/유튜브 화면이 띄워진 채 감성적인 텐트 내부 전경 | "구글 TV OS 탑재로 야외에서도 넷플릭스 쌉가능? 전기요금 1등급까지 완벽!" |
+| **12~15초 (CTA)** | 자막: [품절임박! 프로필 링크 확인] / 상품 할인 혜택 배너 | "품절 되기 전에 서둘러요! 구매 링크는 댓글이랑 프로필에!" |
 
 ---
 
-### 2. 인스타그램 카드뉴스 4컷 (텍스트 & Midjourney 프롬프트)
+# 📱 2. 인스타그램 카드뉴스 4컷 기획
 
-#### [1컷] 시선 강탈 인트로
-* **화면 텍스트:** 
-  > "캠핑의 완성은 조명? 아니, 이제는 '이것'입니다!"
-  > 야외 활동 질을 200% 올려줄 치트키 템
+### 📌 [1컷] 시선 강탈 타이틀 컷
+* **카드 텍스트:** 
+  > ⛺ 감성 캠핑 & 인테리어 종결자
+  > 캠핑용 랜턴? NO! 요즘은 이걸로 끝냅니다 🔥
 * **Midjourney 프롬프트:**
-  > `A cozy and glowing wireless smart TV screen set up inside a luxury camping tent at night, warm string lights, cinematic lighting, aesthetic mood, photorealistic, 8k, aspect ratio 4:1 --v 6.0`
+  > A cozy and aesthetic campsite at night, glowing warm string lights, a sleek modern portable smart TV on a rolling stand glowing with a cinematic movie screen, surrounded by camping gear, moody atmosphere, highly detailed, photorealistic, 8k resolution, cinematic lighting --ar 4:5 --v 6.0
 
-#### [2컷] 메인 추천 1 (무선 프리미엄)
-* **화면 텍스트:** 
-  > **[PICK 1] 무선 배터리 끝판왕**
-  > ✔ QLED 선명한 화질
-  > ✔ 전원 코드 제약 없는 무선 Air 배터리
-  > 💰 40만 원대 프리미엄 삼탠바이미
-* **Midjourney 프롬프트:**
-  > `A sleek white mobile smart TV standing on a wooden deck outdoors during sunset, warm ambient lighting, highly detailed product photography, clean background --v 6.0`
+---
 
-#### [3컷] 메인 추천 2 (가성비 끝판왕)
-* **화면 텍스트:** 
-  > **[PICK 2] 압도적 가성비 대화면**
-  > ✔ 40인치 시원한 대화면
-  > ✔ 구글 OS 탑재 (넷플릭스·유튜브 원클릭)
-  > 💰 30만 원대 미친 가격!
+### 📌 [2컷] 메인 상품 1 (가성비 끝판왕 소형 세트)
+* **카드 텍스트:** 
+  > ✨ 압도적 가성비! 10만 원대 초특가
+  > 메가자이언트 삼탠바이미 24인치 세트
+  > * 좁은 공간 어디서나 자유로운 이동
+  > * 시크한 블랙 컬러로 인테리어 찰떡
 * **Midjourney 프롬프트:**
-  > `A modern 40-inch smart TV displaying a vibrant movie scene in a bright, cozy living room, minimalist interior design, soft natural lighting, commercial product shoot --v 6.0`
+  > A minimalist and compact black 24-inch portable smart TV on a sleek rolling stand, placed in a modern small cozy bedroom with warm aesthetic lighting, product photography style, clean background, high-end look --ar 4:5 --v 6.0
 
-#### [4컷] 행동 유도 (CTA)
-* **화면 텍스트:** 
-  > 이번 주 캠핑, 감성과 가성비 모두 잡으세요!
-  > 👉 **프로필 링크 [쿠팡 파트너스 바로가기]에서 상세 스펙 확인!**
-  > *이 포스팅은 수수료를 제공받을 수 있습니다.*
+---
+
+### 📌 [3컷] 메인 상품 2 (스마트 베스트셀러)
+* **카드 텍스트:** 
+  > 🍿 야외에서도 영화관 스케일 그대로!
+  > 위드라이프 구글 32인치 스마트TV 세트
+  > * 구글 TV OS 탑재 (넷플릭스·유튜브 OK)
+  > * 에너지 소비효율 1등급 실속형
 * **Midjourney 프롬프트:**
-  > `A happy couple enjoying a movie night outdoors with a portable smart TV and warm lanterns, starry night sky, cozy atmosphere, cinematic lifestyle photography --v 6.0`
+  > A bright and spacious living room with a large 32-inch smart TV on a mobile stand displaying a popular streaming app, warm sunlight coming through the window, cozy interior design, commercial product shoot, 4k --ar 4:5 --v 6.0
+
+---
+
+### 📌 [4컷] CTA (행동 유도) 컷
+* **카드 텍스트:** 
+  > 🛒 내 예산과 취향에 딱 맞는 선택!
+  > 화이트 QLED부터 이노스 정품까지 BEST 5 총집합
+  > 👉 **지금 바로 프로필 링크에서 최저가 확인하기!**
+* **Midjourney 프롬프트:**
+  > A stylish flat lay arrangement of camping gear, coffee mugs, a smartphone showing a shopping cart icon, pastel colors, aesthetic mood lighting, top-down view, highly detailed lifestyle photography --ar 4:5 --v 6.0
