@@ -1,61 +1,44 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-제공해주신 블로그 포스팅 내용을 바탕으로 도파민을 폭발시킬 15초 숏폼 스크립트와 인스타그램 카드뉴스 프롬프트를 기획했습니다.
+도파민 폭발 15초 쇼츠 스크립트와 인스타그램 카드뉴스 프레임워크를 공개합니다.
 
 ---
 
-# 🎬 1. 유튜브 쇼츠/틱톡용 15초 스크립트
+### 1. 유튜브 쇼츠/틱톡용 15초 스크립트 (대사 중심)
 
-* **영상 길이:** 15초
-* **타겟:** 캠핑족, 감성 인테리어 찐팬
-* **핵심 소구:** 10만 원대로 완성하는 감성 캠핑 & 스마트 라이프
+* **[0:00 ~ 0:03] 훅 (Hook - 시선 강탈)**
+  * **화면 연출:** 침대에 누워있던 사람이 벌떡 일어나며 스마트폰을 던지고, 거실에서 침실로 슥 밀려오는 예쁜 화이트 TV를 보여줌.
+  * **자막:** "집순이들 삶의 질 200% 올려주는 이거 몰라?"
+  * **나레이션:** "침대에서 요리할 때, 넷플릭스 어떻게 보게요?"
 
-| 시간 | 화면/효과 | 성우 대사 (Hook 강제 포함) |
-| :---: | :--- | :--- |
-| **0~3초 (Hook)** | 칠흑 같은 캠핑장, 감성 랜턴 빛 대신 눈부시게 빛나는 무빙 TV 화면 등장! (경보음 삐- 효과음) | **"캠핑장에 웬 TV? 미쳤다! 이거 하나로 감성 끝장남!"** |
-| **3~9초 (전개)** | 24인치 컴팩트한 사이즈부터 32인치 구글 TV까지 휙휙 이동하는 모습 | "10만 원대 초가성비! 원룸이든 텐트 안이든 내 맘대로 끌고 다니는 삼탠바이미 세트!" |
-| **9~12초 (설득)** | 넷플릭스/유튜브 화면이 띄워진 채 감성적인 텐트 내부 전경 | "구글 TV OS 탑재로 야외에서도 넷플릭스 쌉가능? 전기요금 1등급까지 완벽!" |
-| **12~15초 (CTA)** | 자막: [품절임박! 프로필 링크 확인] / 상품 할인 혜택 배너 | "품절 되기 전에 서둘러요! 구매 링크는 댓글이랑 프로필에!" |
+* **[0:03 ~ 0:10] 본문 (Core - 상품 소구)**
+  * **화면 연출:** 선이 없는 무선 배터리형 TV를 가볍게 밀고 다니는 모습 컷 편집 + QLED의 선명한 화질 클로즈업.
+  * **나레이션:** "선 정리 지옥 끝! 콘센트 찾아 삼만리 하지 마세요. 배터리 내장 무선이라 거실, 침실 어디든 내 맘대로 끌고 다니는 삼탠바이미!"
+
+* **[0:10 ~ 0:15] CTA (Call to Action - 구매 유도)**
+  * **화면 연출:** 최저가 할인 화면 및 장바구니 아이콘 팝업.
+  * **나레이션:** "30만 원대 가성비부터 무선 QLED까지! 오늘 특가 놓치면 후회해요. 고정 댓글 확인!"
 
 ---
 
-# 📱 2. 인스타그램 카드뉴스 4컷 기획
+### 2. 인스타그램 카드뉴스 4컷 (텍스트 & Midjourney 프롬프트)
 
-### 📌 [1컷] 시선 강탈 타이틀 컷
-* **카드 텍스트:** 
-  > ⛺ 감성 캠핑 & 인테리어 종결자
-  > 캠핑용 랜턴? NO! 요즘은 이걸로 끝냅니다 🔥
+#### [1컷] 오프닝 (Hook)
+* **화면 텍스트:** "침대 위가 영화관이 되는 법? 🎬 집순이 인생템 삼탠바이미 TOP 2"
 * **Midjourney 프롬프트:**
-  > A cozy and aesthetic campsite at night, glowing warm string lights, a sleek modern portable smart TV on a rolling stand glowing with a cinematic movie screen, surrounded by camping gear, moody atmosphere, highly detailed, photorealistic, 8k resolution, cinematic lighting --ar 4:5 --v 6.0
+  > A cozy modern minimalist bedroom at night, warm soft lighting, a sleek white movable smart TV stand (StanbyME style) next to the bed playing a vibrant colorful movie, aesthetic interior design, cozy atmosphere, photorealistic, 8k, cinematic lighting --ar 4:5 --v 6.0
 
----
-
-### 📌 [2컷] 메인 상품 1 (가성비 끝판왕 소형 세트)
-* **카드 텍스트:** 
-  > ✨ 압도적 가성비! 10만 원대 초특가
-  > 메가자이언트 삼탠바이미 24인치 세트
-  > * 좁은 공간 어디서나 자유로운 이동
-  > * 시크한 블랙 컬러로 인테리어 찰떡
+#### [2컷] 메인 추천 1 (무선 QLED 프리미엄)
+* **화면 텍스트:** "선 없는 자유! ⚡ 무빙큐빅스 32인치 무선 QLED\n- 콘센트 위치 제약 NO!\n- 침실, 거실 프리패스 이동"
 * **Midjourney 프롬프트:**
-  > A minimalist and compact black 24-inch portable smart TV on a sleek rolling stand, placed in a modern small cozy bedroom with warm aesthetic lighting, product photography style, clean background, high-end look --ar 4:5 --v 6.0
+  > A clean modern living room, a minimalist white wireless smart TV on a rolling wheel stand being pushed effortlessly by a young woman, bright daylight, high-end interior, minimalist lifestyle, 8k resolution, commercial photography --ar 4:5 --v 6.0
 
----
+#### [3컷] 메인 추천 2 (가성비 입문자용)
+* **화면 텍스트:** "월급은 지키고 감성은 채우고! 💸 프리토스 삼탠바이미\n- 30만 원대 미만 압도적 가성비\n- 에너지 1등급 실속 세트"
+* **Midjourney 프론프트:**
+  > A sleek and compact budget-friendly smart TV on a black rolling stand in a stylish small studio apartment, cozy interior, soft ambient lighting, clean composition, product photography style --ar 4:5 --v 6.0
 
-### 📌 [3컷] 메인 상품 2 (스마트 베스트셀러)
-* **카드 텍스트:** 
-  > 🍿 야외에서도 영화관 스케일 그대로!
-  > 위드라이프 구글 32인치 스마트TV 세트
-  > * 구글 TV OS 탑재 (넷플릭스·유튜브 OK)
-  > * 에너지 소비효율 1등급 실속형
-* **Midjourney 프롬프트:**
-  > A bright and spacious living room with a large 32-inch smart TV on a mobile stand displaying a popular streaming app, warm sunlight coming through the window, cozy interior design, commercial product shoot, 4k --ar 4:5 --v 6.0
-
----
-
-### 📌 [4컷] CTA (행동 유도) 컷
-* **카드 텍스트:** 
-  > 🛒 내 예산과 취향에 딱 맞는 선택!
-  > 화이트 QLED부터 이노스 정품까지 BEST 5 총집합
-  > 👉 **지금 바로 프로필 링크에서 최저가 확인하기!**
-* **Midjourney 프롬프트:**
-  > A stylish flat lay arrangement of camping gear, coffee mugs, a smartphone showing a shopping cart icon, pastel colors, aesthetic mood lighting, top-down view, highly detailed lifestyle photography --ar 4:5 --v 6.0
+#### [4컷] CTA (마무리 및 유도)
+* **화면 텍스트:** "내 예산에 딱 맞는 인생 가전은?\n👉 프로필 링크 & 고정댓글에서 최저가 확인하기!"
+* **Midjourney 프론프트:**
+  > Flat lay composition of a smartphone showing a shopping cart icon, credit card, modern smart TV miniature, and cozy coffee mug on a wooden pastel background, clean aesthetic, social media marketing style, 8k --ar 4:5 --v 6.0
