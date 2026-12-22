@@ -1,44 +1,41 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-도파민 폭발 15초 쇼츠 스크립트와 인스타그램 카드뉴스 프레임워크를 공개합니다.
+도파민 폭발 15초 숏폼 스크립트와 인스타그램 카드뉴스 디자인 프레임을 공개합니다!
 
 ---
 
-### 1. 유튜브 쇼츠/틱톡용 15초 스크립트 (대사 중심)
+### 🎬 1. 유튜브 쇼츠 / 틱톡 15초 스크립트 (대사 중심)
 
-* **[0:00 ~ 0:03] 훅 (Hook - 시선 강탈)**
-  * **화면 연출:** 침대에 누워있던 사람이 벌떡 일어나며 스마트폰을 던지고, 거실에서 침실로 슥 밀려오는 예쁜 화이트 TV를 보여줌.
-  * **자막:** "집순이들 삶의 질 200% 올려주는 이거 몰라?"
-  * **나레이션:** "침대에서 요리할 때, 넷플릭스 어떻게 보게요?"
+* **타겟 / 키워드:** 캠핑 감성 & 스마트 스크린 (삼탠바이미)
+* **총 분량:** 15초 (초고속 도파민 훅 적용)
 
-* **[0:03 ~ 0:10] 본문 (Core - 상품 소구)**
-  * **화면 연출:** 선이 없는 무선 배터리형 TV를 가볍게 밀고 다니는 모습 컷 편집 + QLED의 선명한 화질 클로즈업.
-  * **나레이션:** "선 정리 지옥 끝! 콘센트 찾아 삼만리 하지 마세요. 배터리 내장 무선이라 거실, 침실 어디든 내 맘대로 끌고 다니는 삼탠바이미!"
-
-* **[0:10 ~ 0:15] CTA (Call to Action - 구매 유도)**
-  * **화면 연출:** 최저가 할인 화면 및 장바구니 아이콘 팝업.
-  * **나레이션:** "30만 원대 가성비부터 무선 QLED까지! 오늘 특가 놓치면 후회해요. 고정 댓글 확인!"
+| 시간 | 화면 효과 & 비주얼 | 내레이션 / 대사 |
+| :--- | :--- | :--- |
+| **00~03초** <br>(🚨 훅 강제) | 어두운 캠핑장에서 스마트 TV 화면이 쾅! 하고 켜지는 극적인 연출, 자막 **"캠핑장에 웬 TV?!"** | **"잠깐! 아직도 캠핑장에서 불멍만 때리세요?"** |
+| **03~08초** | 거실, 침실, 캠핑장 등 바퀴로 자유롭게 이동하며 넷플릭스를 보는 장면 전환 | **"침실, 거실, 심지어 캠핑장까지! 맘대로 끌고 다니는 43인치 방구석 영화관!"** |
+| **08~12초** | 화이트 감성 디자인과 에너지 1등급 인증 마크 쾅! | **"전기요금은 쏙 빼고, 넷플릭스 폼은 미쳤다! 20만 원대 초특가 스마트 TV!"** |
+| **12~15초** <br>(🛒 CTA) | 고정 댓글 및 하단 링크 배너 애니메이션 | **"품절되기 전에 지금 바로 확인하세요!"** |
 
 ---
 
-### 2. 인스타그램 카드뉴스 4컷 (텍스트 & Midjourney 프롬프트)
+### 🎨 2. 인스타그램 카드뉴스 4컷 (텍스트 & Midjourney 프롬프트)
 
-#### [1컷] 오프닝 (Hook)
-* **화면 텍스트:** "침대 위가 영화관이 되는 법? 🎬 집순이 인생템 삼탠바이미 TOP 2"
-* **Midjourney 프롬프트:**
-  > A cozy modern minimalist bedroom at night, warm soft lighting, a sleek white movable smart TV stand (StanbyME style) next to the bed playing a vibrant colorful movie, aesthetic interior design, cozy atmosphere, photorealistic, 8k, cinematic lighting --ar 4:5 --v 6.0
+#### **[1컷] 시선 강탈 커버 (Hook)**
+* **이미지 텍스트:** "아직도 캠핑장에서 불멍만 하세요? 🔥 캠핑 & 자취방 씹어먹을 역대급 꿀템 등장!"
+* **Midjourney 프롬프트:** 
+  > A cozy modern tent interior at night, glowing warm portable LED lantern lighting, a sleek white movable smart TV screen playing a vibrant movie, cinematic lighting, hyper-realistic, 8k, photorealistic --ar 4:5 --v 6.0
 
-#### [2컷] 메인 추천 1 (무선 QLED 프리미엄)
-* **화면 텍스트:** "선 없는 자유! ⚡ 무빙큐빅스 32인치 무선 QLED\n- 콘센트 위치 제약 NO!\n- 침실, 거실 프리패스 이동"
-* **Midjourney 프롬프트:**
-  > A clean modern living room, a minimalist white wireless smart TV on a rolling wheel stand being pushed effortlessly by a young woman, bright daylight, high-end interior, minimalist lifestyle, 8k resolution, commercial photography --ar 4:5 --v 6.0
+#### **[2컷] 메인 상품 소개 (방구석 영화관 끝판왕)**
+* **이미지 텍스트:** "방구석 영화관 끝판왕! 🎬 43인치 구글 스마트 삼탠바이미 (무빙 스탠드 포함)"
+* **Midjourney 프롬프트:** 
+  > A sleek 43-inch white smart TV on a rolling movable stand, placed in a cozy minimalist bedroom, Netflix screen glowing, soft morning light, interior design magazine style, photorealistic --ar 4:5 --v 6.0
 
-#### [3컷] 메인 추천 2 (가성비 입문자용)
-* **화면 텍스트:** "월급은 지키고 감성은 채우고! 💸 프리토스 삼탠바이미\n- 30만 원대 미만 압도적 가성비\n- 에너지 1등급 실속 세트"
-* **Midjourney 프론프트:**
-  > A sleek and compact budget-friendly smart TV on a black rolling stand in a stylish small studio apartment, cozy interior, soft ambient lighting, clean composition, product photography style --ar 4:5 --v 6.0
+#### **[3컷] 서브 상품 & 가성비 포인트**
+* **이미지 텍스트:** "원룸·자취방 필수템! 🏡 깔끔한 화이트 감성 32인치 스마트 TV (에에너지 1등급)"
+* **Midjourney 프롬프트:** 
+  > A compact 32-inch white smart TV on a clean wooden desk, modern studio apartment background, aesthetic plant, bright daylight, hyper-detailed, commercial product photography --ar 4:5 --v 6.0
 
-#### [4컷] CTA (마무리 및 유도)
-* **화면 텍스트:** "내 예산에 딱 맞는 인생 가전은?\n👉 프로필 링크 & 고정댓글에서 최저가 확인하기!"
-* **Midjourney 프론프트:**
-  > Flat lay composition of a smartphone showing a shopping cart icon, credit card, modern smart TV miniature, and cozy coffee mug on a wooden pastel background, clean aesthetic, social media marketing style, 8k --ar 4:5 --v 6.0
+#### **[4컷] CTA (구매 유도)**
+* **이미지 텍스트:** "지금 바로 프로필 링크 확인! 🛒 품절 임박 특가 기회를 놓치지 마세요!"
+* **Midjourney 프롬프트:** 
+  > Minimalist shopping concept, glowing smartphone showing a cart icon, surrounded by soft glowing camping lights and smart gadgets, pastel background, 3D render style, clean --ar 4:5 --v 6.0
