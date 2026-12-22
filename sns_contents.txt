@@ -1,41 +1,51 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-도파민 폭발 15초 숏폼 스크립트와 인스타그램 카드뉴스 디자인 프레임을 공개합니다!
+제공해주신 블로그 포스팅 내용을 바탕으로 도파민을 폭발시킬 수 있는 15초 숏폼 스크립트와 인스타그램 카드뉴스 세트를 기획했습니다.
 
 ---
 
-### 🎬 1. 유튜브 쇼츠 / 틱톡 15초 스크립트 (대사 중심)
+### 🎬 1. 유튜브 쇼츠 / 틱톡 15초 스크립트 (도파민 폭발 훅 포함)
 
-* **타겟 / 키워드:** 캠핑 감성 & 스마트 스크린 (삼탠바이미)
-* **총 분량:** 15초 (초고속 도파민 훅 적용)
+* **영상 길이:** 15초
+* **타겟:** 감성 캠핑과 인테리어에 관심이 많은 2030 세대
+* **BGM:** 빠른 비트의 트렌디한 힙합/베이스 믹스 (화면 전환마다 쿵-하는 타격음 효과)
 
-| 시간 | 화면 효과 & 비주얼 | 내레이션 / 대사 |
-| :--- | :--- | :--- |
-| **00~03초** <br>(🚨 훅 강제) | 어두운 캠핑장에서 스마트 TV 화면이 쾅! 하고 켜지는 극적인 연출, 자막 **"캠핑장에 웬 TV?!"** | **"잠깐! 아직도 캠핑장에서 불멍만 때리세요?"** |
-| **03~08초** | 거실, 침실, 캠핑장 등 바퀴로 자유롭게 이동하며 넷플릭스를 보는 장면 전환 | **"침실, 거실, 심지어 캠핑장까지! 맘대로 끌고 다니는 43인치 방구석 영화관!"** |
-| **08~12초** | 화이트 감성 디자인과 에너지 1등급 인증 마크 쾅! | **"전기요금은 쏙 빼고, 넷플릭스 폼은 미쳤다! 20만 원대 초특가 스마트 TV!"** |
-| **12~15초** <br>(🛒 CTA) | 고정 댓글 및 하단 링크 배너 애니메이션 | **"품절되기 전에 지금 바로 확인하세요!"** |
+| 시간 | 화면 구성 (Visual) | 나레이션 / 대사 (Audio) |
+| :---: | :--- | :--- |
+| **0~3초**<br>(Hook) | 어두운 캠핑장에서 갑자기 랜턴(스마트TV 세트)이 켜지며 감성적인 무드가 확 퍼지는 극적인 장면. 화면 중앙에 **"장비 병 환자들 지갑 털린 이유"** 강렬한 텍스트 팝업. | **"잠깐! 캠핑 가서 아직도 불멍만 하세요?"** |
+| **3~10초**<br>(Body) | 화이트 에디션 32인치 스마트 TV 세트가 자연 속 인테리어로 완벽하게 녹아든 모습과 24인치 블랙 세트의 세련된 실루엣 빠르게 교차 편집. | **"인테리어 끝판왕 화이트 에디션부터, 10만 원대 미친 가성비 블랙 세트까지!"** |
+| **10~15초**<br>(CTA) | 스마트 TV를 보며 여유를 즐기는 캠퍼의 뒷모습. 화면 하단에 고정 텍스트 **"프로필 링크 클릭! 특가 확인"** | **"올봄 아웃도어는 이거 하나로 끝. 고정 댓글 링크 확인하세요!"** |
 
 ---
 
-### 🎨 2. 인스타그램 카드뉴스 4컷 (텍스트 & Midjourney 프롬프트)
+### 📱 2. 인스타그램 카드뉴스 4컷 세트
 
-#### **[1컷] 시선 강탈 커버 (Hook)**
-* **이미지 텍스트:** "아직도 캠핑장에서 불멍만 하세요? 🔥 캠핑 & 자취방 씹어먹을 역대급 꿀템 등장!"
-* **Midjourney 프롬프트:** 
-  > A cozy modern tent interior at night, glowing warm portable LED lantern lighting, a sleek white movable smart TV screen playing a vibrant movie, cinematic lighting, hyper-realistic, 8k, photorealistic --ar 4:5 --v 6.0
+#### [1컷] 시선 강탈 표지 (Hook)
+* **카드 텍스트:** 
+  > "장비 병 말기 환자도<br>당장 지갑 열었다는<br>🔥 **캠핑 인테리어 꿀템 BEST 5**"
+* **Midjourney 이미지 프롬프트:**
+  > `A cozy and aesthetic night campsite glowing with warm string lights and a stylish white minimalist portable smart TV stand setup, cozy atmosphere, cinematic lighting, 8k, photorealistic, Instagram post style --ar 4:5 --v 6.0`
 
-#### **[2컷] 메인 상품 소개 (방구석 영화관 끝판왕)**
-* **이미지 텍스트:** "방구석 영화관 끝판왕! 🎬 43인치 구글 스마트 삼탠바이미 (무빙 스탠드 포함)"
-* **Midjourney 프롬프트:** 
-  > A sleek 43-inch white smart TV on a rolling movable stand, placed in a cozy minimalist bedroom, Netflix screen glowing, soft morning light, interior design magazine style, photorealistic --ar 4:5 --v 6.0
+#### [2컷] 메인 추천 1 (화이트 감성 끝판왕)
+* **카드 텍스트:** 
+  > **[TOP 1] 화이트 에디션 32인치 스마트 TV 세트**<br>
+  > ✨ 인테리어 2030 취향 저격!<br>
+  > ✨ QLED 패널로 선명한 화질과 감성 완성<br>
+  > 💰 *292,950원*
+* **Midjourney 이미지 프롬프트:**
+  > `A sleek white 32-inch QLED smart TV on a movable wheel stand placed inside a modern tent, bright and clean aesthetic, cozy indoor-outdoor living, professional product photography --ar 4:5 --v 6.0`
 
-#### **[3컷] 서브 상품 & 가성비 포인트**
-* **이미지 텍스트:** "원룸·자취방 필수템! 🏡 깔끔한 화이트 감성 32인치 스마트 TV (에에너지 1등급)"
-* **Midjourney 프롬프트:** 
-  > A compact 32-inch white smart TV on a clean wooden desk, modern studio apartment background, aesthetic plant, bright daylight, hyper-detailed, commercial product photography --ar 4:5 --v 6.0
+#### [3컷] 메인 추천 2 (가성비 입문용)
+* **카드 텍스트:** 
+  > **[TOP 2] 24인치 블랙 세트 무빙스탠드**<br>
+  > 🖤 10만 원대 압도적 가성비!<br>
+  > 🖤 시크한 블랙으로 서재·캠핑장 모두 갓벽 세팅<br>
+  > 💰 *140,000원*
+* **Midjourney 이미지 프롬프트:**
+  > `A chic black 24-inch smart TV with a sturdy rolling stand in a stylish modern room, minimalist design, high contrast, commercial product shot --ar 4:5 --v 6.0`
 
-#### **[4컷] CTA (구매 유도)**
-* **이미지 텍스트:** "지금 바로 프로필 링크 확인! 🛒 품절 임박 특가 기회를 놓치지 마세요!"
-* **Midjourney 프롬프트:** 
-  > Minimalist shopping concept, glowing smartphone showing a cart icon, surrounded by soft glowing camping lights and smart gadgets, pastel background, 3D render style, clean --ar 4:5 --v 6.0
+#### [4컷] CTA (행동 유도)
+* **카드 텍스트:** 
+  > "품절 임박! 서두르세요 🏃💨<br><br>👉 **자세한 제품 스펙과 가격은<br>프로필 링크에서 확인하세요!**"
+* **Midjourney 이미지 프롬프트:**
+  > `A cheerful young camper relaxing outdoors at sunset, holding a smartphone, beautiful golden hour lighting, cinematic bokeh background, lifestyle photography --ar 4:5 --v 6.0`
