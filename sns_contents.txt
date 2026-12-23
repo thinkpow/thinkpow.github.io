@@ -1,54 +1,42 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-### 1. 유튜브 쇼츠/틱톡용 15초 숏폼 스크립트
+### 1. 유튜브 쇼츠 / 틱톡용 15초 스크립트 (삼탠바이미)
 
-* **영상 길이:** 15초
-* **타겟:** 1인가구, 자취러, 넷플릭스 중독자
-* **톤앤매너:** 빠르고 직관적이며 도파민을 자극하는 트렌디한 어조
+* **[00:00 - 00:03] 훅 (Hook): 시선 강탈 & 공감 유발**
+  * **화면 연출:** 침대에 누워서 스마트폰으로 숏폼 보다가 답답하다는 듯 이불을 확 차는 모습, 혹은 거실 TV를 포기하고 안방으로 넘어가는 역동적인 컷.
+  * **자막:** "거실에만 박혀서 TV 보는 사람, 바보? 📺"
+  * **나레이션(효과음 쾅!):** "아직도 거실에만 앉아서 TV 보세여? ㄴㄴ, 이제 침대가 영화관이 되는 법!"
+
+* **[00:03 - 00:10] 본론: 압도적 가성비 & 공간 활용 소구**
+  * **화면 연출:** 10만 원대 초반의 '메가자이언트 24인치 삼탠바이미'가 침대 옆이나 원룸 구석에서 넷플릭스를 틀고 있는 깔끔한 인테리어 샷.
+  * **자막:** "10만 원대로 내 방을 영화관으로 🎬"
+  * **나레이션:** "10만 원대 초반 '삼탠바이미' 하나면 원룸이든 침대 옆이든 싹 다 내 지정석 완성!"
+
+* **[00:10 - 00:15] 클로징 & Call to Action (CTA)**
+  * **화면 연출:** 화면에 링크 클릭 유도 화살표와 함께 43인치 4K 프리미엄 세트와 24인치 세트가 빠르게 교차되는 컷.
+  * **자막:** "프로필 링크에서 최저가 확인하기 👉"
+  * **나레이션:** "가성비 24인치부터 4K 화질 끝판왕까지! 오늘 밤 삶의 질 200% 올리고 싶다면 댓글 링크 고고!"
 
 ---
 
-| 구간 | 화면 연출 (Visual) | 오디오/대사 (Audio) |
-| :--- | :--- | :--- |
-| **0~3초 (Hook)** | 침대에 누워 스마트폰을 보던 주인공이 인상을 찡그리며 벌떡 일어나는 모습. 화면 위로 강렬한 붉은색 자막 팝업! | **"거실에 고정해두고 보는 TV, 아직도 사니? 이거 모르면 진짜 손해임."** |
-| **3~10초 (Body)** | 넷플릭스 화면이 띄워진 43인치 삼탠바이미를 거실에서 침실로, 다시 주방으로 가볍게 밀고 이동하는 시원한 컷 전환. | **"침실에선 넷플릭스, 주방에선 레시피! 내 맘대로 끌고 다니는 국민 삼탠바이미 세트!"** |
-| **10~15초 (CTA)** | 화이트 컬러의 깔끔한 무빙스탠드와 4K QLED 화면 클로즈업. 하단에 할인 가격 텍스트 강조. | **"전기요금 1등급에 3만 원대 화질까지? 지금 고정 댓글 링크에서 최저가 확인해!"** |
+### 2. 인스타그램 카드뉴스 4컷 & 미드저니 프롬프트
 
----
-
-<br>
-
-### 2. 인스타그램 카드뉴스 4컷 (텍스트 + Midjourney 프롬프트)
-
-#### [1컷] 도입부 (Hook)
-* **화면 텍스트:** 
-  > 거실에 TV 박아두는 사람 없지?
-  > 요즘은 *'이동식'*이 대세! 🔥
+#### [1컷] 프롤로그 (Hook)
+* **화면 텍스트:** "침대 밖은 위험해! 🛌✨ 주말 넷플릭스 루틴을 바꿀 단 하나의 치트키"
 * **Midjourney 프롬프트:**
-  > A cozy modern bedroom at night, illuminated by a glowing smart TV on a sleek white mobile rolling stand, cinematic lighting, cozy interior design, aesthetic mood, photorealistic, 8k, --ar 4:5 --v 6.0
+  > *A cozy modern bedroom interior on a weekend morning, a person relaxing comfortably in bed watching a sleek portable TV screen on a movable white stand, warm sunlight coming through the window, aesthetic interior design, hyper-realistic, photorealistic, cinematic lighting, 8k, aspect ratio 4:5 --ar 4:5 --v 6.0*
 
-#### [2컷] 메인 1위 소개 (실속형 43인치)
-* **화면 텍스트:** 
-  > 🏆 **실속 & 화질 종결자 (메인 1위)**
-  > 위드라이프 43인치 삼탠바이미 세트
-  > * ✔ 109cm 최적의 몰입감 사이즈
-  > * ✔ 에너지 소비효율 1등급 (전기요금 뚝!)
+#### [2컷] 메인 상품 1 (가성비 끝판왕 24인치)
+* **화면 텍스트:** "원룸 & 침실 필수템 💡 10만 원대 초반 가성비 끝판왕 '삼탠바이미 24인치'"
 * **Midjourney 프롬프트:**
-  > A sleek 43-inch smart TV mounted on a white rolling wheel stand placed in a minimalist study room, bright natural sunlight, clean interior, high-end tech product photography, --ar 4:5 --v 6.0
+  > *A minimalist small studio apartment bedroom, compact black smart TV on a clean movable stand next to the bed, playing a vibrant movie scene, tidy and organized space, interior design photography, soft ambient lighting, 8k --ar 4:5 --v 6.0*
 
-#### [3컷] 메인 2위 소개 (프리미엄 4K QLED)
-* **화면 텍스트:** 
-  > ✨ **화질 덕후용 프리미엄 (메인 2위)**
-  > 4K UHD 삼성패널 QLED 세트
-  > * ✔ 압도적인 컬러와 생생한 화질
-  > * ✔ 콘솔 게임 & 영화 감상용으로 완벽
-* **Midjourney 프romat:**
-  > Close-up of a vibrant 4K QLED screen displaying a colorful cinematic movie scene, premium white movable stand, modern living room background, highly detailed, photorealistic, --ar 4:5 --v 6.0
-
-#### [4컷] 마무리 및 Call-to-Action (CTA)
-* **화면 텍스트:** 
-  > 내 방에 딱 맞는 인생 TV 찾기 📺
-  > * 👉 **자세한 스펙 & 최저가 확인은**
-  > * 👉 **프로필 링크 / 고정 댓글 확인!**
+#### [3컷] 메인 상품 2 (화질 끝판왕 43인치 프리미엄)
+* **화면 텍스트:** "타협 없는 압도적 화질 🔥 4K UHD QLED '프리미엄 43인치 홈시네마 세트'"
 * **Midjourney 프롬프트:**
-  > Three different sizes of movable smart TVs on white stands lined up in a bright, beautiful modern apartment interior showroom, interior design catalog style, bright and clean --ar 4:5 --v 6.0
+  > *A luxurious modern living room or spacious master bedroom, large 43-inch 4K smart TV on a sturdy premium white movable stand, displaying a stunning ultra-hd nature documentary, cinematic atmosphere, elegant interior, dramatic lighting, 8k --ar 4:5 --v 6.0*
+
+#### [4컷] 아웃트로 & CTA
+* **화면 텍스트:** "내 방의 완벽한 변신 🛒 예산별 추천 라인업 & 최저가 정보는 프로필 링크 확인!"
+* **Midjourney 프롬프트:**
+  > *A stylish lifestyle flat lay shot of modern home tech accessories, smartphone displaying shopping cart, aesthetic pastel background, clean typography layout space, high-end commercial photography, 8k --ar 4:5 --v 6.0*
