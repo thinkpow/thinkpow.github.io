@@ -1,51 +1,57 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-제공해주신 블로그 포스팅 내용을 바탕으로 도파민을 폭발시킬 수 있는 15초 숏폼 스크립트와 인스타그램 카드뉴스 세트를 기획했습니다.
+### 1. 유튜브 쇼츠/틱톡용 15초 분량 스크립트
+
+* **영상 스타일:** 빠른 컷 편집, 자막 강조, ASMR 사운드(넷플릭스 "두둠" 효과음 삽입)
+* **화면 비율:** 9:16 세로형
 
 ---
 
-### 🎬 1. 유튜브 쇼츠 / 틱톡 15초 스크립트 (도파민 폭발 훅 포함)
+**[00:00 ~ 00:03] 훅 (Hook) - 시선 강탈**
+* **화면:** 침대에 뒹굴거리며 스마트폰을 보던 사람이 인상을 찌푸림. 갑자기 화면이 전환되며 침대 바로 앞까지 스르륵 다가오는 거대한 32인치 넷플릭스 화면 등장.
+* **나레이션 / 자막:** "침대에서 넷플릭스 보려고 노트북 세팅하던 사람? 진심 시간 낭비 중임."
 
-* **영상 길이:** 15초
-* **타겟:** 감성 캠핑과 인테리어에 관심이 많은 2030 세대
-* **BGM:** 빠른 비트의 트렌디한 힙합/베이스 믹스 (화면 전환마다 쿵-하는 타격음 효과)
+**[00:03 ~ 00:09] 전개 - 문제 제기 및 해결 (상품 소구점)**
+* **화면:** 안방에서 거실로, 거실에서 주방으로 손가락 하나로 가볍게 밀고 이동하는 '삼탠바이미'의 모습.
+* **나레이션 / 자막:** "이동식 TV '삼탠바이미' 하나면 안방, 거실, 주방까지 내 발길 닿는 곳이 곧 영화관이라고! 선 없는 무선 배터리 모델부터 30만 원대 가성비까지 완벽해."
 
-| 시간 | 화면 구성 (Visual) | 나레이션 / 대사 (Audio) |
-| :---: | :--- | :--- |
-| **0~3초**<br>(Hook) | 어두운 캠핑장에서 갑자기 랜턴(스마트TV 세트)이 켜지며 감성적인 무드가 확 퍼지는 극적인 장면. 화면 중앙에 **"장비 병 환자들 지갑 털린 이유"** 강렬한 텍스트 팝업. | **"잠깐! 캠핑 가서 아직도 불멍만 하세요?"** |
-| **3~10초**<br>(Body) | 화이트 에디션 32인치 스마트 TV 세트가 자연 속 인테리어로 완벽하게 녹아든 모습과 24인치 블랙 세트의 세련된 실루엣 빠르게 교차 편집. | **"인테리어 끝판왕 화이트 에디션부터, 10만 원대 미친 가성비 블랙 세트까지!"** |
-| **10~15초**<br>(CTA) | 스마트 TV를 보며 여유를 즐기는 캠퍼의 뒷모습. 화면 하단에 고정 텍스트 **"프로필 링크 클릭! 특가 확인"** | **"올봄 아웃도어는 이거 하나로 끝. 고정 댓글 링크 확인하세요!"** |
+**[00:09 ~ 00:15] CTA (Call to Action) - 구매 유도**
+* **화면:** 화면 하단에 반짝이는 쿠팡 최저가 할인 배너 CG, 링크 클릭 유도 제스처.
+* **나레이션 / 자막:** "삶의 질 수직 상승하는 이 가전, 가격 궁금해? 댓글창 링크 확인해!"
 
 ---
+<br>
 
-### 📱 2. 인스타그램 카드뉴스 4컷 세트
+### 2. 인스타그램 카드뉴스 4컷 (텍스트 & 미드저니 프롬프트)
 
-#### [1컷] 시선 강탈 표지 (Hook)
-* **카드 텍스트:** 
-  > "장비 병 말기 환자도<br>당장 지갑 열었다는<br>🔥 **캠핑 인테리어 꿀템 BEST 5**"
-* **Midjourney 이미지 프롬프트:**
-  > `A cozy and aesthetic night campsite glowing with warm string lights and a stylish white minimalist portable smart TV stand setup, cozy atmosphere, cinematic lighting, 8k, photorealistic, Instagram post style --ar 4:5 --v 6.0`
+#### **[1컷] Cover - 시선 강탈 후킹 멘트**
+* **이미지 텍스트:** "침대에서 안 일어나게 만드는 범인.jpg"
+* **서브 텍스트:** 삶의 질 200% 올려주는 삼탠바이미 완벽 가이드
+* **Midjourney Prompt:**
+  > A cozy, modern minimalist bedroom with a warm aesthetic, a stylish 32-inch white smart TV on a rolling wheel stand parked right next to a comfortable bed, warm soft lighting, cinematic lighting, photorealistic, interior design magazine style --ar 4:5 --v 6.0
 
-#### [2컷] 메인 추천 1 (화이트 감성 끝판왕)
-* **카드 텍스트:** 
-  > **[TOP 1] 화이트 에디션 32인치 스마트 TV 세트**<br>
-  > ✨ 인테리어 2030 취향 저격!<br>
-  > ✨ QLED 패널로 선명한 화질과 감성 완성<br>
-  > 💰 *292,950원*
-* **Midjourney 이미지 프롬프트:**
-  > `A sleek white 32-inch QLED smart TV on a movable wheel stand placed inside a modern tent, bright and clean aesthetic, cozy indoor-outdoor living, professional product photography --ar 4:5 --v 6.0`
+#### **[2컷] Pain Point & Solution - 가성비 메인 1위 소개**
+* **이미지 텍스트:** "30만 원대로 끝내는 홈시네마"
+* **상세 텍스트:** 
+  * 프리토스 삼탠바이미 무빙스탠드 세트
+  * 에너지 소비효율 1등급으로 전기요금 걱정 뚝!
+  * 거실, 안방 어디든 슥- 밀고 이동하는 가성비 끝판왕
+* **Midjourney Prompt:**
+  > A bright and clean modern kitchen, a white portable TV on a rolling stand positioned near the kitchen island, natural morning sunlight, minimalist interior design, highly detailed, commercial photography --ar 4:5 --v 6.0
 
-#### [3컷] 메인 추천 2 (가성비 입문용)
-* **카드 텍스트:** 
-  > **[TOP 2] 24인치 블랙 세트 무빙스탠드**<br>
-  > 🖤 10만 원대 압도적 가성비!<br>
-  > 🖤 시크한 블랙으로 서재·캠핑장 모두 갓벽 세팅<br>
-  > 💰 *140,000원*
-* **Midjourney 이미지 프롬프트:**
-  > `A chic black 24-inch smart TV with a sturdy rolling stand in a stylish modern room, minimalist design, high contrast, commercial product shot --ar 4:5 --v 6.0`
+#### **[3컷] Premium Feature - 무선 배터리 메인 2위 소개**
+* **이미지 텍스트:** "선 걸리적거림 제로! 완전 무선"
+* **상세 텍스트:** 
+  * 무빙큐빅스 QLED 유무선 삼탠바이미
+  * 프리미엄 Air 배터리 탑재로 야외/캠핑장까지 활용 가능!
+  * 선 없는 자유로움을 느껴보세요
+* **Midjourney Prompt:**
+  > A sleek white wireless smart TV on a sleek rolling cart standing in a spacious luxury living room, zero visible cords, vibrant QLED screen displaying a colorful movie scene, moody ambient lighting, 8k resolution --ar 4:5 --v 6.0
 
-#### [4컷] CTA (행동 유도)
-* **카드 텍스트:** 
-  > "품절 임박! 서두르세요 🏃💨<br><br>👉 **자세한 제품 스펙과 가격은<br>프로필 링크에서 확인하세요!**"
-* **Midjourney 이미지 프롬프트:**
-  > `A cheerful young camper relaxing outdoors at sunset, holding a smartphone, beautiful golden hour lighting, cinematic bokeh background, lifestyle photography --ar 4:5 --v 6.0`
+#### **[4컷] Outro - 추가 추천 및 행동 유도 (CTA)**
+* **이미지 텍스트:** "나에게 딱 맞는 삼탠바이미는?"
+* **상세 텍스트:** 
+  * 10만 원대 24인치 미니멀 세트부터 구글 스마트 TV까지!
+  * 지금 바로 프로필 링크에서 최저가 확인하기 👉
+* **Midjourney Prompt:**
+  > A neatly arranged collection of different sized portable smart TV stands in a modern showroom, soft pastel color palette, minimalist lifestyle branding, crisp focus, studio lighting --ar 4:5 --v 6.0
