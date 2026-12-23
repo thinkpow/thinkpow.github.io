@@ -1,42 +1,47 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-### 1. 유튜브 쇼츠 / 틱톡용 15초 스크립트 (삼탠바이미)
-
-* **[00:00 - 00:03] 훅 (Hook): 시선 강탈 & 공감 유발**
-  * **화면 연출:** 침대에 누워서 스마트폰으로 숏폼 보다가 답답하다는 듯 이불을 확 차는 모습, 혹은 거실 TV를 포기하고 안방으로 넘어가는 역동적인 컷.
-  * **자막:** "거실에만 박혀서 TV 보는 사람, 바보? 📺"
-  * **나레이션(효과음 쾅!):** "아직도 거실에만 앉아서 TV 보세여? ㄴㄴ, 이제 침대가 영화관이 되는 법!"
-
-* **[00:03 - 00:10] 본론: 압도적 가성비 & 공간 활용 소구**
-  * **화면 연출:** 10만 원대 초반의 '메가자이언트 24인치 삼탠바이미'가 침대 옆이나 원룸 구석에서 넷플릭스를 틀고 있는 깔끔한 인테리어 샷.
-  * **자막:** "10만 원대로 내 방을 영화관으로 🎬"
-  * **나레이션:** "10만 원대 초반 '삼탠바이미' 하나면 원룸이든 침대 옆이든 싹 다 내 지정석 완성!"
-
-* **[00:10 - 00:15] 클로징 & Call to Action (CTA)**
-  * **화면 연출:** 화면에 링크 클릭 유도 화살표와 함께 43인치 4K 프리미엄 세트와 24인치 세트가 빠르게 교차되는 컷.
-  * **자막:** "프로필 링크에서 최저가 확인하기 👉"
-  * **나레이션:** "가성비 24인치부터 4K 화질 끝판왕까지! 오늘 밤 삶의 질 200% 올리고 싶다면 댓글 링크 고고!"
+제공해주신 블로그 포스팅 내용을 바탕으로 도파민을 폭발시킬 15초 숏폼 스크립트와 인스타그램 카드뉴스 세트를 기획했습니다.
 
 ---
 
-### 2. 인스타그램 카드뉴스 4컷 & 미드저니 프롬프트
+### 🎬 1. 유튜브 쇼츠 / 틱톡 15초 숏폼 스크립트
 
-#### [1컷] 프롤로그 (Hook)
-* **화면 텍스트:** "침대 밖은 위험해! 🛌✨ 주말 넷플릭스 루틴을 바꿀 단 하나의 치트키"
-* **Midjourney 프롬프트:**
-  > *A cozy modern bedroom interior on a weekend morning, a person relaxing comfortably in bed watching a sleek portable TV screen on a movable white stand, warm sunlight coming through the window, aesthetic interior design, hyper-realistic, photorealistic, cinematic lighting, 8k, aspect ratio 4:5 --ar 4:5 --v 6.0*
+* **장르/분위기:** 감성 캠핑 & 스마트 홈인테리어 (반전 쾌감형)
+* **목표:** 첫 3초 안에 시선을 사로잡고(Hook), 가성비와 실용성을 어필해 구매 링크 클릭 유도
 
-#### [2컷] 메인 상품 1 (가성비 끝판왕 24인치)
-* **화면 텍스트:** "원룸 & 침실 필수템 💡 10만 원대 초반 가성비 끝판왕 '삼탠바이미 24인치'"
-* **Midjourney 프롬프트:**
-  > *A minimalist small studio apartment bedroom, compact black smart TV on a clean movable stand next to the bed, playing a vibrant movie scene, tidy and organized space, interior design photography, soft ambient lighting, 8k --ar 4:5 --v 6.0*
+| 구간 | 시간 | 화면 연출 (Visual) | 나레이션 / 대사 (Audio) |
+| :--- | :--- | :--- | :--- |
+| **Hook** | 0초~3초 | 깜깜한 캠핑장, 감성 랜턴 불빛 아래에서 갑자기 거대한 넷플릭스 화면이 켜지는 반전 컷 | **"캠핑장에 웬 대형 TV?! 10만 원대로 끝내는 감성 치트키 떴다!"** |
+| **Body** | 3초~10초 | 침실, 원룸, 야외를 자유롭게 이동하는 '메가자이언트 삼탠바이미'의 모습과 43인치 대화면 OTT 구동 화면 교차 편집 | **"선 따윈 필요 없어! 집 안 어디든 뒹굴며 넷플릭스 정주행 가능한 삼탠바이미 세트!"** |
+| **Climax** | 10초~13초 | 가성비 가격 텍스트(14만 원대)가 쾅 하고 터지는 효과음과 함께 다양한 라인업(QLED, 무선 등) 빠르게 스쳐 지나감 | **"가격은 10만 원대 초반부터! 품절 되기 전에 서두르세요!"** |
+| **Call to Action (CTA)** | 13초~15초 | 프로필 링크 또는 고정 댓글창을 손가락으로 가리키는 모션 | **"지금 바로 아래 링크에서 확인하세요!"** |
 
-#### [3컷] 메인 상품 2 (화질 끝판왕 43인치 프리미엄)
-* **화면 텍스트:** "타협 없는 압도적 화질 🔥 4K UHD QLED '프리미엄 43인치 홈시네마 세트'"
-* **Midjourney 프롬프트:**
-  > *A luxurious modern living room or spacious master bedroom, large 43-inch 4K smart TV on a sturdy premium white movable stand, displaying a stunning ultra-hd nature documentary, cinematic atmosphere, elegant interior, dramatic lighting, 8k --ar 4:5 --v 6.0*
+---
 
-#### [4컷] 아웃트로 & CTA
-* **화면 텍스트:** "내 방의 완벽한 변신 🛒 예산별 추천 라인업 & 최저가 정보는 프로필 링크 확인!"
+### 🎨 2. 인스타그램 카드뉴스 4컷 (이미지 프롬프트 포함)
+
+#### [1컷] 시선 강탈 훅 (Hook)
+* **카드 텍스트:** "캠핑장 불멍만 하니? 요즘 힙한 사람들은 이걸로 홈시네마 만든다!"
 * **Midjourney 프롬프트:**
-  > *A stylish lifestyle flat lay shot of modern home tech accessories, smartphone displaying shopping cart, aesthetic pastel background, clean typography layout space, high-end commercial photography, 8k --ar 4:5 --v 6.0*
+  > A cozy and aesthetic campsite at night, glowing warm camping lanterns, a modern portable smart TV screen standing outdoors playing a cinematic movie, starry night sky, high-end lifestyle photography, photorealistic, 8k, cinematic lighting --ar 4:5 --v 6.0
+
+#### [2컷] 메인 리뷰 상품 1 (가성비 끝판왕)
+* **카드 텍스트:** 
+  * **메가자이언트 삼탠바이미 SET (24인치)**
+  * "10만 원대 초반! 원룸·침실 공간 제약 없는 압도적 가성비"
+* **Midjourney 프롬프트:**
+  > A sleek 24-inch portable smart TV on a minimalist white movable stand, placed in a cozy modern small bedroom, warm lighting, aesthetic interior design, clean background, high-resolution product photography --ar 4:5 --v 6.0
+
+#### [3컷] 메인 리뷰 상품 2 (대화면 프리미엄)
+* **카드 텍스트:** 
+  * **위드라이프 구글 43인치 스마트TV 세트**
+  * "구글 OS 탑재! 넷플릭스·유튜브 최적화 대화면 홈시네마"
+* **Midjourney 프롬프트:**
+  > A large 43-inch smart TV on a rolling stand in a spacious bright living room, displaying a vibrant Netflix screen, cozy sofa, indoor plants, modern interior design, photorealistic, natural sunlight --ar 4:5 --v 6.0
+
+#### [4컷] 추가 추천 및 CTA (마무리)
+* **카드 텍스트:** 
+  * "QLED부터 무선 배터리까지! 나에게 딱 맞는 무빙 TV 찾기"
+  * "✨ 프로필 링크 및 본문에서 최저가 확인하기!"
+* **Midjourney 프롬프트:**
+  > Various modern portable TVs and smart displays arranged stylishly in a bright minimalist showroom, pastel tones, trendy lifestyle, high-end electronic catalog style, 8k --ar 4:5 --v 6.0
