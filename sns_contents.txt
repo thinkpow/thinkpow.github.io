@@ -1,53 +1,47 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-제공해주신 블로그 포스팅 내용을 바탕으로 도파민을 폭발시킬 15초 숏폼 스크립트와 인스타그램 카드뉴스 4컷 세트를 기획했습니다.
+### 1. 유튜브 쇼츠/틱톡용 15초 스크립트 (도파민 폭발 훅 강제 포함)
 
----
+* **영상 길이:** 15초
+* **타겟:** 원룸 자취러, 침대 누워서 넷플릭스 보는 집순이/집돌이
+* **BGM:** 트렌디하고 빠른 비트의 힙합/Lo-Fi 댄스 트랙
 
-### 1. 유튜브 쇼츠 / 틱톡 15초 숏폼 스크립트
-
-* **타겟:** 캠핑 감성과 집콕 라이프를 모두 챙기고 싶어 하는 2030 혼족 및 캠퍼
-* **연출 콘셉트:** 빠르고 자극적인 화면 전환 + 공감을 유발하는 직설적 화법
-
-| 시간 | 화면/자막 (Visual) | 오디오/대사 (Audio) |
+| 시간 | 화면 구성 및 자막 (Visual & Text) | 음성 대사 (Voice Over) |
 | :--- | :--- | :--- |
-| **0초~3초 (Hook)** | 텐트 안에서 랜턴 대신 스마트폰을 보며 한숨 쉬는 모습 / **자막: "캠핑 가서 폰만 볼 거야? 텐트 안에서 넷플릭스 보는 법!"** | "캠핑 가서 폰 화면만 작게 볼 거예요? 야외에서 넷플릭스 보는 법, 딱 15초만 들어요!" |
-| **3초~10초 (Body)** | 위드라이프 32인치 TV와 무빙큐빅스 무선 삼탠바이미 연출 컷 번갈아 등장 / **자막: "선 끊고 어디든 이동! 삼탠바이미 끝판왕"** | "원룸은 물론, 캠핑장까지 선 하나 없이 끌고 다니는 무선 삼탠바이미! QLED 화질로 극장 그냥 처박았고요~" |
-| **10초~15초 (CTA)** | 가격 강조 자막 및 프로필 링크 아이콘 / **자막: "가격 대박! 프로필 링크 확인!"** | "이 스펙에 이 가격, 진짜 후회하기 전에 고정댓글 링크 당장 확인해요!" |
+| **00:00 - 00:03** *(Hook)* | 침대에 누워 천장 보며 한숨 쉬는 모습. <br>⚡화면 번쩍! **"TV 고정해둔 사람 바보임?"** 대형 자막 팝업 | "아직도 거실에 TV 박아두고 사세요? 진짜 바보밍!" |
+| **00:03 - 00:09** | 침대 옆, 주방, 욕실 앞까지 이동식 스탠드를 밀고 다니며 넷플릭스를 보는 다이내믹한 컷들. <br>✨ **10만 원대 초가성비!** 자막 | "침대에서 보다 요리할 때 주방으로, 캠핑장까지 끌고 가는 '삼탠바이미' 하나면 끝!" |
+| **00:09 - 00:15** *(CTA)* | 깔끔한 화이트 인테리어 방 속 32인치 QLED 화면 줌인. <br>👆 **"고정 댓글 링크 확인!"** 자막 및 화살표 | "화질부터 감성까지 완벽한데 가격은 반값? 품절되기 전에 지금 바로 확인해봐!" |
 
 ---
 
-### 2. 인스타그램 카드뉴스 4컷 세트
+### 2. 인스타그램 카드뉴스 4컷 기획 및 이미지 프롬프트
 
-#### [1컷] 오프닝 훅 (Hook)
-* **카드 텍스트:** 
-  > "캠핑 갔는데 스마트폰만 보실 건가요? ⛺️"
-  > 감성과 실용성 모두 잡은 역대급 아웃도어 & 실내 꿀템 총정리!
+#### **[컷 1] 오프닝 훅 (Attention)**
+* **화면 텍스트:** 
+  "침대에서 넷플릭스 보는데 거실 TV가 너무 멀다고?"
+  공간의 한계를 없애는 마법의 아이템!
 * **Midjourney 프롬프트:**
-  > `A cozy camping tent interior at night, glowing vintage camping lanterns creating warm romantic lighting, a sleek modern portable white smart TV placed inside showing vibrant colors, cinematic mood, hyper-realistic, 8k, shot on 35mm lens, photorealistic --ar 4:5 --v 6.0`
+  > A cozy modern bedroom in South Korea, a person lying comfortably in bed watching a sleek portable smart TV on a rolling stand, warm ambient lighting, cinematic mood, 8k, photorealistic --ar 4:5 --v 6.0
 
-#### [2컷] 메인 상품 1 (가성비 스마트 TV)
-* **카드 텍스트:**
-  > **[TOP 1] 위드라이프 구글 스마트 32인치 TV (220,000원)**
-  > - 에너지 1등급 최신형 안드로이드 고화질 TV
-  > - 넷플릭스·유튜브 OTT 바로 시청 가능!
-  > - 좁은 공간도 완벽한 나만의 영화관으로 변신
+#### **[컷 2] 메인 1위 소개 (The Best Value)**
+* **화면 텍스트:**
+  [메가자이언트 삼탠바이미 24인치]
+  압도적 가성비! 10만 원대 초반으로 누리는 나만의 영화관
+  (침실, 원룸, 캠핑 감성 텐트까지 완벽 호환)
 * **Midjourney 프롬프트:**
-  > `A minimalist white 32-inch smart TV on a clean stand inside a cozy Scandinavian style bedroom, soft warm ambient lighting, highly detailed interior design, photorealistic, commercial product photography --ar 4:5 --v 6.0`
+  > A minimalist studio apartment interior featuring a compact 24-inch smart TV on a black movable stand, clean aesthetic, cozy lighting, hyper-detailed, interior design magazine style --ar 4:5 --v 6.0
 
-#### [3컷] 메인 상품 2 (프리미엄 무선 삼탠바이미)
-* **카드 텍스트:**
-  > **[TOP 2] 무빙큐빅스 무선 삼탠바이미 화이트에디션 (425,360원)**
-  > - 전원 코드 걱정 없는 무선 배터리 내장형(Air)
-  > - 생생한 QLED 고화질 패널 탑재
-  > - 침실, 거실, 주방 어디든 내 맘대로 이동!
+#### **[컷 3] 메인 2위 소개 (Premium Pick)**
+* **화면 텍스트:**
+  [스카이뷰 화이트에디션 QLED 32인치]
+  화질과 인테리어 감성을 동시에!
+  방 안을 순식간에 감성 카페로 바꿔주는 화이트 픽 ✨
 * **Midjourney 프롬프트:**
-  > `A trendy white wireless portable smart monitor on a rolling stand positioned next to a comfortable sofa in a modern bright living room, luxury interior style, natural sunlight streaming through the window, photorealistic --ar 4:5 --v 6.0`
+  > A bright aesthetic white-themed room interior, a sleek 32-inch white smart TV on a minimalist rolling stand, soft natural sunlight streaming through a window, trendy lifestyle photography --ar 4:5 --v 6.0
 
-#### [4컷] CTA (Call to Action)
-* **카드 텍스트:**
-  > "내 예산과 라이프스타일에 딱 맞는 선택은?"
-  > 43인치 대화면부터 10만 원대 초가성비 세트까지!
-  > 👉 **자세한 상품 정보와 최저가 확인은 프로필 링크를 확인하세요!**
+#### **[컷 4] Call to Action (CTA)**
+* **화면 텍스트:**
+  "품절 임박! 내 방을 바꿀 최저가 기회"
+  👉 실시간 할인가 및 상세 스펙은 [프로필 링크 / 고정 댓글] 확인!
 * **Midjourney 프롬프트:**
-  > `A stylish flat lay of various camping and smart home gadgets on a clean wooden table, warm sunlight, modern aesthetic, high-end product curation style, 8k resolution, professional photography --ar 4:5 --v 6.0`
+  > A stylish minimalist room setup with a glowing smart TV displaying a vibrant movie scene, cozy atmosphere, glowing neon hints, modern lifestyle, high-end commercial photo --ar 4:5 --v 6.0
