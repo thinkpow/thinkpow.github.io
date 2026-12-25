@@ -1,41 +1,54 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-제공해주신 블로그 포스팅(삼탠바이미 이동식 스마트TV 베스트 5)을 바탕으로 도파민 폭발 15초 숏폼 스크립트와 인스타그램 카드뉴스 4컷 프레임을 기획했습니다.
+제공해주신 '삼탠바이미(이동식 TV 거치대 세트)' 블로그 포스팅을 바탕으로, 도파민이 폭발하는 15초 숏폼 스크립트와 인스타그램 카드뉴스 프레임을 기획했습니다.
 
 ---
 
-# 📺 1. 유튜브 쇼츠 / 틱톡 15초 숏폼 스크립트
+### 🎬 1. 유튜브 쇼츠 / 틱톡용 15초 스크립트 (대사 중심)
 
-* **장르/톤:** 트렌디, 공감 유발, 시선 강탈
-* **목표:** 첫 3초 안에 시청자 이탈 막기 + 구매 링크 클릭 유도
+* **[0:00~0:03] 훅 (Hook) - 시선 강탈**
+  * **화면 연출:** 침대에 누워있는 사람 위로 거침없이 이동하는 4K 대형 TV 화면이 클로즈업됨.
+  * **자막:** "침대에서 넷플릭스 보려고 TV 위치 바꿨다고? 미쳤어?!"
+  * **나레이션(효과음 쾅!):** "집 안 어디든 나만의 영화관이 된다고? 이래서 다들 삼탠바이미 사는 거였어?!"
 
-| 구간 | 시간 | 화면 연출 (Visual) | 대사 및 효과음 (Audio) |
-| :---: | :---: | :--- | :--- |
-| **Hook** | **00~03초** | 침대에 누워 스마트폰 보던 사람이 갑자기 경악하며 화면을 가리키는 밈(Meme) 연출 + 화면에 거대한 **"너 아직도 TV 고정해둠?"** 자막 팝업 | **"(효과음: 삐비빅!) 아니, 아직도 TV를 벽에 박아두고 산다고?!"** |
-| **Problem** | **03~08초** | 거실에서 침실로, 침실에서 주방으로 화면을 슥슥 밀고 다니는 '삼탠바이미'의 실제 사용 모습 빠르게 교차 편집 | "침대에선 넷플릭스, 요리할 땐 레시피! 집안 어디든 내 맘대로 끌고 다니는 삼탠바이미 모르면 진심 손해임!" |
-| **Solution** | **08~12초** | 가성비 끝판왕 '위드라이프 43인치'와 선 없는 자유 '무빙큐빅스' 제품 컷 등장 | "43인치 대화면에 구글 TV까지 탑재됐는데, 가격은 3ㆍ실ㆍ화?! 선 걸릴 걱정 없는 무선 배터리 모델까지 완벽!" |
-| **CTA** | **12~15초** | "내 방 인테리어 떡상하는 법" 자막과 함께 프로필 링크 아이콘 강조 | **"올해 삶의 질 200% 올려줄 베스트 5 제품, 지금 바로 댓글 링크에서 확인해!"** |
+* **[0:03~0:10] 전개 (Body) - 핵심 소구점 타격**
+  * **화면 연출:** 10만 원대 가성비 24인치 블랙 세트와 43인치 4K 프리미엄 세트가 번갈아 슥슥 이동하는 모습.
+  * **나레이션:** "10만 원대로 원룸 침실부터 주방까지 맘대로 끌고 다니는 가성비 끝판왕! 화질 목숨 거는 분들은 4K QLED 대화면까지 완벽 세팅 완료!"
+
+* **[0:10~0:15] CTA (Call to Action) - 구매 유도**
+  * **화면 연출:** 고정된 TV를 답답해하며 스마트폰으로 주문하는 제스처 + 구매 링크 배너 팡파레.
+  * **나레이션:** "고정된 TV 답답했지? 품절되기 전에 댓글 링크로 당장 확인해!"
 
 ---
 
-# 📱 2. 인스타그램 카드뉴스 4컷 (텍스트 & Midjourney 프롬프트)
+### 🎨 2. 인스타그램 카드뉴스 4컷 (텍스트 & Midjourney 영문 프롬프트)
 
-### [1컷] 타이틀: 시선 집중 훅 💥
-* **이미지 텍스트:** "아직도 TV를 한 곳에 박아두고 쓰세요?" / 침실과 거실을 바꿀 단 하나의 가전
-* **Midjourney Prompt:** 
-  > A modern, cozy minimalist bedroom at night, a sleek white movable smart TV on a rolling stand next to the bed, warm ambient lighting, highly detailed, photorealistic, interior design magazine style, cinematic lighting --ar 4:5 --v 6.0
+#### **[1컷] 후킹 & 문제 제기**
+* **화면 텍스트:** 
+  * "아직도 TV 거실에 박아두니?"
+  * "집 안 어디든 끌고 가는 2026년 대세 아이템"
+* **Midjourney 영문 프롬프트:**
+  > A cozy modern bedroom interior with a stylish mobile TV stand smoothly rolling next to a comfortable bed, warm ambient lighting, cinematic, photorealistic, 8k, interior design magazine style --ar 4:5 --v 6.0
 
-### [2컷] 메인 추천 1: 가성비 & 대화면 🍿
-* **이미지 텍스트:** [위드라이프 구글 43인치 스마트TV] / 43인치 대화면 + 구글 OS 탑재! 영화관이 내 방으로 (37만 원대)
-* **Midjourney Prompt:** 
-  > A stylish studio apartment living room, a large 43-inch smart TV on a clean white mobile stand displaying a vibrant Netflix movie scene, cozy sofa, aesthetic interior, soft sunlight coming through the window, 8k resolution, commercial photography --ar 4:5 --v 6.0
+#### **[2컷] 메인 리뷰 1위 (가성비 종결자)**
+* **화면 텍스트:**
+  * "10만 원대 미친 가성비!"
+  * "메가자이언트 삼탠바이미 24인치"
+  * "원룸, 침실, 주방 어디든 찰떡 배치"
+* **Midjourney 영문 프롬프트:**
+  > A minimalist small studio apartment kitchen with a compact black 24-inch movable smart TV stand, clean and tidy, bright natural sunlight, modern lifestyle, commercial product photography --ar 4:5 --v 6.0
 
-### [3컷] 메인 추천 2: 무선의 자유 프리미엄 ✨
-* **이미지 텍스트:** [무빙큐빅스 QLED 화이트에디션] / 선 걸림 ZERO! 자체 배터리로 집안 어디든 이동 (42만 원대)
-* **Midjourney Prompt:** 
-  > A bright modern kitchen with an aesthetic white movable smart TV rolling nearby, displaying a cooking recipe video, clean Scandinavian interior design, natural morning light, high-end lifestyle photography --ar 4:5 --v 6.0
+#### **[3컷] 메인 리뷰 2위 (프리미엄 홈시네마)**
+* **화면 텍스트:**
+  * "화질에 진심이라면? 4K UHD QLED"
+  * "와이드뷰 43인치 대화면 홈시네마"
+  * "거실을 영화관으로 바꾸는 압도적 스펙"
+* **Midjourney 영문 프롬프트:**
+  > A luxury spacious living room with a large 43-inch 4K QLED movable TV display showing a stunning cinematic movie scene, premium modern interior design, moody and atmospheric lighting --ar 4:5 --v 6.0
 
-### [4컷] 마무리 & CTA 🛒
-* **이미지 텍스트:** 예산별 베스트 5 총정리 / 💡 내 방에 딱 맞는 삼탠바이미 찾기 👉 프로필 링크 확인!
-* **Midjourney Prompt:** 
-  > A clean grid layout showing three different modern portable smart TVs in various interior backgrounds, minimalist aesthetic, product showcase, pastel tones, professional commercial lighting --ar 4:5 --v 6.0
+#### **[4컷] CTA (행동 유도)**
+* **화면 텍스트:**
+  * "내 방을 영화관으로 만드는 가장 빠른 방법"
+  * "지금 바로 프로필 링크에서 스펙 비교 & 최저가 확인!"
+* **Midjourney 영문 프롬프트:**
+  > A sleek mobile TV stand with a bright glowing screen displaying a shopping cart icon, pastel-toned modern living space, clean aesthetic, 3D render, high-end commercial vibe --ar 4:5 --v 6.0
