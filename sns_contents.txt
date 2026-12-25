@@ -1,54 +1,44 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-제공해주신 '삼탠바이미(이동식 TV 거치대 세트)' 블로그 포스팅을 바탕으로, 도파민이 폭발하는 15초 숏폼 스크립트와 인스타그램 카드뉴스 프레임을 기획했습니다.
+제공해주신 블로그 포스팅 내용을 바탕으로, 도파민이 폭발하는 15초 숏폼 스크립트와 시선을 사로잡는 인스타그램 카드뉴스 4컷 세트를 기획했습니다.
 
 ---
 
-### 🎬 1. 유튜브 쇼츠 / 틱톡용 15초 스크립트 (대사 중심)
+### 🎬 1. 유튜브 쇼츠 / 틱톡용 15초 숏폼 스크립트
 
-* **[0:00~0:03] 훅 (Hook) - 시선 강탈**
-  * **화면 연출:** 침대에 누워있는 사람 위로 거침없이 이동하는 4K 대형 TV 화면이 클로즈업됨.
-  * **자막:** "침대에서 넷플릭스 보려고 TV 위치 바꿨다고? 미쳤어?!"
-  * **나레이션(효과음 쾅!):** "집 안 어디든 나만의 영화관이 된다고? 이래서 다들 삼탠바이미 사는 거였어?!"
+* **장르/분위기:** 초고속 정보 전달, 자취생/인테리어 공감형, 위트 있는 톤앤매너
+* **예상 러닝타임:** 15초
 
-* **[0:03~0:10] 전개 (Body) - 핵심 소구점 타격**
-  * **화면 연출:** 10만 원대 가성비 24인치 블랙 세트와 43인치 4K 프리미엄 세트가 번갈아 슥슥 이동하는 모습.
-  * **나레이션:** "10만 원대로 원룸 침실부터 주방까지 맘대로 끌고 다니는 가성비 끝판왕! 화질 목숨 거는 분들은 4K QLED 대화면까지 완벽 세팅 완료!"
-
-* **[0:10~0:15] CTA (Call to Action) - 구매 유도**
-  * **화면 연출:** 고정된 TV를 답답해하며 스마트폰으로 주문하는 제스처 + 구매 링크 배너 팡파레.
-  * **나레이션:** "고정된 TV 답답했지? 품절되기 전에 댓글 링크로 당장 확인해!"
+| 구간 | 화면 연출 및 자막 (Visual & Text) | 나레이션 / 대사 (Voice Over) |
+| :--- | :--- | :--- |
+| **0초~3초 (Hook)** | **[시선 강탈 훅]** 침대에 누워 발로 TV 화면을 툭툭 치는 자취방 여자/남자 모습. 화면 중앙에 거대한 붉은색 자막: **"설치고생 끝! TV 끌고 다니는 법?"** | "방 바꿀 때마다 TV 선 뽑다가 허리 나간 사람? 🛑 잠깐 스톱!" |
+| **3초~10초 (Problem & Solution)** | 거실, 침실, 주방으로 자유롭게 이동식 TV(삼탠바이미)를 끌고 다니는 모습. (자막: *10만 원대 가성비 / 넷플릭스 뚝딱*) | "이제 TV가 알아서 네 방을 찾아와! 10만 원대로 침실부터 주방까지 싹 다 끌고 다니는 삼탠바이미 세트!" |
+| **10초~15초 (Call to Action)** | 다양한 제품 비교 컷과 함께 프로필 링크 아이콘 팡파레 효과. (자막: *역대급 최저가! 프로필 링크 클릭!*) | "원룸용 가성비부터 거실용 영화관 세트까지! 남들 다 사는 최저가 정보, 프로필 링크에서 확인해!" |
 
 ---
 
-### 🎨 2. 인스타그램 카드뉴스 4컷 (텍스트 & Midjourney 영문 프롬프트)
+### 🎨 2. 인스타그램 카드뉴스 4컷 (이미지 프롬프트 포함)
 
-#### **[1컷] 후킹 & 문제 제기**
-* **화면 텍스트:** 
-  * "아직도 TV 거실에 박아두니?"
-  * "집 안 어디든 끌고 가는 2026년 대세 아이템"
+#### [1컷] 공감 유발 및 문제 제기 (Hook)
+* **이미지 텍스트:** 
+  > 방 구조 바꿀 때마다 TV 선 뽑느라 고생하셨죠?
 * **Midjourney 영문 프롬프트:**
-  > A cozy modern bedroom interior with a stylish mobile TV stand smoothly rolling next to a comfortable bed, warm ambient lighting, cinematic, photorealistic, 8k, interior design magazine style --ar 4:5 --v 6.0
+  > A frustrated young Korean woman sitting on the floor in a messy studio apartment, holding a tangled TV cable, sighing, modern interior design, warm lighting, photorealistic, 8k, aspect ratio 1:1 --v 6.0
 
-#### **[2컷] 메인 리뷰 1위 (가성비 종결자)**
-* **화면 텍스트:**
-  * "10만 원대 미친 가성비!"
-  * "메가자이언트 삼탠바이미 24인치"
-  * "원룸, 침실, 주방 어디든 찰떡 배치"
-* **Midjourney 영문 프롬프트:**
-  > A minimalist small studio apartment kitchen with a compact black 24-inch movable smart TV stand, clean and tidy, bright natural sunlight, modern lifestyle, commercial product photography --ar 4:5 --v 6.0
+#### [2컷] 해결책 제시 (삼탠바이미 등장)
+* **이미지 텍스트:** 
+  > 내 손길이 닿는 곳 어디나! 삼탠바이미 이동식 TV 세트
+* **Midjourney 영um 프롬프트:**
+  > A sleek and modern movable TV stand (Samstandbami) smoothly gliding across a minimalist wooden floor in a cozy bedroom, bright daylight, high-end interior styling, cinematic composition, photorealistic --v 6.0
 
-#### **[3컷] 메인 리뷰 2위 (프리미엄 홈시네마)**
-* **화면 텍스트:**
-  * "화질에 진심이라면? 4K UHD QLED"
-  * "와이드뷰 43인치 대화면 홈시네마"
-  * "거실을 영화관으로 바꾸는 압도적 스펙"
+#### [3컷] 메인 추천 상품 소개 (가성비 & 대화면)
+* **이미지 텍스트:** 
+  > 📌 원룸 필수 가성비 14만 원대 VS 거실 영화관 43인치 스마트 세트
 * **Midjourney 영문 프롬프트:**
-  > A luxury spacious living room with a large 43-inch 4K QLED movable TV display showing a stunning cinematic movie scene, premium modern interior design, moody and atmospheric lighting --ar 4:5 --v 6.0
+  > A split-screen mockup showcasing a compact 24-inch movable TV in a cozy tiny desk setup on the left, and a large 43-inch smart TV on a rolling stand in a stylish living room on the right, modern aesthetic, vivid colors, 8k --v 6.0
 
-#### **[4컷] CTA (행동 유도)**
-* **화면 텍스트:**
-  * "내 방을 영화관으로 만드는 가장 빠른 방법"
-  * "지금 바로 프로필 링크에서 스펙 비교 & 최저가 확인!"
+#### [4컷] 행동 유도 (CTA)
+* **이미지 텍스트:** 
+  > 실패 없는 삼탠바이미 BEST 5! 지금 프로필 링크에서 확인하세요 🛒
 * **Midjourney 영문 프롬프트:**
-  > A sleek mobile TV stand with a bright glowing screen displaying a shopping cart icon, pastel-toned modern living space, clean aesthetic, 3D render, high-end commercial vibe --ar 4:5 --v 6.0
+  > A cozy modern living room with a glowing smart TV on a movable stand showing Netflix, a cup of coffee on a table, soft ambient lighting, clean and aesthetic lifestyle photography, 'Link in Bio' concept, 8k --v 6.0
