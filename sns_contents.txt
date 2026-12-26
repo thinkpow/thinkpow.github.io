@@ -1,49 +1,64 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-### 1. 유튜브 쇼츠/틱톡용 15초 스크립트
-
-*(화면 시작: 어두운 캠핑장에서 깜빡이는 랜턴을 비추다가, 갑자기 압도적인 화질의 대형 무빙 TV 화면으로 휙 전환되는 쾌감 있는 컷)*
-
-* **[0:00~0:03] 훅 (Hook - 시선 강탈):** 
-  (화면을 확 끌어당기는 듯한 카메라 무빙과 함께 나레이션)
-  **"캠핑 가서 아직도 랜턴 불멍만 하세요? 요즘 힙한 사람들은 야외에서 '이거' 봅니다!"**
-
-* **[0:03~0:10] 전개 (Problem & Solution):**
-  (삼탠바이미 무빙 TV를 가리키며 가볍게 터치하는 모션)
-  **"랜턴 대신 감성 홈시네마! 삼성 패널 QLED 4K 화질로 캠핑장, 거실, 침실까지 내 마음대로 끌고 다니는 무빙 TV 세트!"**
-
-* **[0:10~0:15] CTA (행동 유도):**
-  (자연스럽게 웃으며 화면 속 링크를 가리킴)
-  **"전기세까지 아끼는 에너지 1등급! 품절되기 전에 댓글 링크 확인하세요!"**
+제공된 블로그 포스팅 내용을 바탕으로 제작한 도파민 폭발 15초 숏폼 대본과 인스타그램 카드뉴스 프레임워크입니다.
 
 ---
 
-### 2. 인스타그램 카드뉴스 4컷 & 미드저니 프롬프트
+# 🎬 1. 유튜브 쇼츠 / 틱톡 15초 숏폼 스크립트
 
-#### [1컷] 오프닝 훅 (Attention)
-* **카드 텍스트:** 
-  캠핑용 랜턴은 잠시 내려두세요! 🏕️
-  요즘 아웃도어/홈 인테리어 1순위 치트키
-* **Midjourney 프롬프트:**
-  > A cozy modern campsite at night, a glowing wireless smart TV on a rolling stand displaying a warm cinematic movie scene, surrounded by fairy lights and minimalist camping gear, aesthetic mood lighting, photorealistic, 8k resolution, cinematic lighting --ar 4:5 --v 6.0
+* **장르/분위기:** 초고속 정보 폭격, 공감 유발, 감성 인테리어
+* **타겟:** 침대 밖으로 나가기 귀찮은 집콕러, 자취러
 
-#### [2컷] 메인 소구점 1 - 가성비 & 32인치
-* **카드 텍스트:** 
-  방구석부터 캠핑장까지 가볍게! 💡
-  위드라이프 구글 스마트 32인치 TV (에너지 1등급)
-* **Midjourney 프롬프트:**
-  > A sleek white 32-inch smart TV on a minimalist white stand placed in a bright, cozy modern studio apartment, soft sunlight streaming through the window, clean aesthetic interior design, hyper-detailed, commercial product photography --ar 4:5 --v 6.0
+| 시간 | 화면 구성 및 자막 (Visual) | 오디오 / 대사 (Voice) |
+| :--- | :--- | :--- |
+| **0:00~0:03 (HOOK)** | 침대에 누워 스마트폰을 뚫어져라 보다가 목이 꺾인 사람의 리얼한 모습. 화면 중앙 **[빨간색 경고 자막: "침대에서 넷플릭스 볼 때 목 꺾이는 사람, 당장 정지!"]** | *(효과음: 찌릿- 삐익!)* <br>**"아직도 침대에서 스마트폰 들고 보다 손목 나가세요?"** |
+| **0:03~0:09 (Problem&Solution)** | 거실, 침실, 주방을 자유롭게 이동하는 화이트톤의 '삼탠바이미' 비주얼. 화면 전환 컷배프 폭발. | **"이거 하나면 거실이 영화관, 침실이 넷플릭스 꿀잠 스팟으로 변신!"** |
+| **0:09~0:12 (Detail)** | QLED 선명한 화질 클로즈업 + 깔끔한 무빙스탠드 바퀴 굴러가는 씬. | **"선명한 QLED 화질에 조립 필요 없는 올인원 세트까지!"** |
+| **0:12~0:15 (CTA)** | 가격(29만 원대) 강조 자막 및 손가락으로 아래 링크를 가리키는 모션. | **"삶의 질 200% 올려주는 삼탠바이미, 프로필 링크에서 초특가로 잡으세요!"** |
 
-#### [3컷] 메인 소구점 2 - 프리미엄 & 삼탠바이미 40인치
-* **카드 텍스트:** 
-  압도적인 QLED 4K 삼성 패널 화질 ✨
-  어디서나 나만의 영화관, 삼탠바이미 무빙 세트
-* **Midjourney 프롬프트:**
-  > A premium 40-inch QLED 4K smart TV on a movable white wheel stand in a luxury living room, displaying vibrant nature footage, upscale interior styling, warm ambient lighting, highly detailed --ar 4:5 --v 6.0
+---
 
-#### [4컷] CTA (Call to Action)
+# 🖼️ 2. 인스타그램 카드뉴스 4컷 세트
+
+### [1컷] 시선 강탈 타이틀 컷
 * **카드 텍스트:** 
-  품절 임박! 감성 라이프의 완성 🎬
-  지금 바로 프로필 링크에서 최저가 확인하기!
+  > 침대 밖은 위험해? 아니, 이제 **내가 있는 곳이 영화관이야!** 🍿
+  > *집콕 라이프 치트키, 삼탠바이미 BEST 5*
 * **Midjourney 프롬프트:**
-  > A cheerful person relaxing on a comfortable sofa in a modern aesthetic room, looking at a stylish mobile TV screen with a bright smile, cozy evening vibe, high-end lifestyle photography, 8k --ar 4:5 --v 6.0
+  > A cozy modern bedroom in South Korea, warm ambient lighting, a sleek white movable smart TV stand (Samtanzaimi) next to a comfortable bed, Netflix playing on the screen, cinematic lighting, photorealistic, interior design magazine style, 8k, --ar 4:5 --v 6.0
+
+---
+
+### [2컷] 메인 추천 1 - 스카이뷰 QLED
+* **카드 텍스트:**
+  > ✨ **감성 인테리어 끝판왕**
+  > 스카이뷰 QLED 삼탠바이미 32인치
+  > * 선명한 FHD QLED 패널
+  > * 깔끔한 화이트 에디션 & 올인원 구성
+  > * 💸 299,000원 ~
+* **Midjourney 프롬프트:**
+  > Minimalist bright living room, aesthetic interior, a premium white 32-inch smart TV on a rolling wheel stand, vibrant and clear QLED display showing a beautiful nature documentary, soft sunlight streaming through sheer curtains, high-end lifestyle product photography, --ar 4:5 --v 6.0
+
+---
+
+### [3컷] 메인 추천 2 - LG 스마트모니터 세트
+* **카드 텍스트:**
+  > 🏆 **믿고 쓰는 대기업 신뢰도**
+  > LG FHD 스마트 TV + 이동식 스탠드 세트
+  > * 안정적인 LG webOS 플랫폼
+  > * 견고한 베이직 스탠드 & 부드러운 이동성
+  > * 💸 417,900원 ~
+* **Midjourney 프롬프트:**
+  > Sleek and modern home office studio setup, a reliable brand smart TV monitor on a sturdy rolling stand, clean cable management, wooden flooring, cozy lighting, elegant aesthetic, commercial product shot, --ar 4:5 --v 6.0
+
+---
+
+### [4컷] CTA (행동 유도) 컷
+* **카드 텍스트:**
+  > "고민하는 사이 재고 마감!" 🏃‍♀️💨
+  > 
+  > 지금 바로 프로필 링크를 클릭해서
+  > **실시간 할인 혜택 & 최저가**를 확인하세요!
+  > *(쿠팡 파트너스 활동의 일환으로 수수료를 제공받을 수 있습니다)*
+* **Midjourney 프롬프트:**
+  > Flat lay composition of a smartphone showing a shopping app with glowing discount tags, surrounded by minimalist home decor items, pastel color palette, modern design, top-down view, 3d render style, --ar 4:5 --v 6.0
