@@ -1,47 +1,49 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-## 🎬 1. 유튜브 쇼츠 / 틱톡 15초 스크립트
+### 1. 유튜브 쇼츠/틱톡용 15초 스크립트
 
-* **장르/분위기:** 도파민 폭발, 자취방 인테리어 리얼 후기, 빠른 템포
-* **BGM:** 트렌디하고 중독성 있는 빠른 비트의 힙합/Lo-fi 릴스 음원
+*(화면 시작: 어두운 캠핑장에서 깜빡이는 랜턴을 비추다가, 갑자기 압도적인 화질의 대형 무빙 TV 화면으로 휙 전환되는 쾌감 있는 컷)*
 
-| 시간 | 화면 연출 (Visual) | 내레이션 / 대사 (Audio) |
-| :--- | :--- | :--- |
-| **00:00 - 00:03** *(Hook)* | 침대에 누워 스마트폰 보던 사람이 깜짝 놀라 벌떡 일어나는 밈(Meme) 연출. 화면 전환과 함께 거실에서 침실로 자유롭게 이동하는 43인치 무빙 TV 등장. | **"잠깐! 캠핑용 랜턴 살 돈으로 이거 안 사면 100% 후회합니다!"** |
-| **00:03 - 00:09** *(Body 1)* | 넷플릭스 대화면 화면 클로즈업 ➔ 에너지 소비효율 1등급 스티커 강조. | **"유튜브, 넷플릭스가 43인치 대화면에 에너지 1등급? 거치대 따로 살 필요 없이 세트로 끝!"** |
-| **00:09 - 00:13** *(Body 2)* | 화이트 감성의 거실과 침실을 부드럽게 이동하는 무빙 스탠드 모션. | **"거실이든 침실이든 내가 가는 곳이 곧 안방 극장이야!"** |
-| **00:13 - 00:15** *(Call to Action)* | 하단에 반짝이는 가격(37만 원대)과 '고정 댓글 확인' 자막 팝업. | **"이 가성비 실화냐? 프로필 링크에서 당장 확인해!"** |
+* **[0:00~0:03] 훅 (Hook - 시선 강탈):** 
+  (화면을 확 끌어당기는 듯한 카메라 무빙과 함께 나레이션)
+  **"캠핑 가서 아직도 랜턴 불멍만 하세요? 요즘 힙한 사람들은 야외에서 '이거' 봅니다!"**
 
----
+* **[0:03~0:10] 전개 (Problem & Solution):**
+  (삼탠바이미 무빙 TV를 가리키며 가볍게 터치하는 모션)
+  **"랜턴 대신 감성 홈시네마! 삼성 패널 QLED 4K 화질로 캠핑장, 거실, 침실까지 내 마음대로 끌고 다니는 무빙 TV 세트!"**
 
-## 📱 2. 인스타그램 카드뉴스 4컷 프롬프트
-
-### 📌 [1컷] Hook: 시선 강탈 도입부
-* **카드 텍스트:** 
-  > "캠핑용 랜턴보다 짜릿하다고? 🔥<br>방구석 감성 끝판왕 등판!"
-* **Midjourney 프롬프트:**
-  > A cozy, modern Korean bedroom at night, illuminated by the warm, cinematic glow of a stylish 43-inch movable smart TV on a white wheel stand playing a vibrant movie, aesthetic interior design, warm lighting, cozy atmosphere, photorealistic, 8k, --ar 4:5 --v 6.0
+* **[0:10~0:15] CTA (행동 유도):**
+  (자연스럽게 웃으며 화면 속 링크를 가리킴)
+  **"전기세까지 아끼는 에너지 1등급! 품절되기 전에 댓글 링크 확인하세요!"**
 
 ---
 
-### 📌 [2컷] Problem & Solution: 왜 캠핑 랜턴 대신 이걸?
+### 2. 인스타그램 카드뉴스 4컷 & 미드저니 프롬프트
+
+#### [1컷] 오프닝 훅 (Attention)
 * **카드 텍스트:** 
-  > "조립 스트레스 ZERO!<br>받자마자 누워서 넷플릭스 뚝딱 🍿"
+  캠핑용 랜턴은 잠시 내려두세요! 🏕️
+  요즘 아웃도어/홈 인테리어 1순위 치트키
 * **Midjourney 프롬프트:**
-  > A sleek white 43-inch smart TV on a minimalist rolling stand positioned next to a comfortable unmade bed, soft morning sunlight streaming through a window, minimalist lifestyle, high-end interior, photorealistic, cinematic lighting, --ar 4:5 --v 6.0
+  > A cozy modern campsite at night, a glowing wireless smart TV on a rolling stand displaying a warm cinematic movie scene, surrounded by fairy lights and minimalist camping gear, aesthetic mood lighting, photorealistic, 8k resolution, cinematic lighting --ar 4:5 --v 6.0
 
----
-
-### 📌 [3컷] Core Feature: 압도적인 스펙 요약
+#### [2컷] 메인 소구점 1 - 가성비 & 32인치
 * **카드 텍스트:** 
-  > "✨ 가성비 포인트 TOP 2<br>1️⃣ 43인치 대화면 + 에너지 1등급<br>2️⃣ 30만 원대 믿기지 않는 갓성비!"
+  방구석부터 캠핑장까지 가볍게! 💡
+  위드라이프 구글 스마트 32인치 TV (에너지 1등급)
 * **Midjourney 프롬프트:**
-  > Close up of a premium white QLED 4K smart TV screen displaying stunning vibrant nature scenery, elegant minimalist aesthetic room background, soft pastel tones, high-end product photography style, 8k resolution, --ar 4:5 --v 6.0
+  > A sleek white 32-inch smart TV on a minimalist white stand placed in a bright, cozy modern studio apartment, soft sunlight streaming through the window, clean aesthetic interior design, hyper-detailed, commercial product photography --ar 4:5 --v 6.0
 
----
-
-### 📌 [4컷] Call to Action: 구매 유도
+#### [3컷] 메인 소구점 2 - 프리미엄 & 삼탠바이미 40인치
 * **카드 텍스트:** 
-  > "내 방을 영화관으로 만드는 가장 완벽한 방법!<br>👉 지금 바로 프로필 링크 확인하기!"
+  압도적인 QLED 4K 삼성 패널 화질 ✨
+  어디서나 나만의 영화관, 삼탠바이미 무빙 세트
 * **Midjourney 프롬프트:**
-  > A stylish young woman relaxing on a cozy sofa, looking happily at a large movable white smart TV displaying a cozy fireplace video, warm ambient lighting, aesthetic living room, interior design magazine style, photorealistic, --ar 4:5 --v 6.0
+  > A premium 40-inch QLED 4K smart TV on a movable white wheel stand in a luxury living room, displaying vibrant nature footage, upscale interior styling, warm ambient lighting, highly detailed --ar 4:5 --v 6.0
+
+#### [4컷] CTA (Call to Action)
+* **카드 텍스트:** 
+  품절 임박! 감성 라이프의 완성 🎬
+  지금 바로 프로필 링크에서 최저가 확인하기!
+* **Midjourney 프롬프트:**
+  > A cheerful person relaxing on a comfortable sofa in a modern aesthetic room, looking at a stylish mobile TV screen with a bright smile, cozy evening vibe, high-end lifestyle photography, 8k --ar 4:5 --v 6.0
