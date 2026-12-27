@@ -1,65 +1,43 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-# ⚡ 도파민 폭발 숏폼 & 인스타그램 카드뉴스 기획안
+도파민 폭발 15초 숏폼과 시선을 사로잡는 인스타그램 카드뉴스 기획안입니다.
 
 ---
 
-## 🎬 1. 유튜브 쇼츠 / 틱톡용 15초 숏폼 스크립트
+# 🚀 1. 유튜브 쇼츠/틱톡용 15초 스크립트 (도파민 훅 적용)
 
-* **영상 제목:** 콘센트 뽑고 야외로 도망쳐! 1분 만에 홈시네마 만드는 법 (feat. 삼탠바이미)
-* **총 분량:** 15초 (초고속 도파민 훅 적용)
+* **영상 포맷:** 9:16 세로형 쇼츠
+* **목표:** 첫 3초 안에 스마트폰을 들고 누워있는 시청자의 공감을 사로잡아 이탈률 방지 및 구매 링크 클릭 유도
 
-| 시간 | 화면 연출 (Visual) | 대사 / 오디오 (Audio) | 자막 포인트 (Text Overlay) |
+| 구간 | 시간 | 화면 연출 (Visual) | 대사 및 효과음 (Audio / Text) |
 | :--- | :--- | :--- | :--- |
-| **00~03초 (Hook)** | 캠핑장에 덩그러니 놓인 TV. 전원선이 없는데 넷플릭스가 켜짐! 깜짝 놀라며 화면 클로즈업. | **"잠깐, 콘센트도 없는 캠핑장에 TV가 왜 켜져 있어?!"** | **[선 없는 TV의 충격 실화]** (강렬한 레드/옐로우 자막) |
-| **03~08초 (Problem/Solution)** | 거실에서 테라스로, 테라스에서 캠핑장으로 스르륵 밀고 나가는 무빙스탠드 씬. | **"거실, 침실은 기본! 야외 테라스까지 무선으로 끌고 다니는 삼탠바이미 세트!"** | **방구석 1열이 야외로?! 🚀** |
-| **08~12초 (Benefits)** | 구글 안드로이드 넷플릭스 구동 화면 및 QLED 화질 줌인. | **"배터리 내장으로 선 꼬임 제로! 넷플릭스랑 유튜브가 그냥 다이렉트야!"** | **배터리 내장 🔋 무선 끝판왕** |
-| **12~15초 (Call-to-Action)** | 프로필 링크나 고정 댓글을 손가락으로 가리키는 모션. | **"품절되기 전에 아래 링크에서 당장 확인해!"** | **👉 지금 특가로 득템하기!** |
+| **🔥 Hook** | **0~3초** | 침대에 누워 거북목으로 스마트폰 보다가 인상 찌푸리는 모습 (화면 번쩍임 효과) | **[나레이션]** "거북목으로 폰 그만 봐라! 침실이 영화관 되는 거 몰라?"<br>*(효과음: 쨍그랑! 삐뽀삐뽀 경고음)* |
+| **💥 Core** | **3~10초** | 화이트톤 깔끔한 방, '삼탠바이미'를 손으로 슥 끌고 와서 침대 옆에 착 배치하는 쾌감 넘치는 컷 | **[나레이션]** "이동식 무빙스탠드에 QLED 화질까지? 넷플릭스 폼 미쳤다!"<br>*(텍스트 자막: 30만 원대 가성비 끝판왕)* |
+| **⚡ Call to Action** | **10~15초** | 누워서 팝콘 먹으며 대형 화면으로 OTT를 즐기는 여유로운 모습 + 구매 링크 pointing 애니메이션 | **[나레이션]** "거실, 침실 어디든 굴려~ 품절되기 전에 고고!"<br>*(자막: 프로필 링크에서 최저가 확인!)* |
 
 ---
 
-## 📱 2. 인스타그램 카드뉴스 4컷 기획 및 이미지 프롬프트
+# 🎨 2. 인스타그램 카드뉴스 4컷 기획 & 미드저니 프롬프트
 
-### [제 1컷] 오프닝 & 시선 강탈 훅
-* **이미지 컨셉:** 감성적인 캠핑 텐트 안에서 넷플릭스를 시청하는 세련된 무선 이동식 TV의 모습. 따뜻한 조명과 아웃도어 분위기.
-* **Midjourney Prompt:**
-  > A modern wireless movable smart TV placed inside a cozy outdoor camping tent at dusk, warm string lights, playing a vibrant movie on screen, cinematic lighting, photorealistic, 8k resolution, trendy lifestyle photography --ar 4:5 --v 6.0
-* **카드 텍스트:** 
-  > **"캠핑장 갈 때 TV 들고 가본 사람?"**
-  > 선 꽂을 곳 없다고 포기했던 야외 영화관, 이제 현실이 됩니다! 🏕️✨
+> **💡 이미지 공통 스타일 지침 (Midjourney Style Guide):**
+> `Clean interior, minimalist aesthetic, cozy modern bedroom, warm lighting, photorealistic, 8k resolution, --ar 4:5 --v 6.0`
 
----
+### 컷 1: [Hook 컷 - 문제 제기]
+* **화면 텍스트:** "아직도 침대에서 고개 아프게 스마트폰 들고 있니? 📱💥"
+* **미드저니 프롬프트:** 
+  > `A person lying in a cozy modern bed at night, holding a smartphone at an awkward angle, dark room with a glowing smartphone screen reflecting on their face, frustration, minimalist bedroom interior, photorealistic, 8k, cinematic lighting --ar 4:5 --v 6.0`
 
-### [제 2컷] 메인 추천 1 - 거실 & 야외 테라스 완벽 호환 (43인치)
-* **이미지 컨셉:** 시원하게 넓은 43인치 대화면 스마트 TV가 거실 창가에 세워져 있는 모던하고 깔끔한 인테리어 컷.
-* **Midjourney Prompt:**
-  > A sleek 43-inch smart TV on a rolling white movable stand in a modern minimalist living room, bright natural sunlight, premium interior design, high-end home appliance catalog style --ar 4:5 --v 6.0
-* **카드 텍스트:** 
-  > **🔥 43인치 가성비 끝판왕 삼탠바이미**
-  > - 거실부터 넓은 테라스까지 자유로운 이동!
-  > - 구글 안드로이드 OS 탑재 (넷플릭스/유튜브 바로 실행)
-  > - 에너지 소비효율 1등급으로 전기세 걱정 뚝!
+### 컷 2: [Solution 컷 - 제품 등장]
+* **화면 텍스트:** "인테리어 감성 폭발! 32인치 삼탠바이미 V3 세트 ✨"
+* **미드저니 프롬프트:**
+  > `A sleek white 32-inch smart TV on a movable wheel stand (Samsung style moving stand) placed neatly in a bright, aesthetic minimalist bedroom, sunlight streaming through sheer curtains, clean interior design, high-end lifestyle photography, 8k --ar 4:5 --v 6.0`
 
----
+### 컷 3: [Feature 컷 - 실용성 강조]
+* **화면 텍스트:** "거실, 침실, 주방 어디든 내 맘대로 굴린다! 🛏️➡️🛋️"
+* **미드저니 프롬프트:**
+  > `A modern movable smart TV stand being smoothly rolled across a clean wooden floor in a luxury apartment, bright living room background, motion blur effect on wheels, stylish home decor, commercial product photography, 8k --ar 4:5 --v 6.0`
 
-### [제 3컷] 메인 추천 2 - 선 없는 자유로움 (무선 배터리 탑재)
-* **이미지 컨셉:** 전원 케이블이 전혀 연결되지 않은 채 야외 정원에서 자유롭게 사용 중인 화이트 에디션 이동식 TV.
-* **Midjourney Prompt:**
-  > A clean white edition portable smart TV with a built-in battery standing wirelessly in a green garden patio, no power cords attached, sunny day, aesthetic lifestyle photography --ar 4:5 --v 6.0
-* **카드 텍스트:** 
-  > **🔋 프리미엄 Air 배터리 탑재형 (32인치)**
-  > - "콘센트 위치 때문에 못 둔다?" NO!
-  > - 전원 코드 제약 없는 완벽한 무선 라이프
-  > - QLED 고화질로 생생한 화질을 언제 어디서나!
-
----
-
-### [제 4컷] 마무리 & CTA (구매 유도)
-* **이미지 컨셉:** 스마트폰 화면을 보며 장바구니에 아이템을 담는 설레는 손길, 예쁜 패키지 가전 제품의 감성적인 클로즈업 컷.
-* **Midjourney Prompt:**
-  > A person holding a smartphone showing a shopping app, cozy room background with glowing smart TV, warm and inviting atmosphere, flat lay style, high conversion marketing visual --ar 4:5 --v 6.0
-* **카드 텍스트:** 
-  > **고민은 배송만 늦출 뿐! 🚀**
-  > 이번 주말, 나만의 감성 홈시네마를 완성해 보세요.
-  > 
-  > 👉 **상단 프로필 링크 / 고정 댓글에서 최저가 확인하기!**
+### 컷 4: [CTA 컷 - 구매 유도]
+* **화면 텍스트:** "가성비 끝판왕 20~30대 진리템! 프로필 링크에서 최저가 확인 👇"
+* **미d저니 프롬프트:**
+  > `A cozy bedroom setup with a white smart TV on a stand showing a vibrant Netflix screen, a bowl of popcorn and a blanket on the bed, warm fairy lights, inviting atmosphere, shopping promotion concept, 8k, photorealistic --ar 4:5 --v 6.0`
