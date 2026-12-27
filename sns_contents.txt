@@ -1,43 +1,52 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-도파민 폭발 15초 숏폼과 시선을 사로잡는 인스타그램 카드뉴스 기획안입니다.
+### 1. 유튜브 쇼츠/틱톡용 15초 스크립트 (도파민 폭발 훅 강제 포함)
+
+* **영상 길이:** 15초
+* **타겟:** 방구석에서 넷플릭스 보는 걸 세상에서 제일 좋아하는 자취생 & 홈인테리어 덕후
+* **BGM:** 트렌디하고 빠른 템포의 팝페스티벌 비트 (쾅-하는 드랍 비트)
+
+| 시간 | 화면 구성 (Visual) | 성우/자막 대사 (Audio) |
+| :--- | :--- | :--- |
+| **00~03초 (Hook)** | 침대에 누워 인상 쓰며 스마트폰 화면(작은 화면)을 보다가, 갑자기 화면이 확 전환되며 거실, 테라스, 침실을 자유롭게 이동하는 32인치 무선 TV의 화려한 풀샷 등장 | **"아직도 침대에 고개 박고 폰 보냐? 🛑잠깐!"** |
+| **03~08초 (Problem)** | 콘센트 줄에 걸려 넘어질 뻔하거나, 거실로 옮기고 싶지만 줄이 짧아 답답해하는 상황 연출 컷 | **"선 끊기 짜증나서 이동식 TV 포기했던 사람? 무조건 주목해!"** |
+| **08~13초 (Solution)** | 선 없는 완벽한 무선 배터리 세트(무빙큐빅스)와 대기업 신뢰도의 LG 스마트 TV가 각각 홈카페, 침실에 세팅된 감성적인 비주얼 | **"선도 없애고! 내장 배터리로 집안 어디든 나만의 영화관 뚝딱이야!"** |
+| **13~15초 (CTA)** | 화면 하단에 반짝이는 혜택 아이콘과 함께 구매 링크 유도 자막 플래시 | **"올인원 가성비 템, 댓글 링크에서 특가로 주워 가자!"** |
 
 ---
 
-# 🚀 1. 유튜브 쇼츠/틱톡용 15초 스크립트 (도파민 훅 적용)
+### 2. 인스타그램 카드뉴스 4컷 (이미지 프롬프트 포함)
 
-* **영상 포맷:** 9:16 세로형 쇼츠
-* **목표:** 첫 3초 안에 스마트폰을 들고 누워있는 시청자의 공감을 사로잡아 이탈률 방지 및 구매 링크 클릭 유도
+#### [1컷] 시선 강탈 인트로
+* **카드 텍스트:** 
+  > "거실 소파에만 박혀있을 거야?"
+  > 집안 어디든 '나만의 영화관' 만드는 법 🎬
+* **Midjourney 프롬프트:**
+  > A cozy, modern Korean living room at dusk, a sleek 32-inch portable smart TV on a rolling stand glowing with a warm Netflix screen, aesthetic interior design, warm mood lighting, photorealistic, 8k, aspect ratio 4:5 --v 6.0
 
-| 구간 | 시간 | 화면 연출 (Visual) | 대사 및 효과음 (Audio / Text) |
-| :--- | :--- | :--- | :--- |
-| **🔥 Hook** | **0~3초** | 침대에 누워 거북목으로 스마트폰 보다가 인상 찌푸리는 모습 (화면 번쩍임 효과) | **[나레이션]** "거북목으로 폰 그만 봐라! 침실이 영화관 되는 거 몰라?"<br>*(효과음: 쨍그랑! 삐뽀삐뽀 경고음)* |
-| **💥 Core** | **3~10초** | 화이트톤 깔끔한 방, '삼탠바이미'를 손으로 슥 끌고 와서 침대 옆에 착 배치하는 쾌감 넘치는 컷 | **[나레이션]** "이동식 무빙스탠드에 QLED 화질까지? 넷플릭스 폼 미쳤다!"<br>*(텍스트 자막: 30만 원대 가성비 끝판왕)* |
-| **⚡ Call to Action** | **10~15초** | 누워서 팝콘 먹으며 대형 화면으로 OTT를 즐기는 여유로운 모습 + 구매 링크 pointing 애니메이션 | **[나레이션]** "거실, 침실 어디든 굴려~ 품절되기 전에 고고!"<br>*(자막: 프로필 링크에서 최저가 확인!)* |
+#### [2컷] 메인 추천 1 - 대기업의 신뢰도 (LG 스마트 TV)
+* **카드 텍스트:** 
+  > ⭐ 믿고 쓰는 대기업 퀄리티
+  > **LG 32인치 FHD 스마트 TV 세트**
+  > - 자체 OTT 지원 & 흔들림 없는 미니멀 스탠드
+  > - 압도적 화질과 내구성!
+* **Midjourney 프롬프트:**
+  > A minimalist bedroom with a clean white aesthetic, an LG 32-inch smart TV on a sleek basic stand next to a comfortable bed, soft morning sunlight, interior design magazine style, high resolution, aspect ratio 4:5 --v 6.0
 
----
+#### [3컷] 메인 추천 2 - 무선의 자유로움 (무빙큐빅스 배터리 삼탠바이미)
+* **카드 텍스트:** 
+  > ⚡ 콘센트 위치? 이제 신경 쓰지 마세요!
+  > **무빙큐빅스 QLED 배터리 탑재 삼탠바이미**
+  > - 내장 Air 배터리로 완전한 무선의 자유
+  > - 선명한 QLED 패널로 몰입감 극대화
+* **Midjourney 프롬프트:**
+  > A bright and airy home terrace with wooden flooring, a wireless portable QLED TV on a white rolling stand, green plants around, sunny day, lifestyle photography, aspect ratio 4:5 --v 6.0
 
-# 🎨 2. 인스타그램 카드뉴스 4컷 기획 & 미드저니 프롬프트
-
-> **💡 이미지 공통 스타일 지침 (Midjourney Style Guide):**
-> `Clean interior, minimalist aesthetic, cozy modern bedroom, warm lighting, photorealistic, 8k resolution, --ar 4:5 --v 6.0`
-
-### 컷 1: [Hook 컷 - 문제 제기]
-* **화면 텍스트:** "아직도 침대에서 고개 아프게 스마트폰 들고 있니? 📱💥"
-* **미드저니 프롬프트:** 
-  > `A person lying in a cozy modern bed at night, holding a smartphone at an awkward angle, dark room with a glowing smartphone screen reflecting on their face, frustration, minimalist bedroom interior, photorealistic, 8k, cinematic lighting --ar 4:5 --v 6.0`
-
-### 컷 2: [Solution 컷 - 제품 등장]
-* **화면 텍스트:** "인테리어 감성 폭발! 32인치 삼탠바이미 V3 세트 ✨"
-* **미드저니 프롬프트:**
-  > `A sleek white 32-inch smart TV on a movable wheel stand (Samsung style moving stand) placed neatly in a bright, aesthetic minimalist bedroom, sunlight streaming through sheer curtains, clean interior design, high-end lifestyle photography, 8k --ar 4:5 --v 6.0`
-
-### 컷 3: [Feature 컷 - 실용성 강조]
-* **화면 텍스트:** "거실, 침실, 주방 어디든 내 맘대로 굴린다! 🛏️➡️🛋️"
-* **미드저니 프롬프트:**
-  > `A modern movable smart TV stand being smoothly rolled across a clean wooden floor in a luxury apartment, bright living room background, motion blur effect on wheels, stylish home decor, commercial product photography, 8k --ar 4:5 --v 6.0`
-
-### 컷 4: [CTA 컷 - 구매 유도]
-* **화면 텍스트:** "가성비 끝판왕 20~30대 진리템! 프로필 링크에서 최저가 확인 👇"
-* **미d저니 프롬프트:**
-  > `A cozy bedroom setup with a white smart TV on a stand showing a vibrant Netflix screen, a bowl of popcorn and a blanket on the bed, warm fairy lights, inviting atmosphere, shopping promotion concept, 8k, photorealistic --ar 4:5 --v 6.0`
+#### [4컷] 아웃트로 및 CTA (행동 유도)
+* **카드 텍스트:** 
+  > 10년 차 MD가 고른 특가 꿀템 놓치지 마세요!
+  > 
+  > 👉 **자세한 스펙 & 할인가 확인은 프로필 링크를 클릭!**
+  > *(이 포스팅은 쿠팡 파트너스 활동의 일환으로 수수료를 제공받습니다.)*
+* **Midjourney 프롬프트:**
+  > A stylish and modern home office desk setup with a small portable monitor on a stand, warm neon accent lighting, clean desk aesthetic, 3D render style, vibrant colors, aspect ratio 4:5 --v 6.0
