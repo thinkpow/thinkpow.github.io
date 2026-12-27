@@ -1,40 +1,67 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-제공해주신 블로그 포스팅(삼탠바이미 추천 가이드)을 바탕으로 도파민이 폭발하는 15초 숏폼 스크립트와 인스타그램 카드뉴스 디자인 프롬프트를 작성했습니다.
+## 📱 1. 유튜브 쇼츠 / 틱톡용 15초 스크립트 (도파민 폭발 훅 포함)
+
+* **영상 포맷:** 9:16 세로형 숏폼
+* **BGM:** 트렌디하고 빠른 비트의 칠(Chill)하면서도 중독성 있는 팝 비트
+* **자막 스타일:** 굵고 강렬한 노란색/흰색 텍스트 (화면 중앙 팝업 애니메이션)
 
 ---
 
-# 📺 1. 유튜브 쇼츠 / 틱톡 15초 숏폼 스크립트
+### [0초 ~ 3초] 강제 훅 (Hook)
+* **화면:** 어두운 방 안, 캠핑용 랜턴의 은은한 주황빛 불빛 뒤로 거대한 스크린 무빙 TV가 부드럽게 슬라이드인(Slide-in) 하며 켜지는 압도적인 비주얼.
+* **나레이션(효과음 쾅!):** "잠깐! 아직도 침대에서 스마트폰 작은 화면으로 보조개 파이게 보니?"
+* **자막:** [집을 캠핑장으로 만드는 법⛺️] / [작은 화면 그만 봐! 👀]
 
-* **장르/톤:** 도파민 폭발, 자취러 저격, 속도감 있는 전개
-* **총 분량:** 15초
+### [3초 ~ 10초] 핵심 소구 (Problem & Solution)
+* **화면:** 10만 원대 초반의 시크한 '메가자이언트 삼탠바이미 24인치'와 선 없는 자유로움을 보여주는 '무빙큐빅스 32인치'의 실제 사용 컷이 번갈아 가며 빠르게 전환됨.
+* **나레이션:** "캠핑용 랜턴 하나로 방 분위기 싹 바꿨지? 이거 하나면 원룸이 바로 감성 영화관이자 힙한 홈카페가 돼!"
+* **자막:** [10만 원대 갓성비 24인치 블랙 🖤] / [선 없는 프리미엄 무선 32인치 ✨]
 
-| 시간(초) | 화면 연출 및 자막 (Visual & Text) | 나레이션 / 대사 (Audio) |
-| :---: | :--- | :--- |
-| **0~3초 (Hook)** | 침대에 누워있는 사람 얼굴 컷 ➡️ 갑자기 화면이 휙 돌아가며 거실/화장대로 이동하는 역동적 카메라 무빙.<br>**[자막] "집에 TV가 있는데 왜 침대에서 못 보니?"** | "아직도 고정된 TV 보냐? 이거 하나면 집이 영화관이야!" |
-| **3~10초 (Core)** | 원룸에서 10만 원대 24인치로 넷플릭스 보는 모습 ➡️ 43인치 대화면으로 전환되는 쾌감 컷.<br>**[자막] 10만 원대 갓성비부터 43인치 대화면까지!** | "10만 원대 초가성비 입문용부터, 거실을 영화관으로 만드는 43인치 대화면까지 싹 다 끌고 다녀!" |
-| **10~15초 (CTA)** | 침대, 주방, 화장대 옆을 자유롭게 이동하는 삼탠바이미 연쇄 컷.<br>**[자막] 뒹굴러들의 필수템! 프로필 링크 확인!** | "콘센트 찾아 삼만리 하지 말고, 네 방으로 당장 모셔와! 프로필 링크 고고!" |
+### [10초 ~ 15초] 행동 유도 (CTA)
+* **화면:** 침실, 테라스, 거실을 자유롭게 이동하는 무빙 스탠드의 모습과 함께 하단에 반짝이는 구매 링크 유도 배너 팝업.
+* **나레이션:** "코드 뽑고 테라스든 침대 맡이든 슥- 끌고 가자! 품절 되기 전에 고고!"
+* **자막:** [방구석을 감성 캠핑장으로! 🏕️] / [고정 댓글 링크 확인 👇]
 
 ---
 
-# 📱 2. 인스타그램 카드뉴스 4컷 (텍스트 & Midjourney 프롬프트)
+## 🎨 2. 인스타그램 카드뉴스 4컷 & 미드저니 프롬프트
 
-### [1컷] 시선 강탈 인트로
-* **화면 텍스트:** "집에서 뒹굴기만 할 사람? 🏠<br>당장 봐야 할 '삼탠바이미' 꿀조합 TOP 5"
-* **Midjourney 영문 프롬프트:**
-  > `A cozy modern minimalist bedroom with a sleek movable TV stand rolling across the wooden floor, warm soft lighting, cinematic composition, aesthetic interior design, 8k, photorealistic --ar 4:5 --v 6.0`
+---
 
-### [2컷] 가성비 끝판왕 (메인 1)
-* **화면 텍스트:** "원룸 & 서브방 저격! 🎯<br>메가자이언트 24인치 세트<br>💰 10만 원대 초가성비!"
-* **Midjourney 영문 프롬프트:**
-  > `A compact 24-inch smart TV on a rolling white stand next to a cozy bed in a small stylish studio apartment, bright daylight, clean interior, commercial product photography --ar 4:5 --v 6.0`
+### [1컷] 시선 집중 오프닝 (Hook Card)
+* **화면 텍스트:** 
+  * "캠핑용 랜턴보다 감성 폭발하는 인테리어 치트키 발견🔥"
+  * "방구석을 5성급 캠핑장으로 만드는 법"
+* **Midjourney Prompt:**
+  * `A cozy modern bedroom at night, glowing with warm orange camping lantern light and a sleek minimalist movable TV screen displaying a cozy campfire scene, aesthetic interior design, moody lighting, cinematic, photorealistic, 8k, aspect ratio 4:5 --v 6.0`
 
-### [3컷] 거실을 영화관으로 (메인 2)
-* **화면 인용구:** "거실을 영화관으로 만들자! 🍿<br>위드라이프 구글 43인치 대화면<br>✨ 넷플릭스 & 유튜브 끝판왕"
-* **Midjourney 영문 프롬프트:**
-  > `A large 43-inch smart TV on a modern black movable stand in a spacious luxury living room, displaying a cinematic movie scene on screen, warm ambient lighting, high-end interior --ar 4:5 --v 6.0`
+---
 
-### [4컷] 행동 유도 (CTA)
-* **화면 텍스트:** "선 없는 자유, 배터리형부터 실속형까지!<br>👉 내 방에 딱 맞는 무빙 TV 고르기<br>**[프로필 링크 확인]**"
-* **Midjourney 영문 프롬프트:**
-  > `A stylish person relaxing on a sofa holding a smartphone, a sleek movable TV stand in front of them displaying a shopping app, cozy apartment interior, soft moody lighting, Instagram aesthetic --ar 4:5 --v 6.0`
+### [2컷] 입문자 추천 1위 (Cost-Effective Pick)
+* **화면 텍스트:** 
+  * "10만 원대 초반! 역대급 갓성비"
+  * "메가자이언트 삼탠바이미 24인치 블랙세트"
+  * "공간 제약 없는 콤팩트한 사이즈 & 시크한 블랙 감성"
+* **Midjourney Prompt:**
+  * `A compact 24-inch black portable smart TV on a minimalist stand in a cozy small studio apartment, modern interior, warm ambient lighting, clean composition, high-end lifestyle photography, --v 6.0`
+
+---
+
+### [3컷] 프리미엄 무선 추천 (Wireless Freedom Pick)
+* **화면 텍스트:** 
+  * "선으로부터의 완벽한 자유!"
+  * "무빙큐빅스 FHD QLED 화이트에디션 32인치"
+  * "배터리 내장으로 테라스, 거실 어디든 이동 쌉가능✨"
+* **Midjourney Prompt:**
+  * `A bright and airy modern living room with a white wireless portable TV on a sleek stand, sunny day, aesthetic home cafe vibe, minimalist furniture, high resolution, photorealistic, --v 6.0`
+
+---
+
+### [4컷] 행동 유도 및 마무리 (CTA Card)
+* **화면 텍스트:** 
+  * "품절 임박! 너만 없는 감성 아이템"
+  * "지금 바로 프로필 링크에서 최저가 확인하기👇"
+  * "캠핑용 랜턴 & 이동식 TV 총정리 완료!"
+* **Midjourney Prompt:**
+  * `A stylish aesthetic living space transitioning from evening to night, warm fairy lights, a modern movable TV showing a cinematic movie, inviting and cozy atmosphere, high-end interior design catalog style, --v 6.0`
