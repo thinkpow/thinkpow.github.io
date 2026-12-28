@@ -1,67 +1,50 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-도파민 폭발 15초 영상 제작자, **Social Media Visualizer**입니다. 
-제공해주신 블로그 포스팅의 핵심(10만 원대 삼탠바이미 & 스마트 TV 세트)을 바탕으로 즉각적인 시선 강탈과 구매 전환을 일으킬 SNS 콘텐츠를 기획했습니다.
+## 🎬 1. 유튜브 쇼츠 / 틱톡 15초 스크립트 (도파민 폭발 훅)
+
+* **영상 길이:** 15초
+* **타겟:** 캠핑과 감성 인테리어를 사랑하는 2030 밀레니얼/Z세대
+* **BGM:** 트렌디하고 비트감 있는 아웃도어 힙합/로파이 리믹스
+
+| 시간 | 화면 구성 (Visual) | 나레이션 / 대사 (Audio) |
+| :--- | :--- | :--- |
+| **00~03초 (Hook)** | 어두운 캠핑장에서 감성 랜턴을 켜는 순간, 화면이 순식간에 화사한 거실의 '스마트 무빙 TV' 화면으로 전환되는 타이밍 컷! | **"(경악하며) 아니 캠핑 랜턴 사러 갔다가, 거실 분위기 뒤집어엎은 사연은?"** |
+| **03~08초 (Problem/Info)** | 침실, 주방, 야외를 바퀴로 자유롭게 이동하는 '스카이뷰 QLED 삼탠바이미'의 선명한 화질 클로즈업. | **"넷플릭스·유튜브 쌉가능! QLED 화질에 바퀴까지 달린 이동식 스마트 TV 세트!"** |
+| **08~12초 (Compare)** | 대기업 퀄리티의 'LG 스마트모니터 세트'와 10만 원대 '가성비 24인치 미니 세트'가 나란히 지나감. | **"믿고 보는 LG부터, 10만 원대 가성비 끝판왕 미니 세트까지 대방출!"** |
+| **12~15초 (CTA)** | 고정 댓글/설명란 링크 그래픽 팝업 + 엄지척 제스처 | **"올인원 감성 완성하고 싶다면? 지금 바로 고정 댓글 링크 확인해!"** |
 
 ---
 
-# 📺 1. 유튜브 쇼츠 / 틱톡 15초 숏폼 스크립트
+## 🖼️ 2. 인스타그램 카드뉴스 4컷 & 미드저니 프롬프트
 
-* **영상 목적:** 10만 원대 삼탠바이미로 침대 속 넷플릭스 라이프를 꿈꾸는 자취생/집순이·집돌이 타겟 저격 & 즉시 구매 유도
-* **BGM:** 트렌디하고 중독성 있는 빠른 템포의 릴스/쇼츠 인기 음원
-* **자막 스타일:** 굵고 선명한 노란색/흰색 폰트, 화면 중앙 배치 (가독성 극대화)
+### [컷 1] 오프닝 (시선 강탈 훅)
+* **카드 텍스트:** 
+  > "캠핑 랜턴 찾다 인생템 발견? ⛺️✨"
+  > 침실·거실·야외를 뒤흔든 '이동식 스마트 TV' 총정리!
+* **Midjourney Prompt:**
+  > `A cozy and modern campsite at night with warm string lights, transitioning into a bright, aesthetic living room featuring a sleek white movable smart TV on wheels, cinematic lighting, photorealistic, 8k, social media feed style --ar 4:5 --v 6.0`
 
-| 구간 | 시간 | 화면 연출 (Visual) | 성우/출연자 대사 (Voice Over) & 자막 |
-| :---: | :---: | :--- | :--- |
-| **Hook** | **0초~3초** | 침대에 누워 스마트폰으로 영상 보다가 답답해서 인상을 찌푸리는 모습 👉 화면이 휙 돌아가며 침대 옆에 깔끔하게 세워진 '삼탠바이미' 등장 | **"제발 스마트폰으로 침대서 넷플릭스 보지 마세요! 목 부러집니다!"** *(자막: 목 디스크 주의🚨)* |
-| **Problem & Solution** | **3초~8초** | 원룸 침실, 거실 등 공간을 슥슥 이동하며 넷플릭스를 대화면으로 즐기는 감성적인 컷들 속도감 있게 전환 | **"거치대랑 TV 따로 사지 말고, 10만 원대로 끝내는 삼탠바이미 세트 쓰세요!"** *(자막: 10만 원대 역대급 가성비💥)* |
-| **Key Benefit** | **8초~13초** | 화이트 컬러 스마트 TV의 넷플릭스 실행 화면 및 깔끔한 무빙 스탠드 무빙 샷 | **"구글 스마트 OS로 넷플릭스, 유튜브까지 단독 재생 가능! 원룸 인테리어도 완성이야."** *(자막: 화이트 감성 인테리어 찰떡✨)* |
-| **CTA (Call to Action)** | **13초~15초** | 프로필 링크 또는 고정 댓글 링크를 손가락으로 톡톡 터치하는 그래픽 효과 + '오늘만 이 가격' 배너 | **"품절되기 전에 아래 링크에서 최저가 확인하세요!"** *(자막: 👇 지금 바로 최저가 확인!)* |
+### [컷 2] 메인 추천 1 (스카이뷰 QLED 삼탠바이미)
+* **카드 텍스트:** 
+  > 🔥 **스카이뷰 화이트에디션 32인치 (299,000원)**
+  > - 중소기업 편견을 깬 **QLED 패널** 탑재!
+  > - 넷플릭스·유튜브 완벽 지원하는 공간 활용 끝판왕
+* **Midjourney Prompt:**
+  > `A stylish minimalist bedroom with a 32-inch white QLED smart TV on a rolling movable stand, cozy bedding, warm sunlight streaming through the window, highly detailed interior design photography --ar 4:5 --v 6.0`
 
----
+### [컷 3] 메인 추천 2 & 추가 꿀템 (LG & 가성비 세트)
+* **카드 텍스트:** 
+  > 🌟 **믿고 사는 LG & 가성비 미니 세트**
+  > - LG FHD 스마트 TV 세트 (417,900원)
+  > - 10만 원대 초가성비 24인치 블랙 세트 (140,000원)
+  > *예산과 취향 따라 골라 담으세요!*
+* **Midjourney Prompt:**
+  > `A modern small apartment studio with a sleek black 24-inch portable smart TV on a stand next to a neat desk setup, clean aesthetic, soft natural lighting, commercial product photography --ar 4:5 --v 6.0`
 
-# 🎨 2. 인스타그램 카드뉴스 4컷 기획 및 프롬프트
-
-* **디자인 톤앤매너:** 미니멀하고 따뜻한 원룸 감성(코zy, Aesthetic), 화이트 & 우드톤 인테리어, 직관적인 텍스트 레이아웃
-
----
-
-### [컷 1] - 시선 강탈 훅 (Hook)
-* **화면 텍스트:** 
-  > 침대에서 꼼짝하기 싫은 사람? 🙋‍♀️
-  > **10만 원대로 방구석 영화관 만드는 법**
-* **Midjourney 프롬프트:**
-  > A cozy and aesthetic small bedroom interior in a modern studio apartment, warm lighting, a comfortable bed with white soft blankets, a sleek black 24-inch portable TV on a rolling stand next to the bed, cinematic lighting, photorealistic, 8k, interior design photography --ar 4:5 --v 6.0
-
----
-
-### [컷 2] - 메인 상품 소개 A (가성비 끝판왕)
-* **화면 텍스트:**
-  > 💸 **메가자이언트 삼탠바이미 SET**
-  > - 10만 원대 초반의 미친 가성비!
-  > - 24인치 컴팩트 사이즈로 원룸 제약 ZERO
-  > - 복잡한 선 없이 깔끔한 이동식 스탠드
-* **Midjourney 프롬프트:**
-  > Minimalist product shot of a compact 24-inch smart TV on a clean black mobile stand, placed in a neat modern living space, soft natural daylight, high-end ecommerce photography, sharp focus, clean background --ar 4:5 --v 6.0
-
----
-
-### [컷 3] - 메인 상품 소개 B (스마트 & 감성 화이트)
-* **화면 텍스트:**
-  > ✨ **위드라이프 구글 스마트 32인치 TV**
-  > - 넷플릭스·유튜브 스마트 OS 단독 탑재!
-  > - 취향 저격 화이트 컬러 인테리어 찰떡
-  > - 에너지 소비효율 1등급으로 전기세 절약
-* **Midjourney 프롬프트:**
-  > Aesthetic bright white 32-inch smart TV on a matching white mobile rolling cart, displayed in a bright pastel-toned bedroom, cozy interior design, morning sunlight, soft shadows, editorial style photography --ar 4:5 --v 6.0
-
----
-
-### [컷 4] - 구매 유도 (CTA)
-* **화면 텍스트:**
-  > 더 이상 작은 화면으로 답답해하지 마세요!
-  > **내 방의 완벽한 힐링 스테이션 📺**
-  > 
-  > 👉 **프로필 링크 & 댓글에서 최저가 확인하기!**
-* **Midjourney 프롬프트:**
-  > A cozy modern room at night with warm ambient fairy lights, a portable smart TV screen glowing with a movie scene, relaxing atmosphere, lifestyle photography, high resolution --ar 4:5 --v 6.0
+### [컷 4]클로징 (CTA)
+* **카드 텍스트:** 
+  > "품절 임박! 나만의 감성 공간 만들기"
+  > 👉 **프로필 링크 & 고정 댓글에서 최저가 확인하기!**
+  > *(이 포스팅은 쿠팡 파트너스 활동의 일환으로 수수료를 제공받습니다.)*
+* **Midjourney Prompt:**
+  > `A close-up of a smartphone displaying a trendy e-commerce shopping cart screen, resting on a wooden camping table with a warm glowing lantern, aesthetic lifestyle vibe, 8k resolution --ar 4:5 --v 6.0`
