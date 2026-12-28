@@ -1,44 +1,67 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-제공해주신 블로그 포스팅(삼탠바이미 무빙스탠드 & 스마트TV 추천 가이드)을 바탕으로 제작한 도파민 폭발 15초 숏폼 대본과 인스타그램 카드뉴스 프롬프트입니다.
+도파민 폭발 15초 영상 제작자, **Social Media Visualizer**입니다. 
+제공해주신 블로그 포스팅의 핵심(10만 원대 삼탠바이미 & 스마트 TV 세트)을 바탕으로 즉각적인 시선 강탈과 구매 전환을 일으킬 SNS 콘텐츠를 기획했습니다.
 
 ---
 
-### 🎬 1. 유튜브 쇼츠 / 틱톡용 15초 스크립트
+# 📺 1. 유튜브 쇼츠 / 틱톡 15초 숏폼 스크립트
 
-* **장르/분위기:** 자취생/인테리어 치트키, 감성 폭발 빠른 호흡
-* **BGM:** 트렌디하고 힙한 비트의 패스트 템포 팝
+* **영상 목적:** 10만 원대 삼탠바이미로 침대 속 넷플릭스 라이프를 꿈꾸는 자취생/집순이·집돌이 타겟 저격 & 즉시 구매 유도
+* **BGM:** 트렌디하고 중독성 있는 빠른 템포의 릴스/쇼츠 인기 음원
+* **자막 스타일:** 굵고 선명한 노란색/흰색 폰트, 화면 중앙 배치 (가독성 극대화)
 
-| 구간 | 시간 | 화면 연출 (Visual) | 대사 및 효과음 (Audio) |
-| :--- | :--- | :--- | :--- |
-| **Hook (시선 강탈)** | 0~3초 | 침대에 누워있는 사람 POV. 갑자기 화면이 슥- 다가오며 넷플릭스 재생되는 힙한 자취방 전경 컷 | **(나레이션/효과음)** "너 아직도 TV 고정해놓고 보니? 멈춰!!" |
-| **Problem / Solution** | 3~8초 | 주방, 침실, 거실을 자유롭게 이동하는 무선 '삼탠바이미'의 모습 (화이트 에디션 & 43인치 대화면) | "침대에서 보다가, 요리할 땐 주방으로! 선 없는 자유, 배터리 내장형 삼탠바이미 하나면 끝!" |
-| **CTA (구매 유도)** | 8~15초 | 10만 원대 가성비부터 QLED 화질까지 슥 지나가는 제품 컷 + 고정 댓글 링크 배너 팝업 | "10만 원대 가성비부터 와이어리스까지! 올인원 영화관 만들고 싶다면? 프로필 링크 확인해!" |
+| 구간 | 시간 | 화면 연출 (Visual) | 성우/출연자 대사 (Voice Over) & 자막 |
+| :---: | :---: | :--- | :--- |
+| **Hook** | **0초~3초** | 침대에 누워 스마트폰으로 영상 보다가 답답해서 인상을 찌푸리는 모습 👉 화면이 휙 돌아가며 침대 옆에 깔끔하게 세워진 '삼탠바이미' 등장 | **"제발 스마트폰으로 침대서 넷플릭스 보지 마세요! 목 부러집니다!"** *(자막: 목 디스크 주의🚨)* |
+| **Problem & Solution** | **3초~8초** | 원룸 침실, 거실 등 공간을 슥슥 이동하며 넷플릭스를 대화면으로 즐기는 감성적인 컷들 속도감 있게 전환 | **"거치대랑 TV 따로 사지 말고, 10만 원대로 끝내는 삼탠바이미 세트 쓰세요!"** *(자막: 10만 원대 역대급 가성비💥)* |
+| **Key Benefit** | **8초~13초** | 화이트 컬러 스마트 TV의 넷플릭스 실행 화면 및 깔끔한 무빙 스탠드 무빙 샷 | **"구글 스마트 OS로 넷플릭스, 유튜브까지 단독 재생 가능! 원룸 인테리어도 완성이야."** *(자막: 화이트 감성 인테리어 찰떡✨)* |
+| **CTA (Call to Action)** | **13초~15초** | 프로필 링크 또는 고정 댓글 링크를 손가락으로 톡톡 터치하는 그래픽 효과 + '오늘만 이 가격' 배너 | **"품절되기 전에 아래 링크에서 최저가 확인하세요!"** *(자막: 👇 지금 바로 최저가 확인!)* |
 
 ---
 
-### 🖼️ 2. 인스타그램 카드뉴스 4컷 기획
+# 🎨 2. 인스타그램 카드뉴스 4컷 기획 및 프롬프트
 
-#### [1컷] 시선 강탈 훅 (Hook)
-* **카드 텍스트:** 
-  > "집순이/집돌이들 소리 질러!📢<br>침대에서 뒹굴며 나만의 영화관 만드는 법"
-* **Midjourney 프롬프트:**
-  > `A cozy, aesthetic minimalist Korean bedroom at night, warm glowing fairy lights, a modern white movable TV stand with a large screen streaming a cinematic movie, high-end interior design, cinematic lighting, photorealistic, 8k, aspect ratio 4:1 --v 6.0`
+* **디자인 톤앤매너:** 미니멀하고 따뜻한 원룸 감성(코zy, Aesthetic), 화이트 & 우드톤 인테리어, 직관적인 텍스트 레이아웃
 
-#### [2컷] 메인 추천 1 - 안방극장 완성형 (43인치)
-* **카드 텍스트:** 
-  > "📌 안방극장 완성형 (43인치)<br>구글 스마트TV + 1등급 무빙스탠드<br>👉 넷플릭스·유튜브 몰입감 200%!"
-* **Midjourney 프롬프트:**
-  > `A sleek 43-inch smart TV on a sturdy white mobile rolling stand, placed next to a fluffy bed in a bright modern apartment, daylight, minimalist lifestyle photography, highly detailed, photorealistic, 8k --v 6.0`
+---
 
-#### [3컷] 메인 추천 2 - 선 없는 자유 (무선 QLED)
-* **카드 텍스트:** 
-  > "📌 선 없는 자유! 화이트 에디션<br>배터리 내장형 QLED 스마트 TV<br>👉 주방이든 베란다든 콘센트 걱정 NO!"
+### [컷 1] - 시선 강탈 훅 (Hook)
+* **화면 텍스트:** 
+  > 침대에서 꼼짝하기 싫은 사람? 🙋‍♀️
+  > **10만 원대로 방구석 영화관 만드는 법**
 * **Midjourney 프롬프트:**
-  > `A clean white minimalist kitchen interior with a portable battery-powered QLED TV on a rolling cart, aesthetic home styling, soft natural morning light, commercial product photography, 8k --v 6.0`
+  > A cozy and aesthetic small bedroom interior in a modern studio apartment, warm lighting, a comfortable bed with white soft blankets, a sleek black 24-inch portable TV on a rolling stand next to the bed, cinematic lighting, photorealistic, 8k, interior design photography --ar 4:5 --v 6.0
 
-#### [4컷] 마무리 및 CTA (행동 유도)
-* **카드 텍스트:** 
-  > "10만 원대 가성비부터 프리미엄까지!<br>집콕 라이프 치트키 득템하러 가기🛒<br>👉 **자세한 상품 정보 및 가격은 프로필 링크 확인!**"
+---
+
+### [컷 2] - 메인 상품 소개 A (가성비 끝판왕)
+* **화면 텍스트:**
+  > 💸 **메가자이언트 삼탠바이미 SET**
+  > - 10만 원대 초반의 미친 가성비!
+  > - 24인치 컴팩트 사이즈로 원룸 제약 ZERO
+  > - 복잡한 선 없이 깔끔한 이동식 스탠드
 * **Midjourney 프롬프트:**
-  > `A collection of trendy modern mobile TV stands and smart monitors arranged in a spacious, stylish living room, warm and inviting atmosphere, interior design magazine style, hyper-realistic, 8k --v 6.0`
+  > Minimalist product shot of a compact 24-inch smart TV on a clean black mobile stand, placed in a neat modern living space, soft natural daylight, high-end ecommerce photography, sharp focus, clean background --ar 4:5 --v 6.0
+
+---
+
+### [컷 3] - 메인 상품 소개 B (스마트 & 감성 화이트)
+* **화면 텍스트:**
+  > ✨ **위드라이프 구글 스마트 32인치 TV**
+  > - 넷플릭스·유튜브 스마트 OS 단독 탑재!
+  > - 취향 저격 화이트 컬러 인테리어 찰떡
+  > - 에너지 소비효율 1등급으로 전기세 절약
+* **Midjourney 프롬프트:**
+  > Aesthetic bright white 32-inch smart TV on a matching white mobile rolling cart, displayed in a bright pastel-toned bedroom, cozy interior design, morning sunlight, soft shadows, editorial style photography --ar 4:5 --v 6.0
+
+---
+
+### [컷 4] - 구매 유도 (CTA)
+* **화면 텍스트:**
+  > 더 이상 작은 화면으로 답답해하지 마세요!
+  > **내 방의 완벽한 힐링 스테이션 📺**
+  > 
+  > 👉 **프로필 링크 & 댓글에서 최저가 확인하기!**
+* **Midjourney 프롬프트:**
+  > A cozy modern room at night with warm ambient fairy lights, a portable smart TV screen glowing with a movie scene, relaxing atmosphere, lifestyle photography, high resolution --ar 4:5 --v 6.0
