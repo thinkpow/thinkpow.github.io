@@ -1,49 +1,47 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-# 🎬 도파민 폭발 15초 숏폼 스크립트 및 인스타그램 카드뉴스 기획
+도파민 폭발 15초 숏폼 스크립트와 인스타그램 카드뉴스 프롬프트를 공개합니다.
 
 ---
 
-## 1. 유튜브 쇼츠 / 틱톡용 15초 스크립트 (대사 위주)
+# 🔥 1. 유튜브 쇼츠 / 틱톡 15초 숏폼 스크립트
 
-* **영상 컨셉:** 캠핑 감성 랜턴인 줄 알았는데 알고 보니 역대급 치트키 디스플레이?! 반전 매력으로 시선 강탈
-* **BGM:** 트렌디하고 템포 빠른 비트의 힙합/베이스 드롭 음악
+* **영상 길이:** 15초
+* **타겟:** 침대 밖은 위험해! 넷플릭스 중독 1인 가구 및 자취생
 
-| 시간 | 화면 구성 및 자막 (Visual & Text) | 내레이션 / 성우 대사 (Voice Over) |
-| :---: | :--- | :--- |
-| **00~03초**<br>*(Hook)* | 텐트 안, 은은하고 감성적인 조명(랜턴) 클로즈업.<br>**[자막: 캠핑장에 랜턴만 들고 가세요?]** | *"캠핑장에 아직도 랜턴만 들고 다니세요?"* |
-| **03~08초** | 화면이 휙 돌아가며(스냅 컷) 무선 삼탠바이미가 켜지고 야외 영화관으로 변신하는 장면.<br>**[자막: 야외에서 넷플릭스 쌉가능?!]** | *"노지에서도 선 없이 넷플릭스 보는 이 치트키 뭔데!"* |
-| **08~12초** | 10만 원대 가성비 블랙 세트와 40만 원대 무선 화이트 에디션이 교차 편집됨.<br>**[자막: 감성 인테리어 + 나만의 영화관]** | *"원룸에선 인테리어 소품으로, 야외에선 무선 영화관으로 완벽 그 자체!"* |
-| **12~15초**<br>*(CTA)* | 손가락으로 화면을 가리키는 제스처와 함께 구매 링크 유도 배너 팝업.<br>**[자막: 품절 전 혜택 확인! 프로필 링크 GO]** | *"고민하는 순간 품절! 더 늦기 전에 댓글 링크 확인해요!"* |
+| 시간 | 화면 연출 (Visual) | 나레이션 / 대사 (Audio) |
+| :--- | :--- | :--- |
+| **0:00~0:03 (HOOK)** | 침대에 누워 작고 답답한 스마트폰 화면으로 넷플릭스를 보다가 미간을 찌푸리는 사람의 클로즈업 컷. | *"야, 아직도 침대에서 스마트폰으로 넷플릭스 보냐?"* |
+| **0:03~0:08 (Problem/Solution)** | 화면 전환! 거실, 침실, 주방까지 바퀴를 달고 스르륵 이동하는 '삼탠바이미'의 영롱한 자태. | *"이동식 무빙 TV 하나면, 내 방이 곧 5성급 영화관인데!"* |
+| **0:08~0:12 (Key Benefit)** | 43인치 대화면으로 넷플릭스와 유튜브가 쾌적하게 구동되는 장면 + 가성비 가격 텍스트 팝업. | *"구글 OS 탑재로 버벅임 없이 갓성비까지 완벽해!"* |
+| **0:12~0:15 (CTA)** | 자취방 인테리어가 확 살아난 최종 셋업 컷과 함께 구매처 유도 자막. | *"고민하는 순간 품절! 프로필 링크 확인해!"* |
 
 ---
 
-## 2. 인스타그램 카드뉴스 4컷 (이미지 프롬프트 포함)
+# 🎨 2. 인스타그램 카드뉴스 4컷 (텍스트 & 미드저니 프롬프트)
 
-### [1컷] 도입부 (Hook)
-* **이미지 텍스트:** 
-  > "캠핑의 밤, 랜턴만으로는 2% 부족했다면?"
-  > 감성 인테리어 & 아웃도어 종결 아이템
-* **Midjourney 프롬프트:**
-  > `A cozy and aesthetic campsite at night, glowing warm string lights, a stylish portable smart TV screen playing a cinematic campfire video inside a luxury tent, moody atmospheric lighting, high-end interior design style, photorealistic, 8k, shot on 35mm lens --ar 4:5 --v 6.0`
+### [1컷] 시선 강탈 Hook 컷
+* **이미지 텍스트:** "침대 밖은 위험해! 🛌💤 방구석 영화관 만드는 치트키"
+* **Midjourney Prompt:** 
+  > A cozy modern Korean studio apartment bedroom at night, warm ambient lighting, a person relaxing comfortably in bed watching a sleek white 43-inch moving TV on wheels, aesthetic interior design, cinematic lighting, photorealistic, 8k, aspect ratio 4:5 --ar 4:5 --v 6.0
 
-### [2컷] 메인 상품 1 (가성비 입문용)
-* **이미지 텍스트:**
-  > "10만 원대로 완성하는 나만의 스마트 공간"
-  > 메가자이언트 삼탠바이미 24인치 (블랙 세트)
-* **Midjourney 프롬프트:**
-  > `A sleek modern black 24-inch portable TV stand setup in a minimalist cozy bedroom, warm ambient lighting, aesthetic interior design, clean background, highly detailed, commercial product photography --ar 4:5 --v 6.0`
+---
 
-### [3컷] 메인 상품 2 (프리미엄 무선 에디션)
-* **이미지 텍스트:**
-  > "선으로부터의 완벽한 해방! 무선 배터리 탑재"
-  > 무빙큐빅스 QLED 화이트 에디션 (32인치)
-* **Midjourney 프롬프트:**
-  > `A premium white 32-inch wireless portable smart TV on a movable stand placed on a bright outdoor wooden terrace, luxury glamping vibe, clear QLED screen showing vibrant nature scenery, elegant and modern style --ar 4:5 --v 6.0`
+### [2컷] 문제 제기 & 공감 컷
+* **이미지 텍스트:** "작은 스마트폰 화면 이제 그만! 📱💥 거실까지 나가기 귀찮다면?"
+* **Midjourney Prompt:** 
+  > Frustrated young person lying in bed looking at a small glowing smartphone screen in a dark room, cinematic contrast, moody lighting, close-up shot, highly detailed, photorealistic, aspect ratio 4:5 --ar 4:5 --v 6.0
 
-### [4컷] CTA (행동 유도)
-* **이미지 텍스트:**
-  > "품절 임박! 지금 가장 핫한 트렌드 아이템"
-  > ⚡ 프로필 링크에서 단독 혜택 확인하기!
-* **Midjourney 프롬프트:**
-  > `Flat lay composition of trendy camping gear, a warm vintage lantern, a smartphone showing a shopping cart screen, pastel toned background, minimalist styling, high-end commercial ad style, bright lighting --ar 4:5 --v 6.0`
+---
+
+### [3컷] 솔루션 제시 (메인 상품 소개) 컷
+* **이미지 텍스트:** "굴려서 이동하는 갓성비 '삼탠바이미' 📺✨ (위드라이프 43인치 & 스타인즈 32인치)"
+* **Midjourney Prompt:** 
+  > A stylish minimalist white moving TV stand with a large flat screen display parked next to a cozy bed, bright daylight streaming through a window, clean interior design, interior magazine style, 8k, aspect ratio 4:5 --ar 4:5 --v 6.0
+
+---
+
+### [4컷] 행동 유도 (CTA) 컷
+* **이미지 텍스트:** "인테리어와 힐링을 동시에! 🛒 지금 바로 최저가로 득템하세요 👉 프로필 링크 확인!"
+* **Midjourney Prompt:** 
+  > A modern and tidy aesthetic living room with a sleek smart TV on a rolling stand, warm wooden flooring, green plants, inviting atmosphere, high-end interior design photography, aspect ratio 4:5 --ar 4:5 --v 6.0
