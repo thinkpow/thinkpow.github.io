@@ -1,50 +1,49 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-## 🎬 1. 유튜브 쇼츠 / 틱톡 15초 스크립트 (도파민 폭발 훅)
-
-* **영상 길이:** 15초
-* **타겟:** 캠핑과 감성 인테리어를 사랑하는 2030 밀레니얼/Z세대
-* **BGM:** 트렌디하고 비트감 있는 아웃도어 힙합/로파이 리믹스
-
-| 시간 | 화면 구성 (Visual) | 나레이션 / 대사 (Audio) |
-| :--- | :--- | :--- |
-| **00~03초 (Hook)** | 어두운 캠핑장에서 감성 랜턴을 켜는 순간, 화면이 순식간에 화사한 거실의 '스마트 무빙 TV' 화면으로 전환되는 타이밍 컷! | **"(경악하며) 아니 캠핑 랜턴 사러 갔다가, 거실 분위기 뒤집어엎은 사연은?"** |
-| **03~08초 (Problem/Info)** | 침실, 주방, 야외를 바퀴로 자유롭게 이동하는 '스카이뷰 QLED 삼탠바이미'의 선명한 화질 클로즈업. | **"넷플릭스·유튜브 쌉가능! QLED 화질에 바퀴까지 달린 이동식 스마트 TV 세트!"** |
-| **08~12초 (Compare)** | 대기업 퀄리티의 'LG 스마트모니터 세트'와 10만 원대 '가성비 24인치 미니 세트'가 나란히 지나감. | **"믿고 보는 LG부터, 10만 원대 가성비 끝판왕 미니 세트까지 대방출!"** |
-| **12~15초 (CTA)** | 고정 댓글/설명란 링크 그래픽 팝업 + 엄지척 제스처 | **"올인원 감성 완성하고 싶다면? 지금 바로 고정 댓글 링크 확인해!"** |
+# 🎬 도파민 폭발 15초 숏폼 스크립트 및 인스타그램 카드뉴스 기획
 
 ---
 
-## 🖼️ 2. 인스타그램 카드뉴스 4컷 & 미드저니 프롬프트
+## 1. 유튜브 쇼츠 / 틱톡용 15초 스크립트 (대사 위주)
 
-### [컷 1] 오프닝 (시선 강탈 훅)
-* **카드 텍스트:** 
-  > "캠핑 랜턴 찾다 인생템 발견? ⛺️✨"
-  > 침실·거실·야외를 뒤흔든 '이동식 스마트 TV' 총정리!
-* **Midjourney Prompt:**
-  > `A cozy and modern campsite at night with warm string lights, transitioning into a bright, aesthetic living room featuring a sleek white movable smart TV on wheels, cinematic lighting, photorealistic, 8k, social media feed style --ar 4:5 --v 6.0`
+* **영상 컨셉:** 캠핑 감성 랜턴인 줄 알았는데 알고 보니 역대급 치트키 디스플레이?! 반전 매력으로 시선 강탈
+* **BGM:** 트렌디하고 템포 빠른 비트의 힙합/베이스 드롭 음악
 
-### [컷 2] 메인 추천 1 (스카이뷰 QLED 삼탠바이미)
-* **카드 텍스트:** 
-  > 🔥 **스카이뷰 화이트에디션 32인치 (299,000원)**
-  > - 중소기업 편견을 깬 **QLED 패널** 탑재!
-  > - 넷플릭스·유튜브 완벽 지원하는 공간 활용 끝판왕
-* **Midjourney Prompt:**
-  > `A stylish minimalist bedroom with a 32-inch white QLED smart TV on a rolling movable stand, cozy bedding, warm sunlight streaming through the window, highly detailed interior design photography --ar 4:5 --v 6.0`
+| 시간 | 화면 구성 및 자막 (Visual & Text) | 내레이션 / 성우 대사 (Voice Over) |
+| :---: | :--- | :--- |
+| **00~03초**<br>*(Hook)* | 텐트 안, 은은하고 감성적인 조명(랜턴) 클로즈업.<br>**[자막: 캠핑장에 랜턴만 들고 가세요?]** | *"캠핑장에 아직도 랜턴만 들고 다니세요?"* |
+| **03~08초** | 화면이 휙 돌아가며(스냅 컷) 무선 삼탠바이미가 켜지고 야외 영화관으로 변신하는 장면.<br>**[자막: 야외에서 넷플릭스 쌉가능?!]** | *"노지에서도 선 없이 넷플릭스 보는 이 치트키 뭔데!"* |
+| **08~12초** | 10만 원대 가성비 블랙 세트와 40만 원대 무선 화이트 에디션이 교차 편집됨.<br>**[자막: 감성 인테리어 + 나만의 영화관]** | *"원룸에선 인테리어 소품으로, 야외에선 무선 영화관으로 완벽 그 자체!"* |
+| **12~15초**<br>*(CTA)* | 손가락으로 화면을 가리키는 제스처와 함께 구매 링크 유도 배너 팝업.<br>**[자막: 품절 전 혜택 확인! 프로필 링크 GO]** | *"고민하는 순간 품절! 더 늦기 전에 댓글 링크 확인해요!"* |
 
-### [컷 3] 메인 추천 2 & 추가 꿀템 (LG & 가성비 세트)
-* **카드 텍스트:** 
-  > 🌟 **믿고 사는 LG & 가성비 미니 세트**
-  > - LG FHD 스마트 TV 세트 (417,900원)
-  > - 10만 원대 초가성비 24인치 블랙 세트 (140,000원)
-  > *예산과 취향 따라 골라 담으세요!*
-* **Midjourney Prompt:**
-  > `A modern small apartment studio with a sleek black 24-inch portable smart TV on a stand next to a neat desk setup, clean aesthetic, soft natural lighting, commercial product photography --ar 4:5 --v 6.0`
+---
 
-### [컷 4]클로징 (CTA)
-* **카드 텍스트:** 
-  > "품절 임박! 나만의 감성 공간 만들기"
-  > 👉 **프로필 링크 & 고정 댓글에서 최저가 확인하기!**
-  > *(이 포스팅은 쿠팡 파트너스 활동의 일환으로 수수료를 제공받습니다.)*
-* **Midjourney Prompt:**
-  > `A close-up of a smartphone displaying a trendy e-commerce shopping cart screen, resting on a wooden camping table with a warm glowing lantern, aesthetic lifestyle vibe, 8k resolution --ar 4:5 --v 6.0`
+## 2. 인스타그램 카드뉴스 4컷 (이미지 프롬프트 포함)
+
+### [1컷] 도입부 (Hook)
+* **이미지 텍스트:** 
+  > "캠핑의 밤, 랜턴만으로는 2% 부족했다면?"
+  > 감성 인테리어 & 아웃도어 종결 아이템
+* **Midjourney 프롬프트:**
+  > `A cozy and aesthetic campsite at night, glowing warm string lights, a stylish portable smart TV screen playing a cinematic campfire video inside a luxury tent, moody atmospheric lighting, high-end interior design style, photorealistic, 8k, shot on 35mm lens --ar 4:5 --v 6.0`
+
+### [2컷] 메인 상품 1 (가성비 입문용)
+* **이미지 텍스트:**
+  > "10만 원대로 완성하는 나만의 스마트 공간"
+  > 메가자이언트 삼탠바이미 24인치 (블랙 세트)
+* **Midjourney 프롬프트:**
+  > `A sleek modern black 24-inch portable TV stand setup in a minimalist cozy bedroom, warm ambient lighting, aesthetic interior design, clean background, highly detailed, commercial product photography --ar 4:5 --v 6.0`
+
+### [3컷] 메인 상품 2 (프리미엄 무선 에디션)
+* **이미지 텍스트:**
+  > "선으로부터의 완벽한 해방! 무선 배터리 탑재"
+  > 무빙큐빅스 QLED 화이트 에디션 (32인치)
+* **Midjourney 프롬프트:**
+  > `A premium white 32-inch wireless portable smart TV on a movable stand placed on a bright outdoor wooden terrace, luxury glamping vibe, clear QLED screen showing vibrant nature scenery, elegant and modern style --ar 4:5 --v 6.0`
+
+### [4컷] CTA (행동 유도)
+* **이미지 텍스트:**
+  > "품절 임박! 지금 가장 핫한 트렌드 아이템"
+  > ⚡ 프로필 링크에서 단독 혜택 확인하기!
+* **Midjourney 프롬프트:**
+  > `Flat lay composition of trendy camping gear, a warm vintage lantern, a smartphone showing a shopping cart screen, pastel toned background, minimalist styling, high-end commercial ad style, bright lighting --ar 4:5 --v 6.0`
