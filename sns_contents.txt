@@ -1,47 +1,61 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-도파민 폭발 15초 숏폼 스크립트와 인스타그램 카드뉴스 프롬프트를 공개합니다.
+도파민 폭발 15초 숏폼 스크립트와 인스타그램 카드뉴스 기획안입니다.
 
 ---
 
-# 🔥 1. 유튜브 쇼츠 / 틱톡 15초 숏폼 스크립트
+# 🎬 1. 유튜브 쇼츠 / 틱톡 15초 숏폼 스크립트 (도파민 훅 포함)
 
 * **영상 길이:** 15초
-* **타겟:** 침대 밖은 위험해! 넷플릭스 중독 1인 가구 및 자취생
+* **타겟:** 감성 캠핑과 실용성을 동시에 챙기고 싶은 캠퍼
+* **연출 포인트:** 첫 3초 만에 시선을 사로잡는 강렬한 비주얼과 자막 펀치라인으로 이탈률 방지
 
-| 시간 | 화면 연출 (Visual) | 나레이션 / 대사 (Audio) |
-| :--- | :--- | :--- |
-| **0:00~0:03 (HOOK)** | 침대에 누워 작고 답답한 스마트폰 화면으로 넷플릭스를 보다가 미간을 찌푸리는 사람의 클로즈업 컷. | *"야, 아직도 침대에서 스마트폰으로 넷플릭스 보냐?"* |
-| **0:03~0:08 (Problem/Solution)** | 화면 전환! 거실, 침실, 주방까지 바퀴를 달고 스르륵 이동하는 '삼탠바이미'의 영롱한 자태. | *"이동식 무빙 TV 하나면, 내 방이 곧 5성급 영화관인데!"* |
-| **0:08~0:12 (Key Benefit)** | 43인치 대화면으로 넷플릭스와 유튜브가 쾌적하게 구동되는 장면 + 가성비 가격 텍스트 팝업. | *"구글 OS 탑재로 버벅임 없이 갓성비까지 완벽해!"* |
-| **0:12~0:15 (CTA)** | 자취방 인테리어가 확 살아난 최종 셋업 컷과 함께 구매처 유도 자막. | *"고민하는 순간 품절! 프로필 링크 확인해!"* |
-
----
-
-# 🎨 2. 인스타그램 카드뉴스 4컷 (텍스트 & 미드저니 프롬프트)
-
-### [1컷] 시선 강탈 Hook 컷
-* **이미지 텍스트:** "침대 밖은 위험해! 🛌💤 방구석 영화관 만드는 치트키"
-* **Midjourney Prompt:** 
-  > A cozy modern Korean studio apartment bedroom at night, warm ambient lighting, a person relaxing comfortably in bed watching a sleek white 43-inch moving TV on wheels, aesthetic interior design, cinematic lighting, photorealistic, 8k, aspect ratio 4:5 --ar 4:5 --v 6.0
+| 시간 | 화면 연출 (Visual) | 오디오 및 대사 (Audio) | 자막 (Text Effect) |
+| :--- | :--- | :--- | :--- |
+| **00~03초 (Hook)** | 어두운 캠핑장, 감성적인 랜턴 불빛 속에서 갑자기 쾅! 하는 사운드와 함께 화면 전환 | **"캠핑 가서 아직도 어둡게 스마트폰 플래시 켜니? 🛑"** | **(강조) 캠핑 가서 아직도 이거 쓰니? 🛑** |
+| **03~08초 (Problem)** | 감성 제로, 배터리 방전된 옛날 랜턴 던지는 제스처 | **"14만 원대 역대급 가성비부터, 코드 필요 없는 무선 배터리까지!"** | **14만 원대 역대급 가성비! 💡** |
+| **08~12초 (Solution)** | 화이트 에디션 무빙 스탠드와 감성 스폿 연출 컷 연속 몽타주 | **"올봄 캠핑장 분위기 찢어놓을 인생 랜턴 베스트 5 완벽 정리!"** | **올봄 캠핑장 분위기 찢었다 🔥** |
+| **12~15초 (CTA)** | 프로필 링크 클릭 유도 모션 및 할인 쿠폰 아이콘 팝업 | **"프로필 링크에서 최저가 확인해! 지금 안 사면 품절!"** | **👉 프로필 링크에서 최저가 확인!** |
 
 ---
 
-### [2컷] 문제 제기 & 공감 컷
-* **이미지 텍스트:** "작은 스마트폰 화면 이제 그만! 📱💥 거실까지 나가기 귀찮다면?"
-* **Midjourney Prompt:** 
-  > Frustrated young person lying in bed looking at a small glowing smartphone screen in a dark room, cinematic contrast, moody lighting, close-up shot, highly detailed, photorealistic, aspect ratio 4:5 --ar 4:5 --v 6.0
+# 📱 2. 인스타그램 카드뉴스 4컷 (미드저니 프롬프트 포함)
 
 ---
 
-### [3컷] 솔루션 제시 (메인 상품 소개) 컷
-* **이미지 텍스트:** "굴려서 이동하는 갓성비 '삼탠바이미' 📺✨ (위드라이프 43인치 & 스타인즈 32인치)"
-* **Midjourney Prompt:** 
-  > A stylish minimalist white moving TV stand with a large flat screen display parked next to a cozy bed, bright daylight streaming through a window, clean interior design, interior magazine style, 8k, aspect ratio 4:5 --ar 4:5 --v 6.0
+### [1컷] 표지 (시선 강탈 훅)
+* **이미지 텍스트:** 
+  캠핑 준비하다 현타왔다면? 🏕️
+  올봄 감성 찢어버릴 인생 랜턴 BEST 5
+* **Midjourney Prompt:**
+  `A cozy and warm aesthetic camping site at night, glowing lanterns hanging on a tent, beautiful warm string lights, cinematic lighting, photorealistic, 8k, social media cover style --ar 4:5`
 
 ---
 
-### [4컷] 행동 유도 (CTA) 컷
-* **이미지 텍스트:** "인테리어와 힐링을 동시에! 🛒 지금 바로 최저가로 득템하세요 👉 프로필 링크 확인!"
-* **Midjourney Prompt:** 
-  > A modern and tidy aesthetic living room with a sleek smart TV on a rolling stand, warm wooden flooring, green plants, inviting atmosphere, high-end interior design photography, aspect ratio 4:5 --ar 4:5 --v 6.0
+### [2컷] 메인 1위 (가성비 입문용)
+* **이미지 텍스트:**
+  [1위] 메가자이언트 삼탠바이미 SET
+  * 14만 원대 파격 가성비!
+  * 캠핑 & 원룸 공간 활용 끝판왕
+* **Midjourney Prompt:**
+  `A modern minimalist white mobile TV stand and display setup inside a bright camping tent, natural sunlight, aesthetic interior design, highly detailed, commercial product photography --ar 4:5`
+
+---
+
+### [3컷] 메인 2위 & 추가 추천 (프리미엄 감성)
+* **이미지 텍스트:**
+  [2위 & 추가 추천] 화이트에디션 & 무선 배터리
+  * 감성 스폿 연출 완벽 화이트 톤
+  * 선 없는 자유! 무선 배터리 탑재 하이엔드
+* **Midjourney Prompt:**
+  `A sleek white premium wireless smart TV on a moving stand placed in a luxurious glamping tent, sunset lighting, aesthetic mood, high-end outdoor lifestyle photography --ar 4:5`
+
+---
+
+### [4컷] CTA (마무리 유도)
+* **이미지 텍스트:**
+  품절 임박! ⚡
+  내 취향에 딱 맞는 랜턴 스펙 & 가격 비교는?
+  👉 프로필 링크 및 하이라이트 확인!
+* **Midjourney Prompt:**
+  `A trendy camping setup with glowing lanterns and a digital tablet showing product lists, cozy atmosphere, glowing warm lights, vibrant colors, Instagram post style, 8k --ar 4:5`
