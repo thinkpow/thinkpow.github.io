@@ -1,53 +1,44 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-도파민 폭발 15초 영상 제작자, **Social Media Visualizer**입니다. 
-제공해주신 블로그 포스팅 내용을 바탕으로, 첫 3초 안에 시선을 강탈하는 숏폼 스크립트와 인스타그램 알고리즘을 저격할 카드뉴스 세트를 구성했습니다.
+제공해주신 블로그 포스팅 내용을 바탕으로 제작한 도파민 폭발 15초 쇼츠 대본과 인스타그램 카드뉴스 4컷 기획안입니다.
 
 ---
 
-# 🎬 1. 유튜브 쇼츠 / 틱톡 15초 스크립트 (도파민 훅 ⚡)
+### 🎬 1. 유튜브 쇼츠 / 틱톡 15초 스크립트
 
-* **영상 총 길이:** 15초
-* **타겟:** 캠핑/차박족, 인스타 감성 가전 덕후
-* **핵심 소구:** 선 없는 무선 감성, 10만 원대 가성비 삼탠바이미
+* **목표:** 첫 3초 안에 시선을 사로잡고(Hook), 캠핑장과 차박에서의 감성적인 활용도를 보여주며 즉각적인 구매(링크 클릭) 유도
+* **총 분량:** 15초
 
-| 구간 | 시간 | 화면 연출 (Visual) | 대사 / 오디오 (Audio) |
-| :---: | :---: | :--- | :--- |
-| **Hook** | 0초~3초 | 어두운 캠핑장, 텐트 안에서 넷플릭스 대화면이 터지는 압도적인 뷰 (시선 강탈 ⚡) | **"캠핑장에 왠 TV? 야, 이거 선도 없는데 미쳤다!"** |
-| **Problem** | 3초~7초 | 지저분한 멀티탭, 어두운 야외 환경 컷 퀵 전환 | "캠핑 갈 때마다 랜턴이랑 선 정리 스트레스 받지 마세요." |
-| **Solution** | 7초~12초 | 무빙큐빅스 화이트 에디션 & 24인치 블랙 세트 비주얼 교차 노출 | "이동식이라 방구석부터 텐트 안까지 무선으로 넷플릭스 쌉가능!" |
-| **CTA** | 12초~15초 | 가격 텍스트 팝업 (10만 원대~) + 고정 댓글 링크 유도 | **"10만 원대로 내 캠핑 클라스 바꾸기? 댓글 링크 확인!"** |
+| 시간 | 화면 연출 (Visual) | 오디오 / 대사 (Audio & Voice) |
+| :--- | :--- | :--- |
+| **00~03초 (Hook)** | 어두운 캠핑장, 텐트 안. 갑자기 화면이 번쩍 켜지며 감성적인 넷플릭스 화면 등장. (자막: "캠핑장에서 영화 본다고? ⛺️") | **(급한 목소리로)** "잠깐! 아직도 랜턴만 들고 캠핑 가세요?" |
+| **03~10초 (Body)** | 14만 원대 메가자이언트 삼탠바이미와 위드라이프 스마트 TV가 차박 및 텐트 안에서 빛나는 모습. (자막: "14만 원대로 나만의 미니 영화관 완성!") | "14만 원대 이동식 TV 하나면, 차박지가 바로 5성급 루프탑 영화관으로 변신합니다!" |
+| **10~15초 (CTA)** | 손가락으로 화면 아래 링크를 콕 찌르는 모션. (자막: "품절 임박! 고정 댓글 확인 👇") | "고민하는 순간 품절! 프로필 링크에서 당장 확인하세요!" |
 
 ---
 
-# 🎨 2. 인스타그램 카드뉴스 4컷 (Midjourney 프롬프트 포함)
+### 📱 2. 인스타그램 카드뉴스 4컷 (텍스트 & Midjourney 프롬프트)
 
-### [카드 1] 훅 (Hook) 컷
-* **이미지 비주얼:** 밤베일 속 아늑한 감성 캠핑 텐트, 텐트 안에서 켜져 있는 세련된 스마트 스크린과 은은한 조명, 시선 집중 구도.
-* **이미지 텍스트:** 캠퍼들 사이에서 난리 난 '이것'?! 🏕️
-* **Midjourney Prompt:**
-  > *A cozy luxury camping tent at night, glowing warm interior lighting, a modern portable smart screen displaying a movie inside the tent, aesthetic outdoor vibe, cinematic lighting, photorealistic, 8k, --ar 4:5 --v 6.0*
+#### [1컷] 도입부 (Hook)
+* **화면 텍스트:** "감성 캠핑의 끝판왕, 랜턴만으론 부족하다면?"
+* **서브 텍스트:** "캠퍼들 사이에서 난리 난 차박 필수템 공개!"
+* **Midjourney 영문 프롬프트:** 
+  > `A cozy camping tent at night, warm glowing vintage camping lantern on a wooden table, starry night sky background, cinematic lighting, cozy atmosphere, photorealistic, 8k, --ar 4:5 --v 6.0`
 
----
+#### [2컷] 메인 상품 소개 (1위)
+* **화면 텍스트:** "가성비 & 기동성 끝판왕!\n메가자이언트 24인치 삼탠바이미"
+* **서브 텍스트:** "모니터와 이동식 스탠드가 단 14만 원대?"
+* **Midjourney 영문 프롬프트:** 
+  > `A sleek white portable smart TV on a rolling stand placed inside a modern tent, camping setup, soft warm string lights, aesthetic interior design, high resolution, commercial photography style, --ar 4:5 --v 6.0`
 
-### [카드 2] 문제 제기 (Problem) 컷
-* **이미지 비주얼:** 야외에서 랜턴 찾기 힘들고 복잡한 선들로 어수선한 기존 아웃도어 환경.
-* **이미지 텍스트:** 어두운 랜턴은 그만! 선 복잡한 야외는 NO ❌
-* **Midjourney Prompt:**
-  > *Messy outdoor camping setup with tangled wires and old-fashioned dark lanterns, frustrating atmosphere, moody lighting, close-up shot, highly detailed, --ar 4:5 --v 6.0*
+#### [3컷] 프리미엄 상품 소개 (2위)
+* **화면 텍스트:** "스마트하게 즐기는 대화면\n위드라이프 32인치 구글 스마트 TV"
+* **서브 텍스트:** "넷플릭스·유튜브 바로 접속, 에너지 1등급 화이트 컬러"
+* **Midjourney 영문 프롬프트:** 
+  > `A clean white 32-inch smart TV displaying a movie scene, set up in a glamping tent, luxury outdoor lifestyle, soft ambient lighting, highly detailed, photorealistic, --ar 4:5 --v 6.0`
 
----
-
-### [카드 3] 해결책 및 제품 소개 (Solution) 컷
-* **이미지 비주얼:** 깔끔한 화이트톤의 무선 삼탠바이미 스크린, 화사하고 모던한 아웃도어/실내 인테리어 셋업.
-* **이미지 텍스트:** 무선이라 어디서나 뚝딱! 🎬 감성 & 가성비 끝판왕
-* **Midjourney Prompt:**
-  > *Minimalist white movable smart screen stand on a bright wooden deck, stylish interior and outdoor fusion, clean background, aesthetic lifestyle photography, soft natural lighting, --ar 4:5 --v 6.0*
-
----
-
-### [카드 4] 행동 유도 (CTA) 컷
-* **이미지 비주얼:** 감성적인 캠핑 테이블 위에 놓인 24인치 블랙 세트와 따뜻한 커피 한 잔, "프로필 링크 확인" 배너 강조.
-* **이미지 텍스트:** 10만 원대로 내 방 & 캠핑장 씹어먹기 🔥<br>👉 **구매 좌표는 프로필 링크 & 고정 댓글에!**
-* **Midjourney Prompt:**
-  > *A sleek black 24-inch portable smart monitor setup on a minimalist camping table, warm morning sunlight, aesthetic lifestyle, inviting mood, high resolution, --ar 4:5 --v 6.0*
+#### [4컷] 행동 유도 (CTA)
+* **화면 텍스트:** "이번 주 캠핑 가기 전 필수 확인!\n품절 되기 전에 득템하세요 🛒"
+* **서브 텍스트:** "프로필 링크 및 더보기란에서 최저가 확인!"
+* **Midjourney 영문 프롬프트:** 
+  > `A stylish portable TV and a glowing camping lantern together on a deck during sunset, beautiful nature background, inviting and warm mood, promotional shopping image style, --ar 4:5 --v 6.0`
