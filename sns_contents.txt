@@ -1,44 +1,41 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-제공해주신 블로그 포스팅 내용을 바탕으로 제작한 도파민 폭발 15초 쇼츠 대본과 인스타그램 카드뉴스 4컷 기획안입니다.
+### 1. 유튜브 쇼츠 / 틱톡용 15초 스크립트
+
+* **장르/분위기:** 도파민 폭발, 시선 강탈 홈인테리어 꿀템 소개
+* **출연진:** 나레이션 (빠르고 경쾌한 톤) + 자막 효과음 극대화
+
+| 시간 | 화면 연출 (Visual) | 나레이션 (Audio) & 자막 |
+| :---: | :--- | :--- |
+| **00~03초** | 침대에 누워 OTT를 보다가, 발로 스탠드를 툭 쳐서 거실로 끌고 나가는 다이내믹한 1인칭 시점 숏폼 | **[자막: 집콕러들 당장 멈춰!🚨]**<br>"누워서 TV 보다가 화장실 갈 때도 끌고 간다고?!" |
+| **03~08초** | 10만 원대 가성비 블랙(메가자이언트)과 감성 폭발 화이트(와이드뷰 QLED) 제품의 실제 사용 컷 전환 | "타공 필요 없고, 선 정리 싹 끝난 올인원 '삼탠바이미' 세트!" |
+| **08~12초** | QLED의 선명한 화질과 깔끔한 무빙스탠드 이동 모습 클로즈업 | "원룸은 10만 원대 가성비로, 인스타 감성은 화이트 QLED로 끝내자고!" |
+| **12~15초** | 고정 댓글 및 더보기란 링크 유도 화면 | **[자막: 품절 임박! 🔗 링크 확인]**<br>"가격 오르기 전에 지금 당장 고고!" |
 
 ---
 
-### 🎬 1. 유튜브 쇼츠 / 틱톡 15초 스크립트
+### 2. 인스타그램 카드뉴스 4컷 기획 및 이미지 프롬프트
 
-* **목표:** 첫 3초 안에 시선을 사로잡고(Hook), 캠핑장과 차박에서의 감성적인 활용도를 보여주며 즉각적인 구매(링크 클릭) 유도
-* **총 분량:** 15초
+#### [컷 1] 오프닝 훅 (Hook)
+* **카드 텍스트:** 
+  "침실에서 보다 거실로 쓱- 🛋️<br>인스타 감성 홈시네마 끝판왕 등장!"
+* **Midjourney Prompt:**
+  `A cozy minimalist bedroom with a modern portable smart TV on a rolling white stand, soft warm sunlight streaming through the window, aesthetic interior design, hyper-realistic, photorealistic, 8k resolution, shot on 35mm lens --ar 4:5 --v 6.0`
 
-| 시간 | 화면 연출 (Visual) | 오디오 / 대사 (Audio & Voice) |
-| :--- | :--- | :--- |
-| **00~03초 (Hook)** | 어두운 캠핑장, 텐트 안. 갑자기 화면이 번쩍 켜지며 감성적인 넷플릭스 화면 등장. (자막: "캠핑장에서 영화 본다고? ⛺️") | **(급한 목소리로)** "잠깐! 아직도 랜턴만 들고 캠핑 가세요?" |
-| **03~10초 (Body)** | 14만 원대 메가자이언트 삼탠바이미와 위드라이프 스마트 TV가 차박 및 텐트 안에서 빛나는 모습. (자막: "14만 원대로 나만의 미니 영화관 완성!") | "14만 원대 이동식 TV 하나면, 차박지가 바로 5성급 루프탑 영화관으로 변신합니다!" |
-| **10~15초 (CTA)** | 손가락으로 화면 아래 링크를 콕 찌르는 모션. (자막: "품절 임박! 고정 댓글 확인 👇") | "고민하는 순간 품절! 프로필 링크에서 당장 확인하세요!" |
+#### [컷 2] 메인 1위 소개 (가성비 끝판왕)
+* **카드 텍스트:** 
+  "💰 10만 원대 역대급 가성비!<br>메가자이언트 24인치 블랙 세트<br>• 복잡한 조립 NO! 배송받고 바로 사용"
+* **Midjourney Prompt:**
+  `A sleek black 24-inch smart TV on a compact mobile stand in a cozy modern studio apartment, dark mood lighting, high-tech vibe, interior design magazine style, cinematic lighting, 8k --ar 4:5 --v 6.0`
 
----
+#### [컷 3] 메인 2위 소개 (화이트 인테리어 저격)
+* **카드 텍스트:** 
+  "✨ 화이트톤 인테리어 치트키!<br>와이드뷰 32인치 QLED 화이트 에디션<br>• 선명한 화질과 감성 디자인의 만남"
+* **Midjourney Prompt:**
+  `A gorgeous bright white living room with a 32-inch QLED smart TV on a minimalist white rolling stand, pastel aesthetic, plants, cozy blanket on a sofa, natural soft lighting, photorealistic --ar 4:5 --v 6.0`
 
-### 📱 2. 인스타그램 카드뉴스 4컷 (텍스트 & Midjourney 프롬프트)
-
-#### [1컷] 도입부 (Hook)
-* **화면 텍스트:** "감성 캠핑의 끝판왕, 랜턴만으론 부족하다면?"
-* **서브 텍스트:** "캠퍼들 사이에서 난리 난 차박 필수템 공개!"
-* **Midjourney 영문 프롬프트:** 
-  > `A cozy camping tent at night, warm glowing vintage camping lantern on a wooden table, starry night sky background, cinematic lighting, cozy atmosphere, photorealistic, 8k, --ar 4:5 --v 6.0`
-
-#### [2컷] 메인 상품 소개 (1위)
-* **화면 텍스트:** "가성비 & 기동성 끝판왕!\n메가자이언트 24인치 삼탠바이미"
-* **서브 텍스트:** "모니터와 이동식 스탠드가 단 14만 원대?"
-* **Midjourney 영문 프롬프트:** 
-  > `A sleek white portable smart TV on a rolling stand placed inside a modern tent, camping setup, soft warm string lights, aesthetic interior design, high resolution, commercial photography style, --ar 4:5 --v 6.0`
-
-#### [3컷] 프리미엄 상품 소개 (2위)
-* **화면 텍스트:** "스마트하게 즐기는 대화면\n위드라이프 32인치 구글 스마트 TV"
-* **서브 텍스트:** "넷플릭스·유튜브 바로 접속, 에너지 1등급 화이트 컬러"
-* **Midjourney 영문 프롬프트:** 
-  > `A clean white 32-inch smart TV displaying a movie scene, set up in a glamping tent, luxury outdoor lifestyle, soft ambient lighting, highly detailed, photorealistic, --ar 4:5 --v 6.0`
-
-#### [4컷] 행동 유도 (CTA)
-* **화면 텍스트:** "이번 주 캠핑 가기 전 필수 확인!\n품절 되기 전에 득템하세요 🛒"
-* **서브 텍스트:** "프로필 링크 및 더보기란에서 최저가 확인!"
-* **Midjourney 영문 프롬프트:** 
-  > `A stylish portable TV and a glowing camping lantern together on a deck during sunset, beautiful nature background, inviting and warm mood, promotional shopping image style, --ar 4:5 --v 6.0`
+#### [컷 4] CTA (행동 유도) 마무리
+* **카드 텍스트:** 
+  "고민하는 사이 품절 임박! 🚨<br>나만의 스마트 무빙 공간을 완성해 보세요.<br>👉 프로필 링크 & 더보기 확인!"
+* **Midjourney Prompt:**
+  `A stylish young person relaxing on a comfortable bed, watching a bright smart TV on a mobile stand in a warm aesthetic bedroom at night, glowing screen light, cozy atmosphere, cinematic --ar 4:5 --v 6.0`
