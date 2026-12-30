@@ -1,61 +1,53 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-도파민 폭발 15초 숏폼 스크립트와 인스타그램 카드뉴스 기획안입니다.
+도파민 폭발 15초 영상 제작자, **Social Media Visualizer**입니다. 
+제공해주신 블로그 포스팅 내용을 바탕으로, 첫 3초 안에 시선을 강탈하는 숏폼 스크립트와 인스타그램 알고리즘을 저격할 카드뉴스 세트를 구성했습니다.
 
 ---
 
-# 🎬 1. 유튜브 쇼츠 / 틱톡 15초 숏폼 스크립트 (도파민 훅 포함)
+# 🎬 1. 유튜브 쇼츠 / 틱톡 15초 스크립트 (도파민 훅 ⚡)
 
-* **영상 길이:** 15초
-* **타겟:** 감성 캠핑과 실용성을 동시에 챙기고 싶은 캠퍼
-* **연출 포인트:** 첫 3초 만에 시선을 사로잡는 강렬한 비주얼과 자막 펀치라인으로 이탈률 방지
+* **영상 총 길이:** 15초
+* **타겟:** 캠핑/차박족, 인스타 감성 가전 덕후
+* **핵심 소구:** 선 없는 무선 감성, 10만 원대 가성비 삼탠바이미
 
-| 시간 | 화면 연출 (Visual) | 오디오 및 대사 (Audio) | 자막 (Text Effect) |
-| :--- | :--- | :--- | :--- |
-| **00~03초 (Hook)** | 어두운 캠핑장, 감성적인 랜턴 불빛 속에서 갑자기 쾅! 하는 사운드와 함께 화면 전환 | **"캠핑 가서 아직도 어둡게 스마트폰 플래시 켜니? 🛑"** | **(강조) 캠핑 가서 아직도 이거 쓰니? 🛑** |
-| **03~08초 (Problem)** | 감성 제로, 배터리 방전된 옛날 랜턴 던지는 제스처 | **"14만 원대 역대급 가성비부터, 코드 필요 없는 무선 배터리까지!"** | **14만 원대 역대급 가성비! 💡** |
-| **08~12초 (Solution)** | 화이트 에디션 무빙 스탠드와 감성 스폿 연출 컷 연속 몽타주 | **"올봄 캠핑장 분위기 찢어놓을 인생 랜턴 베스트 5 완벽 정리!"** | **올봄 캠핑장 분위기 찢었다 🔥** |
-| **12~15초 (CTA)** | 프로필 링크 클릭 유도 모션 및 할인 쿠폰 아이콘 팝업 | **"프로필 링크에서 최저가 확인해! 지금 안 사면 품절!"** | **👉 프로필 링크에서 최저가 확인!** |
-
----
-
-# 📱 2. 인스타그램 카드뉴스 4컷 (미드저니 프롬프트 포함)
+| 구간 | 시간 | 화면 연출 (Visual) | 대사 / 오디오 (Audio) |
+| :---: | :---: | :--- | :--- |
+| **Hook** | 0초~3초 | 어두운 캠핑장, 텐트 안에서 넷플릭스 대화면이 터지는 압도적인 뷰 (시선 강탈 ⚡) | **"캠핑장에 왠 TV? 야, 이거 선도 없는데 미쳤다!"** |
+| **Problem** | 3초~7초 | 지저분한 멀티탭, 어두운 야외 환경 컷 퀵 전환 | "캠핑 갈 때마다 랜턴이랑 선 정리 스트레스 받지 마세요." |
+| **Solution** | 7초~12초 | 무빙큐빅스 화이트 에디션 & 24인치 블랙 세트 비주얼 교차 노출 | "이동식이라 방구석부터 텐트 안까지 무선으로 넷플릭스 쌉가능!" |
+| **CTA** | 12초~15초 | 가격 텍스트 팝업 (10만 원대~) + 고정 댓글 링크 유도 | **"10만 원대로 내 캠핑 클라스 바꾸기? 댓글 링크 확인!"** |
 
 ---
 
-### [1컷] 표지 (시선 강탈 훅)
-* **이미지 텍스트:** 
-  캠핑 준비하다 현타왔다면? 🏕️
-  올봄 감성 찢어버릴 인생 랜턴 BEST 5
+# 🎨 2. 인스타그램 카드뉴스 4컷 (Midjourney 프롬프트 포함)
+
+### [카드 1] 훅 (Hook) 컷
+* **이미지 비주얼:** 밤베일 속 아늑한 감성 캠핑 텐트, 텐트 안에서 켜져 있는 세련된 스마트 스크린과 은은한 조명, 시선 집중 구도.
+* **이미지 텍스트:** 캠퍼들 사이에서 난리 난 '이것'?! 🏕️
 * **Midjourney Prompt:**
-  `A cozy and warm aesthetic camping site at night, glowing lanterns hanging on a tent, beautiful warm string lights, cinematic lighting, photorealistic, 8k, social media cover style --ar 4:5`
+  > *A cozy luxury camping tent at night, glowing warm interior lighting, a modern portable smart screen displaying a movie inside the tent, aesthetic outdoor vibe, cinematic lighting, photorealistic, 8k, --ar 4:5 --v 6.0*
 
 ---
 
-### [2컷] 메인 1위 (가성비 입문용)
-* **이미지 텍스트:**
-  [1위] 메가자이언트 삼탠바이미 SET
-  * 14만 원대 파격 가성비!
-  * 캠핑 & 원룸 공간 활용 끝판왕
+### [카드 2] 문제 제기 (Problem) 컷
+* **이미지 비주얼:** 야외에서 랜턴 찾기 힘들고 복잡한 선들로 어수선한 기존 아웃도어 환경.
+* **이미지 텍스트:** 어두운 랜턴은 그만! 선 복잡한 야외는 NO ❌
 * **Midjourney Prompt:**
-  `A modern minimalist white mobile TV stand and display setup inside a bright camping tent, natural sunlight, aesthetic interior design, highly detailed, commercial product photography --ar 4:5`
+  > *Messy outdoor camping setup with tangled wires and old-fashioned dark lanterns, frustrating atmosphere, moody lighting, close-up shot, highly detailed, --ar 4:5 --v 6.0*
 
 ---
 
-### [3컷] 메인 2위 & 추가 추천 (프리미엄 감성)
-* **이미지 텍스트:**
-  [2위 & 추가 추천] 화이트에디션 & 무선 배터리
-  * 감성 스폿 연출 완벽 화이트 톤
-  * 선 없는 자유! 무선 배터리 탑재 하이엔드
+### [카드 3] 해결책 및 제품 소개 (Solution) 컷
+* **이미지 비주얼:** 깔끔한 화이트톤의 무선 삼탠바이미 스크린, 화사하고 모던한 아웃도어/실내 인테리어 셋업.
+* **이미지 텍스트:** 무선이라 어디서나 뚝딱! 🎬 감성 & 가성비 끝판왕
 * **Midjourney Prompt:**
-  `A sleek white premium wireless smart TV on a moving stand placed in a luxurious glamping tent, sunset lighting, aesthetic mood, high-end outdoor lifestyle photography --ar 4:5`
+  > *Minimalist white movable smart screen stand on a bright wooden deck, stylish interior and outdoor fusion, clean background, aesthetic lifestyle photography, soft natural lighting, --ar 4:5 --v 6.0*
 
 ---
 
-### [4컷] CTA (마무리 유도)
-* **이미지 텍스트:**
-  품절 임박! ⚡
-  내 취향에 딱 맞는 랜턴 스펙 & 가격 비교는?
-  👉 프로필 링크 및 하이라이트 확인!
+### [카드 4] 행동 유도 (CTA) 컷
+* **이미지 비주얼:** 감성적인 캠핑 테이블 위에 놓인 24인치 블랙 세트와 따뜻한 커피 한 잔, "프로필 링크 확인" 배너 강조.
+* **이미지 텍스트:** 10만 원대로 내 방 & 캠핑장 씹어먹기 🔥<br>👉 **구매 좌표는 프로필 링크 & 고정 댓글에!**
 * **Midjourney Prompt:**
-  `A trendy camping setup with glowing lanterns and a digital tablet showing product lists, cozy atmosphere, glowing warm lights, vibrant colors, Instagram post style, 8k --ar 4:5`
+  > *A sleek black 24-inch portable smart monitor setup on a minimalist camping table, warm morning sunlight, aesthetic lifestyle, inviting mood, high resolution, --ar 4:5 --v 6.0*
