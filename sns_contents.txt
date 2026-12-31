@@ -1,56 +1,59 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-블로그 포스팅의 핵심 내용을 바탕으로 기획한 **15초 숏폼 대본**과 **인스타그램 카드뉴스 세트**입니다.
+도파민 폭발 15초 숏폼 스크립트와 인스타그램 카드뉴스 프레젠테이션 세트를 공개합니다!
 
 ---
 
-# 🎬 1. 유튜브 쇼츠 / 틱톡용 15초 숏폼 대본
+### 🎬 1. 유튜브 쇼츠 / 틱톡 15초 숏폼 스크립트
+* **타겟:** 집콕하며 넷플릭스·유튜브를 달고 사는 2030 자취생 및 홈인테리어 관심층
+* **기획 의도:** 첫 3초 안에 '선 없는 자유'라는 시각적 충격과 질문을 던져 이탈률을 0%로 만들고, 가성비 대안까지 빠르게 꽂아 넣는 구조.
 
-> **💡 도파민 폭발 훅 전략:** 첫 3초 안에 "침대에서 안 나가는 사람"의 공감을 강하게 저격하고, "콘센트 없이 쓰는 무선 TV"라는 반전 포인트를 던져 이탈률을 0%로 만듭니다.
-
-* **[0:00 ~ 0:03] 훅 (Hook)**
-  * **화면 연출:** 침대에 누워서 발가락 까딱거리며 넷플릭스 보다가, TV 보러 거실로 갈 때 선 뽑으려고 귀찮아하는 리얼한 모습.
-  * **자막:** "제발... 침대에서 TV 좀 끌고 나오지 마라유 ㅠㅠ"
-  * **나레이션 (효과음 휙-!):** "아직도 콘센트 찾아다니면서 TV 끌고 다니니?"
-
-* **[0:03 ~ 0:10] 전개 (Body)**
-  * **화면 연출:** 무선 배터리가 내장된 삼탠바이미를 베란다나 침실로 선 없이 가볍게 밀고 들어가는 힙한 인테리어 샷.
-  * **자막:** "선 없음 주의! 🚫 배터리 내장형 삼탠바이미"
-  * **나레이션:** "이거 하나면 거실, 침실, 심지어 베란다까지 선 걸리적거림 없이 통째로 이동 가능하다고!"
-
-* **[0:10 ~ 0:15] 결말 및 CTA (Call to Action)**
-  * **화면 연출:** QLED의 선명한 화질과 함께 가성비 모델부터 프리미엄 무선 모델까지 가격대가 슥 지나가는 화면.
-  * **자막:** "원룸 홈시네마 끝판왕! 프로필 링크 확인 🔗"
-  * **나레이션:** "가성비부터 무선까지, 내 방을 영화관으로 만드는 법! 지금 바로 댓글 링크 확인해!"
+| 구간 (초) | 화면 연출 (Visual) | 내레이션 / 대사 (Audio) |
+| :---: | :--- | :--- |
+| **0~3초 (Hook)** | 침대에 누워있던 사람이 거실 창가, 테라스까지 전원선 없이 TV를 밀고 이동하는 스피디한 컷. 화면 중앙에 강렬한 자막 폭발: **"선 있는 TV 아직도 씁니까?"** | "집 안 어디든 나만의 영화관이 된다고? 전원선 지옥 탈출하는 삼탠바이미 BEST 4!" |
+| **3~10초 (Core)** | 1) 배터리 내장형 모델 (선 없이 베란다에서 쓰는 모습)<br>2) 40인치 대화면으로 몰입감 있게 OTT 보는 모습 | "콘센트 찾아 삼만리 하지 마세요! 선 없는 무선 배터리형부터 압도적인 40인치 대화면까지!" |
+| **10~15초 (CTA)** | 20만 원대 초저가 입문형 제품 컷과 함께 프로필 링크 아이콘 반짝임 | "가성비 자취방 세컨 TV 찾았다면? 프로필 링크에서 당장 확인해!" |
 
 ---
 
-# 📱 2. 인스타그램 카드뉴스 4컷 세트
+### 🖼️ 2. 인스타그램 카드뉴스 4컷 (이미지 프롬프트 + 텍스트)
 
----
+#### [1컷] 커버: 시선을 사로잡는 훅
+* **Visual Prompt (Midjourney):**
+  > A cozy, modern minimalist living room at twilight, a sleek white movable smart TV stand (Stanbyme style) standing near a large window, warm ambient lighting, highly detailed, photorealistic, interior design magazine style, 8k resolution --ar 4:5 --v 6.0
+* **Card Text:**
+  * **상단 배지:** 10년 차 MD가 엄선한 
+  * **메인 타이틀:** "거실·침실 인테리어를 완성하는 삼탠바이미 BEST 4"
+  * **하단 텍스트:** (옆으로 넘겨서 실패 없는 가이드 확인하기 👉)
 
-### [컷 1] 오프닝 훅 (Attention)
-* **이미지 텍스트:** "침대 밖은 위험해! 🛌 내 방을 영화관으로 만드는 가장 완벽한 방법"
-* **Midjourney 프롬프트:**
-  > A cozy, modern minimalist Korean studio apartment bedroom at night, a sleek white 32-inch smart TV on a movable white rolling stand next to a comfortable bed, warm ambient lighting, cinematic glow from the TV screen showing a movie, photorealistic, interior design magazine style, 8k resolution, aspect ratio 4:5 `--ar 4:5` `--v 6.0`
+#### [2컷] 메인 추천 1: 무선 배터리형 프리미엄
+* **Visual Prompt (Midjourney):**
+  > A bright and airy modern bedroom, a premium white portable smart TV with a built-in battery being moved effortlessly, neat wire-free setup, soft morning sunlight, aesthetic lifestyle photography, 8k --ar 4:5 --v 6.0
+* **Card Text:**
+  * **Title:** 01. 무선 배터리형 화이트 에디션
+  * **Price:** 425,360원
+  * **Point:** 
+    * 🔌 **전원선 제약 제로!** 내장 배터리 탑재
+    * 🎨 QLED 고화질로 극대화된 OTT 몰입감
+    * "집안 어디든 선 걸림 없이 자유롭게 이동하세요!"
 
----
+#### [3컷] 메인 추천 2: 대화면 40인치 시네마틱
+* **Visual Prompt (Midjourney):**
+  > A stylish living room with a large 40-inch movable smart TV displaying a cinematic movie scene, cozy sofa, warm cinematic lighting, high-end interior styling, 8k resolution --ar 4:5 --v 6.0
+* **Card Text:**
+  * **Title:** 02. 대화면 40인치 구글 스마트 TV
+  * **Price:** 367,000원
+  * **Point:**
+    * 📺 답답함 없는 **압도적인 40인치 대화면**
+    * 🤖 구글 TV OS 탑재로 넷플릭스·유튜브 다이렉트 실행
+    * "영화·스포츠 마니아라면 무조건 이 거대한 몰입감!"
 
-### [컷 2] 메인 추천 1 - 가성비 끝판왕 (Value)
-* **이미지 텍스트:** "30만 원대 QLED 화이트 에디션! 💡 가성비 & 인테리어 모두 잡은 입문용 세트"
-* **Midjourney 프롬프트:**
-  > Bright and airy modern living room interior, a sleek white 32-inch QLED smart TV on a minimalist white mobile stand, clean aesthetic, sunlight streaming through a window, houseplants, high-end interior photography, hyper-detailed, 8k, aspect ratio 4:5 `--ar 4:5` `--v 6.0`
-
----
-
-### [컷 3] 메인 추천 2 - 무선 배터리 프리미엄 (Desire)
-* **이미지 텍스트:** "콘센트 프리덤! ⚡ 선 걸림 없이 베란다까지 끌고 가는 프리미엄 Air 배터리"
-* **Midjourney 프롬프트:**
-  > A modern apartment balcony or bright sunroom, a wireless smart TV on a movable stand standing freely with no power cords attached, relaxing atmosphere, cozy aesthetic, high-end lifestyle photography, cinematic lighting, 8k, aspect ratio 4:5 `--ar 4:5` `--v 6.0`
-
----
-
-### [컷 4] 마무리 및 CTA (Action)
-* **이미지 텍스트:** "LG부터 초가성비 10만 원대까지! 🛒 나에게 딱 맞는 삼탠바이미 추천 TOP 4 👉 프로필 링크 확인!"
-* **Midjourney 프롬프트:**
-  > A stylish, modern living space showcasing multiple smart TV mobile stands arranged neatly, warm cozy lighting, aesthetic home appliances, commercial product photography style, clean background, 8k, aspect ratio 4:5 `--ar 4:5` `--v 6.0`
+#### [4컷] 추가 추천 및 마무리 (CTA)
+* **Visual Prompt (Midjourney):**
+  > A minimalist and clean study room with a budget-friendly 32-inch movable smart TV, neat desk setup, warm and cozy aesthetic, photorealistic --ar 4:5 --v 6.0
+* **Card Text:**
+  * **Title:** 03 & 04. 실속형·초저가 입문 패키지
+  * **Price:** 24만 원대~
+  * **Point:**
+    * 예산 절약 32인치 세트 & 원룸 자취방 추천 초저가 모델
+    * **"자세한 스펙과 최저가 구매처는 프로필 링크 또는 댓글을 확인하세요!"**
