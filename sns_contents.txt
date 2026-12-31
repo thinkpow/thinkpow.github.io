@@ -1,40 +1,58 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-### 🎬 1. 유튜브 쇼츠 / 틱톡 15초 숏폼 스크립트
-
-* **총 분량:** 15초
-* **타겟 키워드:** 캠핑용 랜턴, 삼탠바이미
-
-| 시간 | 화면 구성 및 자막 (Visual & Text) | 나레이션 / 대사 (Audio) |
-| :--- | :--- | :--- |
-| **0초~3초 (Hook)** | 캠핑장에서 어두운 밤, 감성적인 캠핑용 랜턴 클로즈업. 갑자기 화면이 번쩍이며 무빙 스마트 TV가 켜지는 반전 연출.<br>**[자막] "캠핑용 랜턴만 찾다니... 💡 대참사 납니다!"** | "캠핑 가서 랜턴만 켜고 계세요? 진정한 감성은 여기서 갈립니다!" |
-| **3초~10초 (Body)** | 와이드뷰 삼탠바이미 V3와 43인치 대화면이 캠핑장 텐트 옆에 세련되게 세팅된 모습. OTT 화면이 선명하게 재생되는 씬.<br>**[자막] "랜턴 옆에 '이것' 하나면 야외 영화관 뚝딱!"** | "은은한 랜턴 빛 옆에 QLED 무빙 스마트 TV 하나면, 캠핑장이 힙한 야외 영화관으로 변신해요!" |
-| **10초~15초 (CTA)** | 배터리 무선 모델 및 이동식 스탠드의 편리함을 보여주며, 프로필 링크 또는 고정 댓글 유도.<br>**[자막] "실내외 200% 활용! 특가 링크 고정 댓글 확인!"** | "콘센트 걱정 없는 무선 배터리까지! 품절되기 전에 지금 바로 확인하세요!" |
+도파민 폭발 15초 영상 제작자, **Social Media Visualizer**입니다. 
+제공해주신 블로그 포스트(캠핑 랜턴 트렌드와 결합된 스마트 디스플레이 가전)의 핵심을 요약하여, 첫 3초 안에 시선을 강탈하는 숏폼 스크립트와 인스타그램 카드뉴스 세트를 기획했습니다.
 
 ---
 
-### 📸 2. 인스타그램 카드뉴스 4컷 & 미드저니 프롬프트
+# 🎬 1. 유튜브 쇼츠 / 틱톡 15초 숏폼 스크립트
 
-#### [1컷] 오프닝 훅 (Attention)
+* **영상 총 길이:** 15초
+* **타겟:** 감성 캠핑족 & 자취방/방구석 인테리어에 진심인 2030
+* **톤앤매너:** 속도감 있는 편집, 자극적이고 직관적인 훅, 위트 있는 대사
+
+| 구간 | 시간 | 화면 연출 (Visual) | 대사 및 효과음 (Audio / Voice Over) |
+| :--- | :--- | :--- | :--- |
+| **🚨 훅 (Hook)** | **0~3초** | 캠핑장에서 폰 화면만 보며 한숨 쉬는 사람 모습 ➡️ 갑자기 화면이 32인치 대화면으로 확 전환되며 인싸 캠핑장으로 변신! | **(효과음: 삐비빅- 쾅!)** "캠핑 가서 폰 화면으로 넷플릭스 보냐? 레전드 갓성비 가전 떴다!" |
+| **⚡ 전개 (Body)** | **3~10초** | - 화이트 컬러 32인치 스마트 TV(원룸/캠핑)<br>- 침실에서 거실로 부드럽게 이동하는 삼탠바이미 40인치 | "전기요금 1등급에 안드로이드 탑재! 원룸이랑 캠핑장 다 씹어먹는 32인치 구글 TV!"<br>"침실 가고 싶어? 거실로 끌고 가! 움직이는 홈시네마 삼탠바이미까지!" |
+| **🔥 클로징 (CTA)** | **10~15초** | 가격 배너(22만원대~) 강조 및 고정 댓글/더보기란 터치하는 손가락 모션 | "이 스펙에 이 가격 실화냐? 룸메이트, 캠핑 메이트 한테 당장 공유해! 구매 링크는 댓글에!" *(찰칵 효과음)* |
+
+---
+
+# 📱 2. 인스타그램 카드뉴스 4컷 세트
+
+### [1컷] 오프닝 훅 (Attention)
 * **화면 텍스트:** 
-  "캠핑용 랜턴만 찾으셨나요? 💡<br>올봄 야외 활동 200% 즐기는 법!"
-* **Midjourney 프롬프트:**
-  > A cozy and aesthetic campsite at night, glowing vintage camping lantern on a wooden table, warm ambient string lights, blurred background of a modern white movable smart TV glowing softly, cinematic lighting, photorealistic, 8k, social media feed style --ar 4:5 --v 6.0
+  > "캠핑용 랜턴만 찾다가 인생 가전 발견함..."
+  > 캠핑부터 자취방까지 찢어버린 역대급 갓성비 디스플레이 2선! 🔥
+* **Midjourney Prompt:**
+  > A cozy and aesthetic campsite at night with warm string lights and a modern white 32-inch smart TV glowing softly inside a tent, cinematic lighting, hyper-realistic, 8k, social media aesthetic --ar 4:5 --v 6.0
 
-#### [2컷] 메인 소구점 (Problem & Solution)
+### [2컷] 메인 상품 A 소개 (Value)
 * **화면 텍스트:**
-  "랜턴 옆에 '이것' 하나면<br>캠핑장이 영화관으로 변신 🎬"
-* **Midjourney 프롬프트:**
-  > A sleek white QLED smart TV on a mobile stand placed next to a luxury camping tent, outdoor night setting, playing a vibrant movie scene on screen, surrounded by warm fairy lights and a camping lantern, cozy atmosphere, high-end lifestyle photography --ar 4:5 --v 6.0
+  > ⛺ 원룸·캠핑장 1티어 갓성비!
+  > **위드라이프 구글 스마트 32인치 TV (화이트)**
+  > - 전기요금 걱정 없는 에너지 1등급 ⚡
+  > - 넷플릭스·유튜브 바로 OK! (안드로이드 OS 탑재)
+  > - 💰 220,000원
+* **Midjourney Prompt:**
+  > A sleek minimalist white 32-inch smart TV displaying a vibrant nature documentary in a cozy modern studio apartment, warm ambient lighting, highly detailed interior design photography --ar 4:5 --v 6.0
 
-#### [3컷] 제품 특장점 (Benefit)
+### [3컷] 메인 상품 B 소개 (Upgrade)
 * **화면 텍스트:**
-  "거실, 테라스, 캠핑장 어디서나!<br>무선 배터리 & 이동식 무빙 TV 📺"
-* **Midjourney 프롬프트:**
-  > A stylish white movable smart TV with a built-in battery standing on a bright balcony overlooking a sunset, minimalist interior design mixed with outdoor vibe, sleek and modern, editorial photography, highly detailed --ar 4:5 --v 6.0
+  > 움직이는 홈시네마 완성형! 🎬
+  > **위드라이프 스마트 40인치 삼탠바이미**
+  > - 침실, 거실, 주방 어디든 내 맘대로 롤링 무빙 스탠드!
+  > - 몰입감 폭발하는 40인치 대화면
+  > - 💰 367,000원
+* **Midjourney Prompt:**
+  > A trendy 40-inch white movable smart TV on a rolling stand positioned next to a cozy bed in a bright Scandinavian bedroom, aesthetic lifestyle photography, soft morning light --ar 4:5 --v 6.0
 
-#### [4컷] 행동 유도 (Call to Action)
+### [4컷] 콜투액션 (CTA)
 * **화면 텍스트:**
-  "품절 임박 특가 혜택!<br>지금 바로 프로필 링크 확인 👉"
-* **Midjourney 프롬프트:**
-  > Flat lay of trendy camping gear including a stylish white camping lantern, a smartphone showing a shopping cart icon, pastel tones, clean background, minimalist aesthetic, e-commerce product promotion style --ar 4:5 --v 6.0
+  > "품절되기 전에 너만 몰랐던 최저가 확인해!" 🏃💨
+  > 
+  > 👉 **프로필 링크 또는 더보기란 클릭!**
+  > *(이 포스팅은 쿠팡 파트너스 활동의 일환으로 수수료를 제공받습니다)*
+* **MidjourneyPrompt:**
+  > A happy young woman relaxing on a comfortable sofa and pointing at a glowing smart screen, warm and inviting atmosphere, clean aesthetic, high-end commercial style photography --ar 4:5 --v 6.0
