@@ -1,56 +1,58 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-### 1. 유튜브 쇼츠 / 틱톡용 15초 숏폼 스크립트
-
-* **장르/분위기:** 도파민 폭발, 반전 유도, 트렌디한 자막 효과
-* **총 분량:** 15초
+도파민 폭발 15초 영상 제작자, **Social Media Visualizer**입니다. 
+제공해주신 블로그 포스팅의 핵심 내용을 바탕으로 첫 3초 안에 시선을 강탈하는 숏폼 스크립트와 인스타그램 카드뉴스 세트를 기획했습니다.
 
 ---
 
-**(00:00 ~ 00:03) [Hook 구간 - 시선 강탈]**
-> **(자막 폭발 효과 + 깜빡이는 랜턴 화면)**
-> **나레이터(급한 목소리):** "캠핑 가서 또 멍때리고 랜턴 불빛만 보고 계실 거예요?"
+# 🎬 1. 유튜브 쇼츠 / 틱톡용 15초 스크립트 (도파민 폭발 훅 포함)
 
-**(00:03 ~ 00:09) [Problem & Solution 구간 - 핵심 전환]**
-> **(화면 전환: 어두운 텐트 안에서 넷플릭스를 즐기는 무빙큐빅스 삼탠바이미 감성 샷)**
-> **나레이터:** "요즘 캠퍼들은 랜턴 대신 이거 씁니다! 텐트 안이 완벽한 영화관으로 변신하는 '삼탠바이미'!"
+* **영상 총 길이:** 15초
+* **타겟:** 캠핑과 차박을 즐기며 뻔한 감성에서 벗어나고 싶은 MZ세대 캠퍼
+* **비주얼 연출 포인트:** 어두운 캠핑장에서 스마트폰 대신 거대한 스마트 TV 화면으로 넷플릭스를 보며 환호하는 압도적인 비주얼로 시작.
 
-**(00:09 ~ 00:15) [CTA 구간 - 구매 유도]**
-> **(화면 전환: 10만 원대 초가성비 프리토스 스탠드 + 고정 링크 그래픽)**
-> **나레이터:** "설치 걱정 없고 10만 원대부터? 프로필 링크에서 당장 확인하세요!"
-
----
+| 구간 | 시간 | 화면 연출 (Visual) | 대사 및 효과음 (Audio) |
+| :---: | :---: | :--- | :--- |
+| **Hook** | 0s ~ 3s | 어두운 캠핑장, 감성 랜턴 대신 **초대형 화면으로 빛나는 스마트 TV**를 비추며 급격한 줌인! | **(효과음: ⚡지지직- 쾅!)**<br>"잠깐! 아직도 캠핑장에서 어두운 랜턴만 켜고 계세요?!" |
+| **Body** | 3s ~ 10s | 텐트 안과 타프 아래를 자유롭게 이동하며 넷플릭스를 즐기는 '삼탠바이미' 무빙 컷 연속 재생 | "랜턴 불빛 아래 스마트폰 작은 화면은 이제 10년 차 MD가 강력 금지!<br>빛과 영상을 동시에 잡는 **야외용 스마트 TV** 하나면 끝!" |
+| **CTA** | 10s ~ 15s | 화이트 에너지 1등급 스펙 텍스트 팝업 + 고정 댓글/설명란 링크 가리키는 손가락 모션 | "전기 부담 0%에 감성까지 폭발하는 야외 시네마 세트!<br>지금 바로 프로필 링크에서 확인하세요!" |
 
 ---
 
-### 2. 인스타그램 카드뉴스 4컷 (텍스트 & Midjourney 프롬프트)
+# 🎨 2. 인스타그램 카드뉴스 4컷 (텍스트 & Midjourney 프롬프트)
 
-#### [1컷] 도입부 (Hook)
-* **화면 텍스트:** 
-  > "캠핑용 랜턴은 이제 잊으세요!"
-  > 올봄, 캠퍼들의 밤을 뒤집어 놓은 치트키 🔥
-* **Visual Prompt (Midjourney):**
-  > `A cozy camping tent interior at night, warm string lights, a sleek modern portable smart TV on a rolling stand displaying a glowing fireplace scene, cinematic lighting, photorealistic, 8k, --ar 4:5 --v 6.0`
+### [1컷] 시선 강탈 훅 (Hook Slide)
+* **카드 텍스트:** 
+  > "캠핑용 랜턴, 아직도 사시나요? 🏕️"
+  > "10년 차 MD가 숨겨둔 **야외 감성 치트키** 오픈!"
+* **Midjourney 프롬프트:**
+  > `A cozy camping site at night, glowing warm string lights and a bright modern white portable smart TV displaying a vibrant movie scene inside a luxury bell tent, cinematic lighting, hyper-realistic, 8k, photorealistic --ar 4:5 --v 6.0`
 
-#### [2컷] 메인 리뷰 상품 A (밸런스형)
-* **화면 텍스트:** 
-  > 🌟 **무빙큐빅스 스마트 삼탠바이미 (32인치)**
-  > * **가격:** 349,000원
-  > * **특징:** 방문설치 지원! 인테리어와 감성을 모두 잡은 완벽한 밸런스 🎯
-* **Visual Prompt (Midjourney):**
-  > `A minimalist bright living room interior, a sleek white 32-inch portable smart TV on a rolling stand, aesthetic home decor, soft natural daylight, high-end product photography, --ar 4:5 --v 6.0`
+---
 
-#### [3컷] 메인 리뷰 상품 B (초가성비 입문형)
-* **화면 텍스트:** 
-  > 💸 **프리토스 삼탠바이미 무빙스탠드 세트**
-  > * **가격:** 181,000원 (에너지 소비효율 1등급!)
-  > * **특징:** 지갑 부담 제로! 입문자 강추 초가성비 모델 🚀
-* **Visual Prompt (Midjourney):**
-  > `A stylish small apartment bedroom, a budget-friendly white portable TV on a stand, neat arrangement, cozy and clean aesthetic, commercial product shot, --ar 4:5 --v 6.0`
+### [2컷] 문제 제기 & 반전 (Problem Slide)
+* **카드 텍스트:** 
+  > "어두운 랜턴 불빛 아래... 🕯️"
+  > "작은 스마트폰 화면으로 영화 보며 눈물 흘리던 날들은 이제 그만!"
+* **Midjourney 프롬프트:**
+  > `A disappointed camper holding a small smartphone in a dark tent, dim lighting, cinematic mood, moody atmosphere, highly detailed --ar 4:5 --v 6.0`
 
-#### [4컷] 마무리 및 CTA (행동 유도)
-* **화면 텍스트:** 
-  > 나만의 무선 홈시어터, 품절되기 전에?
-  > 👉 **프로필 링크 & 더보기에서 최저가 확인하기!**
-* **Visual Prompt (Midjourney):**
-  > `An outdoor glamping setup at dusk, fairy lights glowing, a modern smart TV screen showing a vibrant movie scene, beautiful night atmosphere, hyper-detailed, --ar 4:5 --v 6.0`
+---
+
+### [3컷] 솔루션 제시 - 메인 상품 소개 (Solution Slide)
+* **카드 텍스트:** 
+  > "빛과 영상을 동시에! **위드라이프 스마트 TV & 무빙 세트**"
+  > ✨ **전기 부담 없는 1등급 에너지 효율!**
+  > ✨ **텐트 안팎으로 자유로운 이동!**
+* **Midjourney 프롬프트:**
+  > `A stylish white 32-inch smart TV on a moveable rolling stand placed neatly inside a bright outdoor glamping setup, aesthetic minimalist design, sunny day, high-end lifestyle photography --ar 4:5 --v 6.0`
+
+---
+
+### [4컷] 행동 유도 (Call to Action Slide)
+* **카드 텍스트:** 
+  > "이번 주 차박 클라스를 바꿀 기회 🎬"
+  > "프로필 링크에서 **역대급 가성비 세트**를 확인하세요!"
+  > 👉 *지금 바로 구경하기*
+* **Midjourney 프롬프트:**
+  > `An exciting outdoor movie night setup with popcorn, drinks, and a glowing smart TV under the stars, cozy and luxurious vibe, social media post style, vibrant colors --ar 4:5 --v 6.0`
