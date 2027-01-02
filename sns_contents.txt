@@ -1,39 +1,56 @@
 === SNS 파생 콘텐츠 (영상/카드뉴스) ===
 
-### 1. 유튜브 쇼츠/틱톡용 15초 스크립트
-
-**[0초 ~ 3초] 강제 훅 (Hook)**
-* **화면 연출:** 침대에 누워 있던 사람이 벌떡 일어나며, 스마트 TV가 침대 옆으로 스르륵 부드럽게 이동하는 극적인 컷.
-* **나레이션/자막:** "집순이들 이거 모르면 진짜 손해입니다! 침대에서 한 발짝도 안 나가는 법?"
-
-**[3초 ~ 10초] 핵심 소구점 전개**
-* **화면 연출:** 거실 소파, 주방 식탁, 침실 화장대 옆 등 집안 구석구석을 자유롭게 끌고 다니며 OTT를 시청하는 모습의 빠른 교차 편집.
-* **나레이션/자막:** "스탠드 따로, TV 따로 고르지 마세요. 거치대랑 TV가 완벽 세트인데 방문 설치까지 공짜? 20만 원대부터 시작하는 가성비 끝판왕 삼탠바이미 세트!"
-
-**[10초 ~ 15초] CTA (행동 유도)**
-* **화면 연출:** 제품 클로즈업 컷과 함께 '오늘의 특가' 배너가 팡 터지는 시각 효과.
-* **나레이션/자막:** "누워서 영화관 차리고 싶다면? 댓글창 링크 확인하세요!"
+도파민 폭발 15초 숏폼 스크립트와 인스타그램 카드뉴스 디자인 프롬프트를 공개합니다!
 
 ---
 
-### 2. 인스타그램 카드뉴스 4컷 (텍스트 & Midjourney 영문 프롬프트)
+# 🎬 1. 유튜브 쇼츠 / 틱톡용 15초 숏폼 스크립트
 
-#### [1컷] 시선 강탈 표지 (Hook)
-* **화면 텍스트:** "침대 밖은 위험해! 1인가구 필수품 '삼탠바이미' 완벽 가이드"
-* **Midjourney 프롬프트:**
-  > A cozy minimalist small studio apartment bedroom in warm aesthetic lighting, a sleek white portable smart TV on a rolling stand beside a comfortable bed playing a relaxing movie, hyper-realistic, interior design magazine style, shot on 35mm lens, photorealistic --ar 4:5 --v 6.0
+* **장르/톤:** 도파민 자극, 정보성, 속도감 있는 자취방 인테리어 핵꿀팁
+* **타겟:** 넷플릭스 중독자, 자취생, 인테리어에 진심인 2030
 
-#### [2컷] 메인 1위 상품 소개 (올인원 & 가성비)
-* **화면 텍스트:** "[1위] 무빙큐빅스 삼탠바이미 세트\n- TV + 이동식 스탠드 올인원!\n- 방문 설치까지 완벽 지원 (34.9만 원)"
-* **Midjourney 프롬프트:**
-  > A modern white portable smart TV on a clean metal rolling stand positioned next to a bright modern kitchen island, stylish interior, clean background, product photography, bright and airy atmosphere, high resolution --ar 4:5 --v 6.0
+| 구간 | 화면 연출 및 자막 (Visual) | 오디오 / 대사 (Voice Over) |
+| :--- | :--- | :--- |
+| **Hook (0~3초)** | 침대에서 뒹굴다 거실로 순간이동하듯 화면 전환!<br>**[자막: 100만 자취생이 울부짖은 이유 😭]** | "침대에서 넷플릭스 보다가 거실로 1초 만에 옮기는 방법, 아직도 몰라?" |
+| **Body (3~10초)** | 삼성 4K 화질과 무선 배터리로 테라스나 침실을 자유롭게 이동하는 모습 연출<br>**[자막: 20만 원대로 LG 스탠바이미급 쌉가능✨]** | "10년 차 MD가 직접 고른 삼탠바이미! 삼성 패널 4K 대화면부터, 선 없는 무선 배터리 모델까지!" |
+| **CTA (10~15초)** | 쿠팡 장바구니 화면 및 특가 가격 쾅! 박히는 효과<br>**[자막: 품절되기 전에 프로필 링크 클릭!]** | "가격은 절반, 만족도는 200%! 지금 바로 댓글 링크에서 확인해!" |
 
-#### [3컷] 메인 2위 상품 소개 (초가성비 입문)
-* **화면 텍스트:** "[2위] 프리토스 삼탠바이미 세트\n- 예산은 아끼고 감성은 챙긴다!\n- 20만 원대 초가성비 입문용 (24.9만 원)"
-* **Midjourney 프롬프트:**
-  > A minimalist white mobile TV stand with a sleek monitor placed in a cozy corner of a small living room, soft natural sunlight streaming through a window, minimalist lifestyle, high-end product render --ar 4:5 --v 6.0
+---
 
-#### [4컷] CTA (행동 유도)
-* **화면 텍스트:** "내 방을 영화관으로 만드는 법!\n지금 바로 프로필 링크에서 최저가 확인하세요 ✨"
+# 🖼️ 2. 인스타그램 카드뉴스 4컷 세트
+
+### [1컷] 시선 강탈 훅 (Hook)
+* **화면 텍스트:** 
+  > 침대에서 거실까지 1초 컷?  
+  > 100만 자취생 필수템 '삼탠바이미' 총정리!
 * **Midjourney 프롬프트:**
-  > A chic and trendy modern living room setup with a white rolling smart TV glowing with a vibrant movie scene, warm fairy lights, cozy mood, social media viral post style, 8k resolution, highly detailed --ar 4:5 --v 6.0
+  > A cozy modern minimalist Korean studio apartment bedroom, a sleek white movable TV stand with a large bright screen displaying a relaxing Netflix movie, warm ambient lighting, aesthetic interior design, photorealistic, 8k, aspect ratio 1:1 --ar 1:1 --v 6.0
+
+---
+
+### [2컷] 메인 추천 1 (화질파)
+* **화면 텍스트:** 
+  > 🏆 화질 & 몰입감 끝판왕  
+  > 위드라이프 40인치 QLED 4K 세트  
+  > (369,000원 / 삼성 패널 탑재)
+* **Midjourney 프롬프트:**
+  > A luxurious 40-inch white smart TV on a clean rolling stand displaying vibrant 4K nature graphics, modern living room background, soft natural sunlight coming through a sheer curtain, high-end interior, photorealistic --ar 1:1 --v 6.0
+
+---
+
+### [3컷] 메인 추천 2 (자유로운 무선파)
+* **화면 텍스트:** 
+  > ⚡ 선 없는 완전한 자유!  
+  > 무빙큐빅스 프리미엄 Air 배터리  
+  > (425,360원 / 콘센트 없이 어디든 이동)
+* **Midjourney 프롬프트:**
+  > A portable wireless smart TV on a white wheeled stand placed on a bright indoor balcony with indoor plants, chordless freedom, cozy lifestyle photography, clean aesthetic, 8k --ar 1:1 --v 6.0
+
+---
+
+### [4컷] CTA (행동 유도)
+* **화면 텍스트:** 
+  > 내 예산에 딱 맞는 인생 TV 찾기 📺  
+  > 👉 품절 임박! 프로필 링크 & 고정 댓글 확인!
+* **Midjourney 프롬프트:**
+  > A minimalist smartphone mockup screen displaying a shopping cart next to a stylish white mobile TV stand, bright pastel background, clean typography layout style, modern e-commerce promotional image, 8k --ar 1:1 --v 6.0
